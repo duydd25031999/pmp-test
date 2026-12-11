@@ -1,8 +1,0 @@
-﻿set_id,title,source,n_questions,minutes,status
-domain-business,Domain Business,lms,80,120,active
-domain-people,Domain People,lms,80,120,active
-domain-process,Domain Process,lms,80,120,active
-mini-cute-01,Mini-Cute 01,lms,10,20,active
-mock-test-01,Mock Test 01,lms,30,35,active
-full-test-01,Full Test 01,lms,180,240,active
-full-test-04,Full Test 04,lms,180,225,active
