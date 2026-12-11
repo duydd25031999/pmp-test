@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./draft.md)",
+      "Edit(./draft.md)",
+      "Write(./draft.md)"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+﻿tag_id,keyword,file,audio,learned,learned_date,qtags
+icc,Integrated Change Control,knowledge/pmp_icc.md,ICC,1,2026-11-28,Integrated Change Control
+stakeholder,Stakeholder (Bên liên quan),knowledge/pmp_stakeholder.md,Stakeholder,1,2026-11-27,Stakeholder (Bên liên quan)
+compliance,Compliance & Compliance Audit,knowledge/pmp_compliance.md,Compliance,0,,Compliance & Compliance Audit;Compliance & Compliance Audit (Tuân thủ & Kiểm toán tuân thủ)
+contingency_fallback,Contingency Plan & Fallback Plan,knowledge/pmp_contingency_fallback.md,Contingency & Fallback Plan,0,,Contingency Plan & Fallback Plan
+organizational-change,Organizational Change Management Models,knowledge/pmp_organizational-change.md,Organizational Change,0,,Organizational Change Management Models
+risk-register,Risk Register & Prompt Lists,knowledge/pmp_risk-register.md,Risk Register,0,,Risk Register & Prompt Lists
+cr,Change Request,knowledge/pmp_cr.md,,0,,Change Request;Change Request (Yêu cầu thay đổi)
+cpm,Critical Path Method,knowledge/pmp_cpm.md,Critical Path,0,,Critical Path Method
+retrospective,Sprint Retrospective & Kaizen,knowledge/pmp_retrospective.md,Sprint Retrospective,0,,Sprint Retrospective & Kaizen
+stewardship,"Stewardship, Governance & PMBOK 7th Principles",knowledge/pmp_stewardship.md,Stewardship,0,,"Stewardship, Governance & PMBOK 7th Principles"
+agile-metrics,Agile Metrics,knowledge/pmp_agile-metrics.md,Agile Metrics,0,,Agile Metrics
+project-tailoring,Agile Suitability & Project Tailoring,knowledge/pmp_project-tailoring.md,Project Tailoring,0,,Agile Suitability & Project Tailoring
+business_value,Business Value & Project Selection Metrics,knowledge/pmp_business_value.md,Business Value,0,,Business Value & Project Selection Metrics
+empowerment,Empowerment & High-Performing Teams,knowledge/pmp_empowerment.md,Empowerment,0,,Empowerment & High-Performing Teams;Empowerment & High-Performing Teams (Trao quyền & Đội ngũ hiệu suất cao)
+contract,Procurement Strategy & Contract Types,knowledge/pmp_contract.md,Contract,0,,Procurement Strategy & Contract Types;Procurement Strategy & Contract Types (Mua sắm & Hợp đồng)
+scrum-artifact,Product Backlog & Scrum Artifacts,knowledge/pmp_scrum-artifact.md,Product Backlog,0,,Product Backlog & Scrum Artifacts
+qualitative-risk,Qualitative Risk Analysis,knowledge/pmp_qualitative-risk.md,Qualitative Risk,0,,Qualitative Risk Analysis
+risk-appetite,Risk Appetite & Thresholds,knowledge/pmp_risk-appetite.md,Risk Appetite,0,,Risk Appetite & Thresholds
+threat,Risk Response - Threats / Negative,knowledge/pmp_threat.md,Threat,0,,Risk Response - Threats;Risk Response - Threats / Negative
+scope-creep,Scope Creep,knowledge/pmp_scope-creep.md,Scope Creep,0,,Scope Creep
+uncertainty,Uncertainty & Agile Risk,knowledge/pmp_uncertainty.md,Uncertainty,0,,Uncertainty & Agile Risk
+wpd,Work Performance Data,knowledge/pmp_wpd.md,,0,,Work Performance Data
+benefits-management,Benefits Management Plan & Realization,knowledge/pmp_benefits-management.md,Benefit Management,0,,Benefits Management Plan & Realization
+iterative-incremental,Iterative & Incremental Delivery,knowledge/pmp_iterative-incremental.md,,0,,Iterative & Incremental Delivery
+qa_qc,Quality Assurance vs. Quality Control,knowledge/pmp_qa_qc.md,,0,,QA & QC (Đảm bảo & Kiểm soát chất lượng);Quality Assurance vs. Quality Control
+project,Project (Dự án),knowledge/pmp_project.md,,1,2026-11-22,Project (Dự án)
+cost-baseline,Cost Baseline,knowledge/pmp_cost-baseline.md,,0,,Cost Baseline
+baseline,Baseline,knowledge/pmp_baseline.md,,0,,Baseline
+contingency-reserve,Contingency Reserve,knowledge/pmp_contingency-reserve.md,,0,,Contingency Reserve
+workflow,Kanban Method & Workflow Visualization,knowledge/pmp_workflow.md,,0,,Kanban Method & Workflow Visualization
+project_constraint,Project Constraints,knowledge/pmp_project_constraint.md,,0,,Project Constraints;Project Constraints (Các yếu tố ràng buộc)
+team-charter,Team Formation & Team Charter,knowledge/pmp_team-charter.md,,0,,Team Formation & Team Charter;Team Formation & Team Charter (Xây dựng đội ngũ & Quy tắc nhóm)
+political,Political & Cultural Awareness & Influencing,knowledge/pmp_political.md,,0,,Political & Cultural Awareness & Influencing;Political & Cultural Awareness & Influencing (Nhận thức chính trị & Đàm phán)
+quantitative-risk,Quantitative Risk Analysis,knowledge/pmp_quantitative-risk.md,,0,,Quantitative Risk Analysis
+predictive-adaptive,Predictive vs. Adaptive Delivery,knowledge/pmp_predictive-adaptive.md,,0,,Predictive vs. Adaptive Delivery
+project_management_plan,Project Management Plan,knowledge/pmp_project_management_plan.md,,0,,Project Management Plan
+management-reserve,Management Reserve,knowledge/pmp_management-reserve.md,,0,,Management Reserve
+coaching,"Agile Coaching, Mentoring & Facilitation",knowledge/pmp_coaching.md,,0,,"Agile Coaching, Mentoring & Facilitation (Huấn luyện & Hợp tác);Agile Coaching, Mentoring & Facilitation"
+conflict-management,Conflict Management,knowledge/pmp_conflict-management.md,,0,,Conflict Management (Quản lý xung đột);Conflict Management
+servant-leadership,Servant Leadership,knowledge/pmp_servant-leadership.md,,0,,Servant Leadership (Lãnh đạo Phục vụ);Servant Leadership
+agile-quality,Agile Quality & Engineering Practices,knowledge/pmp_agile-quality.md,,0,,Agile Quality & Engineering Practices
+project_charter,Project Charter,knowledge/pmp_project_charter.md,,0,,Project Charter (Tuyên ngôn dự án);Project Charter
+wbs,WBS,knowledge/pmp_wbs.md,,0,,WBS (Cấu trúc phân chia công việc);WBS
+resource,Resource Allocation,knowledge/pmp_resource.md,,0,,Resource Allocation (Phân bổ nguồn lực);Resource Allocation
+pmo,Project Management Office,knowledge/pmp_pmo.md,PMO,0,,Project Management Office

@@ -1,0 +1,656 @@
+﻿question_ref,set_id,q_no,select_n,correct_answer,tags,domain,task_code
+domain-people-Q1,domain-people,1,1,C,Stakeholder (Bên liên quan),people,PE5
+domain-people-Q2,domain-people,2,1,B,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q3,domain-people,3,1,B,Stakeholder (Bên liên quan),people,PE5
+domain-people-Q4,domain-people,4,1,D,Empowerment & High-Performing Teams,people,PE3
+domain-people-Q5,domain-people,5,1,D,"Agile Coaching, Mentoring & Facilitation (Huấn luyện & Hợp tác)",people,PE3
+domain-people-Q6,domain-people,6,2,B;D,Change Request (Yêu cầu thay đổi),people,PE5
+domain-people-Q7,domain-people,7,1,A,Stakeholder (Bên liên quan),people,PE5
+domain-people-Q8,domain-people,8,1,D,Conflict Management (Quản lý xung đột),people,PE2
+domain-people-Q9,domain-people,9,1,A,Stakeholder (Bên liên quan),people,PE5
+domain-people-Q10,domain-people,10,1,D,Stakeholder (Bên liên quan),people,PE5
+domain-people-Q11,domain-people,11,1,A,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q12,domain-people,12,1,A,Stakeholder (Bên liên quan),people,PE6
+domain-people-Q13,domain-people,13,1,A,Stakeholder (Bên liên quan),people,PE8
+domain-people-Q14,domain-people,14,2,D;E,Compliance & Compliance Audit (Tuân thủ & Kiểm toán tuân thủ),people,PE6
+domain-people-Q15,domain-people,15,1,A,Conflict Management (Quản lý xung đột),people,PE2
+domain-people-Q16,domain-people,16,1,C,Conflict Management (Quản lý xung đột),people,PE2
+domain-people-Q17,domain-people,17,1,A,"Stewardship, Governance & PMBOK 7th Principles",people,PE8
+domain-people-Q18,domain-people,18,1,B,Team Formation & Team Charter (Xây dựng đội ngũ & Quy tắc nhóm),people,PE3
+domain-people-Q19,domain-people,19,1,B,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q20,domain-people,20,1,C,Conflict Management (Quản lý xung đột),people,PE2
+domain-people-Q21,domain-people,21,1,B,Conflict Management (Quản lý xung đột),people,PE2
+domain-people-Q22,domain-people,22,1,A,Project Charter (Tuyên ngôn dự án),people,PE1
+domain-people-Q23,domain-people,23,1,B,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q24,domain-people,24,1,D,"Agile Coaching, Mentoring & Facilitation (Huấn luyện & Hợp tác)",people,PE7
+domain-people-Q25,domain-people,25,1,B,Stakeholder (Bên liên quan),people,PE3
+domain-people-Q26,domain-people,26,1,B,Political & Cultural Awareness & Influencing (Nhận thức chính trị & Đàm phán),people,PE8
+domain-people-Q27,domain-people,27,1,D,Stakeholder (Bên liên quan),people,PE6
+domain-people-Q28,domain-people,28,1,A,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q29,domain-people,29,1,D,Compliance & Compliance Audit (Tuân thủ & Kiểm toán tuân thủ),people,PE5
+domain-people-Q30,domain-people,30,1,C,"Agile Coaching, Mentoring & Facilitation (Huấn luyện & Hợp tác)",people,PE3
+domain-people-Q31,domain-people,31,1,C,Stakeholder (Bên liên quan),people,PE5
+domain-people-Q32,domain-people,32,1,B,Procurement Strategy & Contract Types (Mua sắm & Hợp đồng),people,PE3
+domain-people-Q33,domain-people,33,1,B,Servant Leadership (Lãnh đạo Phục vụ),people,PE3
+domain-people-Q34,domain-people,34,1,A,Sprint Retrospective & Kaizen,people,PE7
+domain-people-Q35,domain-people,35,1,C,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q36,domain-people,36,1,A,Conflict Management (Quản lý xung đột),people,PE2
+domain-people-Q37,domain-people,37,1,B,Team Formation & Team Charter (Xây dựng đội ngũ & Quy tắc nhóm),people,PE3
+domain-people-Q38,domain-people,38,1,B,Conflict Management (Quản lý xung đột),people,PE2
+domain-people-Q39,domain-people,39,1,C,Organizational Change Management Models,people,PE7
+domain-people-Q40,domain-people,40,1,A,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q41,domain-people,41,1,B,Stakeholder (Bên liên quan),people,PE6
+domain-people-Q42,domain-people,42,1,A,Risk Appetite & Thresholds,people,PE5
+domain-people-Q43,domain-people,43,1,B,Agile Suitability & Project Tailoring,people,PE5
+domain-people-Q44,domain-people,44,1,B,Team Formation & Team Charter (Xây dựng đội ngũ & Quy tắc nhóm),people,PE3
+domain-people-Q45,domain-people,45,1,A,Sprint Retrospective & Kaizen,people,PE7
+domain-people-Q46,domain-people,46,1,A,QA & QC (Đảm bảo & Kiểm soát chất lượng),people,PE6
+domain-people-Q47,domain-people,47,1,B,Sprint Retrospective & Kaizen,people,PE7
+domain-people-Q48,domain-people,48,1,A,Stakeholder (Bên liên quan),people,PE6
+domain-people-Q49,domain-people,49,1,D,Conflict Management (Quản lý xung đột),people,PE2
+domain-people-Q50,domain-people,50,1,A,Conflict Management (Quản lý xung đột),people,PE2
+domain-people-Q51,domain-people,51,1,C,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q52,domain-people,52,1,C,Political & Cultural Awareness & Influencing (Nhận thức chính trị & Đàm phán),people,PE8
+domain-people-Q53,domain-people,53,1,C,"Agile Coaching, Mentoring & Facilitation (Huấn luyện & Hợp tác)",people,PE3
+domain-people-Q54,domain-people,54,1,A,Stakeholder (Bên liên quan),people,PE8
+domain-people-Q55,domain-people,55,1,A,Servant Leadership (Lãnh đạo Phục vụ),people,PE8
+domain-people-Q56,domain-people,56,1,B,"Agile Coaching, Mentoring & Facilitation (Huấn luyện & Hợp tác)",people,PE8
+domain-people-Q57,domain-people,57,1,C,"Agile Coaching, Mentoring & Facilitation (Huấn luyện & Hợp tác)",people,PE7
+domain-people-Q58,domain-people,58,1,B,Empowerment & High-Performing Teams (Trao quyền & Đội ngũ hiệu suất cao),people,PE3
+domain-people-Q59,domain-people,59,1,C,Team Formation & Team Charter (Xây dựng đội ngũ & Quy tắc nhóm),people,PE3
+domain-people-Q60,domain-people,60,1,C,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q61,domain-people,61,1,A,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q62,domain-people,62,1,D,Compliance & Compliance Audit (Tuân thủ & Kiểm toán tuân thủ),people,PE6
+domain-people-Q63,domain-people,63,1,B,Empowerment & High-Performing Teams,people,PE3
+domain-people-Q64,domain-people,64,1,A,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q65,domain-people,65,1,B,"Stewardship, Governance & PMBOK 7th Principles",people,PE5
+domain-people-Q66,domain-people,66,1,A,Project Constraints (Các yếu tố ràng buộc),people,PE5
+domain-people-Q67,domain-people,67,1,B,Team Formation & Team Charter,people,PE8
+domain-people-Q68,domain-people,68,1,A,Product Backlog & Scrum Artifacts,people,PE6
+domain-people-Q69,domain-people,69,1,A,Uncertainty & Agile Risk,people,PE6
+domain-people-Q70,domain-people,70,1,A,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q71,domain-people,71,1,C,Stakeholder (Bên liên quan),people,PE5
+domain-people-Q72,domain-people,72,1,C,Risk Response - Threats,people,PE3
+domain-people-Q73,domain-people,73,1,A,Stakeholder (Bên liên quan),people,PE4
+domain-people-Q74,domain-people,74,1,C,Compliance & Compliance Audit (Tuân thủ & Kiểm toán tuân thủ),people,PE7
+domain-people-Q75,domain-people,75,1,D,Stakeholder (Bên liên quan),people,PE1
+domain-people-Q76,domain-people,76,1,A,"Agile Coaching, Mentoring & Facilitation (Huấn luyện & Hợp tác)",people,PE3
+domain-people-Q77,domain-people,77,1,B,Benefits Management Plan & Realization,people,PE5
+domain-people-Q78,domain-people,78,1,C,Political & Cultural Awareness & Influencing (Nhận thức chính trị & Đàm phán),people,PE3
+domain-people-Q79,domain-people,79,1,A,Resource Allocation (Phân bổ nguồn lực),people,PE2
+domain-people-Q80,domain-people,80,1,B,Sprint Retrospective & Kaizen,people,PE7
+domain-process-Q1,domain-process,1,1,A,Benefits Management Plan & Realization,process,PR3
+domain-process-Q2,domain-process,2,1,C,Quality Assurance vs. Quality Control,process,PR7
+domain-process-Q3,domain-process,3,1,D,Benefits Management Plan & Realization,process,PR3
+domain-process-Q4,domain-process,4,1,B,Agile Metrics,process,PR9
+domain-process-Q5,domain-process,5,1,B,Work Performance Data,process,PR1
+domain-process-Q6,domain-process,6,1,A,Contingency Reserve,process,PR6
+domain-process-Q7,domain-process,7,1,C,Sprint Retrospective & Kaizen,process,PR1
+domain-process-Q8,domain-process,8,1,C,Kanban Method & Workflow Visualization,process,PR9
+domain-process-Q9,domain-process,9,1,C,Compliance & Compliance Audit,process,PR9
+domain-process-Q10,domain-process,10,1,B,Procurement Strategy & Contract Types,process,PR10
+domain-process-Q11,domain-process,11,1,A,Agile Suitability & Project Tailoring,process,PR1
+domain-process-Q12,domain-process,12,1,B,Stakeholder (Bên liên quan),process,PR2
+domain-process-Q13,domain-process,13,1,C,Project Constraints,process,PR8
+domain-process-Q14,domain-process,14,1,C,Stakeholder (Bên liên quan),process,PR2
+domain-process-Q15,domain-process,15,1,B,Critical Path Method,process,PR8
+domain-process-Q16,domain-process,16,1,B,Change Request,process,PR2
+domain-process-Q17,domain-process,17,1,D,"Stewardship, Governance & PMBOK 7th Principles",process,PR10
+domain-process-Q18,domain-process,18,1,B,Quality Assurance vs. Quality Control,process,PR7
+domain-process-Q19,domain-process,19,1,B,Agile Metrics,process,PR9
+domain-process-Q20,domain-process,20,1,B,Team Formation & Team Charter,process,PR4
+domain-process-Q21,domain-process,21,1,A,Qualitative Risk Analysis,process,PR6
+domain-process-Q22,domain-process,22,1,C,Political & Cultural Awareness & Influencing,process,PR4
+domain-process-Q23,domain-process,23,1,D,Iterative & Incremental Delivery,process,PR3
+domain-process-Q24,domain-process,24,1,B,Integrated Change Control,process,PR1
+domain-process-Q25,domain-process,25,1,D,Business Value & Project Selection Metrics,process,PR3
+domain-process-Q26,domain-process,26,1,A,Procurement Strategy & Contract Types (Mua sắm & Hợp đồng),process,PR5
+domain-process-Q27,domain-process,27,2,B;C,Stakeholder (Bên liên quan),process,PR6
+domain-process-Q28,domain-process,28,1,D,Compliance & Compliance Audit,process,PR2
+domain-process-Q29,domain-process,29,1,A,Product Backlog & Scrum Artifacts,process,PR2
+domain-process-Q30,domain-process,30,1,A,Sprint Retrospective & Kaizen,process,PR10
+domain-process-Q31,domain-process,31,1,D,WBS (Cấu trúc phân chia công việc),process,PR2
+domain-process-Q32,domain-process,32,1,C,Contingency Reserve,process,PR6
+domain-process-Q33,domain-process,33,1,B,Integrated Change Control,process,PR2
+domain-process-Q34,domain-process,34,1,D,"Stewardship, Governance & PMBOK 7th Principles",process,PR9
+domain-process-Q35,domain-process,35,1,B,Integrated Change Control,process,PR2
+domain-process-Q36,domain-process,36,1,B,Product Backlog & Scrum Artifacts,process,PR2
+domain-process-Q37,domain-process,37,1,D,Quality Assurance vs. Quality Control,process,PR7
+domain-process-Q38,domain-process,38,1,D,Resource Allocation (Phân bổ nguồn lực),process,PR4
+domain-process-Q39,domain-process,39,1,D,Integrated Change Control,process,PR8
+domain-process-Q40,domain-process,40,1,B,Procurement Strategy & Contract Types (Mua sắm & Hợp đồng),process,PR5
+domain-process-Q41,domain-process,41,1,C,Quantitative Risk Analysis,process,PR6
+domain-process-Q42,domain-process,42,1,B,Agile Metrics,process,PR8
+domain-process-Q43,domain-process,43,1,C,Uncertainty & Agile Risk,process,PR8
+domain-process-Q44,domain-process,44,1,C,Predictive vs. Adaptive Delivery,process,PR1
+domain-process-Q45,domain-process,45,1,B,Management Reserve,process,PR6
+domain-process-Q46,domain-process,46,1,C,"Stewardship, Governance & PMBOK 7th Principles",process,PR1
+domain-process-Q47,domain-process,47,1,A,Integrated Change Control,process,PR7
+domain-process-Q48,domain-process,48,1,A,"Stewardship, Governance & PMBOK 7th Principles",process,PR9
+domain-process-Q49,domain-process,49,1,D,Project Constraints,process,PR10
+domain-process-Q50,domain-process,50,1,D,Agile Metrics,process,PR9
+domain-process-Q51,domain-process,51,1,C,Product Backlog & Scrum Artifacts,process,PR2
+domain-process-Q52,domain-process,52,1,D,Cost Baseline,process,PR6
+domain-process-Q53,domain-process,53,1,B,Cost Baseline,process,PR9
+domain-process-Q54,domain-process,54,1,D,Project (Dự án),process,PR10
+domain-process-Q55,domain-process,55,1,C,Compliance & Compliance Audit,process,PR5
+domain-process-Q56,domain-process,56,1,C,Baseline,process,PR6
+domain-process-Q57,domain-process,57,1,A,Procurement Strategy & Contract Types (Mua sắm & Hợp đồng),process,PR5
+domain-process-Q58,domain-process,58,1,B,Benefits Management Plan & Realization,process,PR2
+domain-process-Q59,domain-process,59,1,B,Procurement Strategy & Contract Types,process,PR5
+domain-process-Q60,domain-process,60,1,C,Compliance & Compliance Audit,process,PR4
+domain-process-Q61,domain-process,61,1,A,"Stewardship, Governance & PMBOK 7th Principles",process,PR9
+domain-process-Q62,domain-process,62,1,C,WBS (Cấu trúc phân chia công việc),process,PR2
+domain-process-Q63,domain-process,63,1,C,Procurement Strategy & Contract Types,process,PR5
+domain-process-Q64,domain-process,64,1,C,Contingency Plan & Fallback Plan,process,PR5
+domain-process-Q65,domain-process,65,1,B,Stakeholder (Bên liên quan),process,PR9
+domain-process-Q66,domain-process,66,1,B,Quantitative Risk Analysis,process,PR6
+domain-process-Q67,domain-process,67,1,D,Baseline,process,PR2
+domain-process-Q68,domain-process,68,1,D,Agile Suitability & Project Tailoring,process,PR1
+domain-process-Q69,domain-process,69,1,D,Compliance & Compliance Audit,process,PR1
+domain-process-Q70,domain-process,70,1,C,WBS (Cấu trúc phân chia công việc),process,PR2
+domain-process-Q71,domain-process,71,1,D,Project Management Plan,process,PR1
+domain-process-Q72,domain-process,72,1,C,Work Performance Data,process,PR9
+domain-process-Q73,domain-process,73,1,C,Project Management Plan,process,PR9
+domain-process-Q74,domain-process,74,1,A,Sprint Retrospective & Kaizen,process,PR4
+domain-process-Q75,domain-process,75,1,D,Management Reserve,process,PR6
+domain-process-Q76,domain-process,76,1,A,Business Value & Project Selection Metrics,process,PR3
+domain-process-Q77,domain-process,77,1,D,Benefits Management Plan & Realization,process,PR3
+domain-process-Q78,domain-process,78,1,C,Iterative & Incremental Delivery,process,PR3
+domain-process-Q79,domain-process,79,1,C,Business Value & Project Selection Metrics,process,PR3
+domain-process-Q80,domain-process,80,1,D,Quality Assurance vs. Quality Control,process,PR7
+domain-business-Q1,domain-business,1,1,C,Qualitative Risk Analysis,be,BE5
+domain-business-Q2,domain-business,2,1,A,Integrated Change Control,be,BE3
+domain-business-Q3,domain-business,3,1,B,Work Performance Data,be,BE8
+domain-business-Q4,domain-business,4,1,D,Organizational Change Management Models,be,BE7
+domain-business-Q5,domain-business,5,1,D,Risk Register & Prompt Lists,be,BE5
+domain-business-Q6,domain-business,6,1,A,Risk Register & Prompt Lists,be,BE5
+domain-business-Q7,domain-business,7,1,C,Compliance & Compliance Audit,be,BE2
+domain-business-Q8,domain-business,8,1,C,Agile Metrics,be,BE1
+domain-business-Q9,domain-business,9,1,B,Risk Response - Threats / Negative,be,BE4
+domain-business-Q10,domain-business,10,1,D,Integrated Change Control,be,BE3
+domain-business-Q11,domain-business,11,1,A,Agile Suitability & Project Tailoring,be,BE1
+domain-business-Q12,domain-business,12,1,B,Team Formation & Team Charter (Xây dựng đội ngũ & Quy tắc nhóm),be,BE1
+domain-business-Q13,domain-business,13,1,C,Contingency Plan & Fallback Plan,be,BE5
+domain-business-Q14,domain-business,14,1,C,Critical Path Method,be,BE4
+domain-business-Q15,domain-business,15,1,D,Contingency Plan & Fallback Plan,be,BE5
+domain-business-Q16,domain-business,16,1,A,Risk Register & Prompt Lists,be,BE5
+domain-business-Q17,domain-business,17,2,B;E,"Stewardship, Governance & PMBOK 7th Principles",be,BE1
+domain-business-Q18,domain-business,18,1,A,Risk Register & Prompt Lists,be,BE5
+domain-business-Q19,domain-business,19,1,A,Integrated Change Control,be,BE3
+domain-business-Q20,domain-business,20,1,A,Risk Appetite & Thresholds,be,BE5
+domain-business-Q21,domain-business,21,1,C,Critical Path Method,be,BE4
+domain-business-Q22,domain-business,22,1,C,Stakeholder (Bên liên quan),be,BE7
+domain-business-Q23,domain-business,23,1,B,Sprint Retrospective & Kaizen,be,BE6
+domain-business-Q24,domain-business,24,1,A,Qualitative Risk Analysis,be,BE5
+domain-business-Q25,domain-business,25,1,A,Product Backlog & Scrum Artifacts,be,BE3
+domain-business-Q26,domain-business,26,1,A,Risk Appetite & Thresholds,be,BE1
+domain-business-Q27,domain-business,27,1,D,Stakeholder (Bên liên quan),be,BE4
+domain-business-Q28,domain-business,28,1,C,Conflict Management (Quản lý xung đột),be,BE4
+domain-business-Q29,domain-business,29,1,C,Agile Suitability & Project Tailoring,be,BE6
+domain-business-Q30,domain-business,30,1,B,Product Backlog & Scrum Artifacts,be,BE3
+domain-business-Q31,domain-business,31,1,D,Business Value & Project Selection Metrics,be,BE8
+domain-business-Q32,domain-business,32,1,A,Risk Response - Threats,be,BE4
+domain-business-Q33,domain-business,33,1,B,Organizational Change Management Models,be,BE8
+domain-business-Q34,domain-business,34,1,D,Integrated Change Control,be,BE4
+domain-business-Q35,domain-business,35,1,C,"Stewardship, Governance & PMBOK 7th Principles",be,BE2
+domain-business-Q36,domain-business,36,1,D,Change Request,be,BE3
+domain-business-Q37,domain-business,37,1,D,Contingency Plan & Fallback Plan,be,BE5
+domain-business-Q38,domain-business,38,1,D,Integrated Change Control,be,BE3
+domain-business-Q39,domain-business,39,1,D,Uncertainty & Agile Risk,be,BE8
+domain-business-Q40,domain-business,40,1,D,Stakeholder (Bên liên quan),be,BE6
+domain-business-Q41,domain-business,41,1,C,Scope Creep,be,BE3
+domain-business-Q42,domain-business,42,1,C,Compliance & Compliance Audit,be,BE2
+domain-business-Q43,domain-business,43,1,C,Change Request,be,BE3
+domain-business-Q44,domain-business,44,1,B,"Stewardship, Governance & PMBOK 7th Principles",be,BE1
+domain-business-Q45,domain-business,45,1,A,Agile Metrics,be,BE1
+domain-business-Q46,domain-business,46,1,D,Product Backlog & Scrum Artifacts,be,BE2
+domain-business-Q47,domain-business,47,1,B,Agile Metrics,be,BE1
+domain-business-Q48,domain-business,48,1,B,Compliance & Compliance Audit,be,BE2
+domain-business-Q49,domain-business,49,1,C,Integrated Change Control,be,BE3
+domain-business-Q50,domain-business,50,1,A,Compliance & Compliance Audit,be,BE2
+domain-business-Q51,domain-business,51,1,A,Uncertainty & Agile Risk,be,BE8
+domain-business-Q52,domain-business,52,1,D,Procurement Strategy & Contract Types,be,BE3
+domain-business-Q53,domain-business,53,1,D,Compliance & Compliance Audit,be,BE2
+domain-business-Q54,domain-business,54,1,A,Business Value & Project Selection Metrics,be,BE1
+domain-business-Q55,domain-business,55,1,D,Organizational Change Management Models,be,BE7
+domain-business-Q56,domain-business,56,1,D,Quality Assurance vs. Quality Control,be,BE6
+domain-business-Q57,domain-business,57,1,D,Sprint Retrospective & Kaizen,be,BE6
+domain-business-Q58,domain-business,58,1,C,Integrated Change Control,be,BE3
+domain-business-Q59,domain-business,59,1,C,Integrated Change Control,be,BE3
+domain-business-Q60,domain-business,60,1,C,Sprint Retrospective & Kaizen,be,BE6
+domain-business-Q61,domain-business,61,1,D,Sprint Retrospective & Kaizen,be,BE6
+domain-business-Q62,domain-business,62,1,A,Compliance & Compliance Audit,be,BE8
+domain-business-Q63,domain-business,63,1,A,Organizational Change Management Models,be,BE7
+domain-business-Q64,domain-business,64,1,B,Organizational Change Management Models,be,BE7
+domain-business-Q65,domain-business,65,1,C,Organizational Change Management Models,be,BE7
+domain-business-Q66,domain-business,66,1,C,Integrated Change Control,be,BE3
+domain-business-Q67,domain-business,67,1,B,Scope Creep,be,BE3
+domain-business-Q68,domain-business,68,1,B,Agile Metrics,be,BE1
+domain-business-Q69,domain-business,69,1,B,Organizational Change Management Models,be,BE7
+domain-business-Q70,domain-business,70,1,A,Compliance & Compliance Audit,be,BE2
+domain-business-Q71,domain-business,71,1,A,Empowerment & High-Performing Teams,be,BE7
+domain-business-Q72,domain-business,72,1,D,Integrated Change Control,be,BE3
+domain-business-Q73,domain-business,73,1,A,Contingency Plan & Fallback Plan,be,BE4
+domain-business-Q74,domain-business,74,1,B,Contingency Plan & Fallback Plan,be,BE5
+domain-business-Q75,domain-business,75,1,D,Critical Path Method,be,BE4
+domain-business-Q76,domain-business,76,1,A,Compliance & Compliance Audit,be,BE2
+domain-business-Q77,domain-business,77,1,C,Work Performance Data,be,BE4
+domain-business-Q78,domain-business,78,1,B,Compliance & Compliance Audit,be,BE2
+domain-business-Q79,domain-business,79,1,D,"Stewardship, Governance & PMBOK 7th Principles",be,BE1
+domain-business-Q80,domain-business,80,1,D,Procurement Strategy & Contract Types (Mua sắm & Hợp đồng),be,BE4
+mini-cute-01-Q1,mini-cute-01,1,1,B,Stakeholder (Bên liên quan),people,PE8
+mini-cute-01-Q2,mini-cute-01,2,1,A,"Stewardship, Governance & PMBOK 7th Principles",be,BE1
+mini-cute-01-Q3,mini-cute-01,3,1,A,Empowerment & High-Performing Teams (Trao quyền & Đội ngũ hiệu suất cao),people,PE3
+mini-cute-01-Q4,mini-cute-01,4,1,A,Quality Assurance vs. Quality Control,process,PR7
+mini-cute-01-Q5,mini-cute-01,5,1,C,Benefits Management Plan & Realization,process,PR3
+mini-cute-01-Q6,mini-cute-01,6,1,D,Stakeholder (Bên liên quan),people,PE6
+mini-cute-01-Q7,mini-cute-01,7,1,B,Uncertainty & Agile Risk,be,BE5
+mini-cute-01-Q8,mini-cute-01,8,1,A,Uncertainty & Agile Risk,be,BE8
+mini-cute-01-Q9,mini-cute-01,9,1,D,Kanban Method & Workflow Visualization,process,PR9
+mini-cute-01-Q10,mini-cute-01,10,1,B,Quality Assurance vs. Quality Control,process,PR7
+mock-test-01-Q1,mock-test-01,1,1,A,Risk Register & Prompt Lists,be,BE5
+mock-test-01-Q2,mock-test-01,2,1,C,Empowerment & High-Performing Teams,people,PE3
+mock-test-01-Q3,mock-test-01,3,1,A,Stakeholder (Bên liên quan),people,PE4
+mock-test-01-Q4,mock-test-01,4,1,B,Servant Leadership,be,BE4
+mock-test-01-Q5,mock-test-01,5,1,B,Agile Suitability & Project Tailoring,process,PR1
+mock-test-01-Q6,mock-test-01,6,1,C,Team Formation & Team Charter,people,PE3
+mock-test-01-Q7,mock-test-01,7,1,B,Team Formation & Team Charter,people,PE3
+mock-test-01-Q8,mock-test-01,8,1,B,Product Backlog & Scrum Artifacts,be,BE3
+mock-test-01-Q9,mock-test-01,9,1,B,Agile Quality & Engineering Practices,process,PR7
+mock-test-01-Q10,mock-test-01,10,1,A,"Agile Coaching, Mentoring & Facilitation",people,PE3
+mock-test-01-Q11,mock-test-01,11,1,B,Procurement Strategy & Contract Types,process,PR5
+mock-test-01-Q12,mock-test-01,12,1,D,Project Constraints,process,PR2
+mock-test-01-Q13,mock-test-01,13,1,A,Integrated Change Control,be,BE3
+mock-test-01-Q14,mock-test-01,14,1,D,Predictive vs. Adaptive Delivery,process,PR1
+mock-test-01-Q15,mock-test-01,15,1,D,Risk Register & Prompt Lists,be,BE5
+mock-test-01-Q16,mock-test-01,16,1,C,Agile Metrics,process,PR9
+mock-test-01-Q17,mock-test-01,17,1,A,Cost Baseline,process,PR6
+mock-test-01-Q18,mock-test-01,18,1,C,Baseline,process,PR9
+mock-test-01-Q19,mock-test-01,19,1,A,Team Formation & Team Charter,people,PE3
+mock-test-01-Q20,mock-test-01,20,1,D,Compliance & Compliance Audit,be,BE2
+mock-test-01-Q21,mock-test-01,21,1,C,Benefits Management Plan & Realization,process,PR3
+mock-test-01-Q22,mock-test-01,22,1,B,"Stewardship, Governance & PMBOK 7th Principles",be,BE1
+mock-test-01-Q23,mock-test-01,23,1,B,Kanban Method & Workflow Visualization,people,PE7
+mock-test-01-Q24,mock-test-01,24,1,A,Political & Cultural Awareness & Influencing,be,BE4
+mock-test-01-Q25,mock-test-01,25,1,B,Team Formation & Team Charter,people,PE3
+mock-test-01-Q26,mock-test-01,26,1,A,Servant Leadership,people,PE3
+mock-test-01-Q27,mock-test-01,27,1,D,"Stewardship, Governance & PMBOK 7th Principles",be,BE1
+mock-test-01-Q28,mock-test-01,28,1,D,Resource Allocation,process,PR4
+mock-test-01-Q29,mock-test-01,29,1,D,Stakeholder (Bên liên quan),people,PE4
+mock-test-01-Q30,mock-test-01,30,1,C,Iterative & Incremental Delivery,process,PR3
+full-test-01-Q1,full-test-01,1,1,A,Servant Leadership,people,PE3
+full-test-01-Q2,full-test-01,2,1,D,Baseline,process,PR9
+full-test-01-Q3,full-test-01,3,1,A,Empowerment & High-Performing Teams,be,BE4
+full-test-01-Q4,full-test-01,4,1,C,Benefits Management Plan & Realization,process,PR3
+full-test-01-Q5,full-test-01,5,1,B,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q6,full-test-01,6,1,C,Uncertainty & Agile Risk,be,BE6
+full-test-01-Q7,full-test-01,7,1,C,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-01-Q8,full-test-01,8,1,B,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q9,full-test-01,9,1,C,Contingency Reserve,be,BE5
+full-test-01-Q10,full-test-01,10,1,C,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-01-Q11,full-test-01,11,1,C,Quantitative Risk Analysis,process,PR5
+full-test-01-Q12,full-test-01,12,1,B,Predictive vs. Adaptive Delivery,process,PR1
+full-test-01-Q13,full-test-01,13,1,A,Iterative & Incremental Delivery,process,PR2
+full-test-01-Q14,full-test-01,14,1,B,Stakeholder (Bên liên quan),people,PE8
+full-test-01-Q15,full-test-01,15,1,B,Uncertainty & Agile Risk,process,PR1
+full-test-01-Q16,full-test-01,16,1,C,Agile Quality & Engineering Practices,process,PR7
+full-test-01-Q17,full-test-01,17,1,B,Stakeholder (Bên liên quan),people,PE8
+full-test-01-Q18,full-test-01,18,1,C,Empowerment & High-Performing Teams,be,BE6
+full-test-01-Q19,full-test-01,19,1,A,Team Formation & Team Charter,people,PE3
+full-test-01-Q20,full-test-01,20,1,B,Stakeholder (Bên liên quan),people,PE5
+full-test-01-Q21,full-test-01,21,1,A,Empowerment & High-Performing Teams,people,PE3
+full-test-01-Q22,full-test-01,22,1,B,Compliance & Compliance Audit,be,BE2
+full-test-01-Q23,full-test-01,23,1,D,Kanban Method & Workflow Visualization,process,PR4
+full-test-01-Q24,full-test-01,24,1,C,Uncertainty & Agile Risk,process,PR3
+full-test-01-Q25,full-test-01,25,1,A,Sprint Retrospective & Kaizen,be,BE6
+full-test-01-Q26,full-test-01,26,1,B,Business Value & Project Selection Metrics,process,PR3
+full-test-01-Q27,full-test-01,27,1,C,WBS,process,PR2
+full-test-01-Q28,full-test-01,28,1,B,Project Charter,process,PR1
+full-test-01-Q29,full-test-01,29,1,A,Procurement Strategy & Contract Types,process,PR5
+full-test-01-Q30,full-test-01,30,1,D,Risk Register & Prompt Lists,be,BE5
+full-test-01-Q31,full-test-01,31,1,D,Resource Allocation,people,PE7
+full-test-01-Q32,full-test-01,32,1,C,Servant Leadership,be,BE4
+full-test-01-Q33,full-test-01,33,1,A,Sprint Retrospective & Kaizen,people,PE8
+full-test-01-Q34,full-test-01,34,1,A,Political & Cultural Awareness & Influencing,people,PE6
+full-test-01-Q35,full-test-01,35,1,D,Quality Assurance vs. Quality Control,process,PR7
+full-test-01-Q36,full-test-01,36,1,C,Resource Allocation,process,PR4
+full-test-01-Q37,full-test-01,37,1,D,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-01-Q38,full-test-01,38,1,D,Compliance & Compliance Audit,be,BE2
+full-test-01-Q39,full-test-01,39,1,C,Team Formation & Team Charter,people,PE8
+full-test-01-Q40,full-test-01,40,1,C,Predictive vs. Adaptive Delivery,process,PR1
+full-test-01-Q41,full-test-01,41,1,B,Cost Baseline,process,PR6
+full-test-01-Q42,full-test-01,42,3,A;B;D,Iterative & Incremental Delivery,process,PR1
+full-test-01-Q43,full-test-01,43,1,D,Project Management Plan,process,PR1
+full-test-01-Q44,full-test-01,44,1,C,Empowerment & High-Performing Teams,people,PE3
+full-test-01-Q45,full-test-01,45,1,B,Quality Assurance vs. Quality Control,process,PR7
+full-test-01-Q46,full-test-01,46,1,A,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-01-Q47,full-test-01,47,1,C,Conflict Management,people,PE2
+full-test-01-Q48,full-test-01,48,1,D,Team Formation & Team Charter,people,PE3
+full-test-01-Q49,full-test-01,49,1,D,Product Backlog & Scrum Artifacts,process,PR3
+full-test-01-Q50,full-test-01,50,1,D,Conflict Management,people,PE2
+full-test-01-Q51,full-test-01,51,1,D,Procurement Strategy & Contract Types,process,PR5
+full-test-01-Q52,full-test-01,52,1,A,Team Formation & Team Charter,people,PE8
+full-test-01-Q53,full-test-01,53,1,C,Scope Creep,be,BE6
+full-test-01-Q54,full-test-01,54,1,A,Project Charter,process,PR1
+full-test-01-Q55,full-test-01,55,1,B,Benefits Management Plan & Realization,process,PR10
+full-test-01-Q56,full-test-01,56,1,A,Project Charter,process,PR1
+full-test-01-Q57,full-test-01,57,1,C,Political & Cultural Awareness & Influencing,people,PE6
+full-test-01-Q58,full-test-01,58,1,A,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q59,full-test-01,59,1,A,Resource Allocation,process,PR4
+full-test-01-Q60,full-test-01,60,1,D,Iterative & Incremental Delivery,process,PR2
+full-test-01-Q61,full-test-01,61,1,D,Resource Allocation,process,PR4
+full-test-01-Q62,full-test-01,62,1,D,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q63,full-test-01,63,1,D,Work Performance Data,process,PR9
+full-test-01-Q64,full-test-01,64,1,A,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q65,full-test-01,65,1,A,Critical Path Method,process,PR8
+full-test-01-Q66,full-test-01,66,1,C,Cost Baseline,process,PR9
+full-test-01-Q67,full-test-01,67,1,D,Uncertainty & Agile Risk,process,PR1
+full-test-01-Q68,full-test-01,68,1,D,Stakeholder (Bên liên quan),people,PE8
+full-test-01-Q69,full-test-01,69,1,D,Quality Assurance vs. Quality Control,process,PR7
+full-test-01-Q70,full-test-01,70,1,A,Conflict Management,people,PE2
+full-test-01-Q71,full-test-01,71,1,D,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q72,full-test-01,72,1,D,Team Formation & Team Charter,people,PE3
+full-test-01-Q73,full-test-01,73,1,D,Baseline,process,PR9
+full-test-01-Q74,full-test-01,74,1,B,Risk Response - Threats / Negative,be,BE5
+full-test-01-Q75,full-test-01,75,1,A,Stakeholder (Bên liên quan),process,PR9
+full-test-01-Q76,full-test-01,76,1,D,Baseline,process,PR8
+full-test-01-Q77,full-test-01,77,1,B,Predictive vs. Adaptive Delivery,process,PR3
+full-test-01-Q78,full-test-01,78,1,D,Benefits Management Plan & Realization,process,PR10
+full-test-01-Q79,full-test-01,79,1,B,Project Management Office,be,BE4
+full-test-01-Q80,full-test-01,80,1,D,Project Management Plan,process,PR1
+full-test-01-Q81,full-test-01,81,1,C,Team Formation & Team Charter,people,PE3
+full-test-01-Q82,full-test-01,82,1,D,Resource Allocation,process,PR6
+full-test-01-Q83,full-test-01,83,1,B,Procurement Strategy & Contract Types,process,PR5
+full-test-01-Q84,full-test-01,84,1,A,Risk Appetite & Thresholds,be,BE5
+full-test-01-Q85,full-test-01,85,1,B,Empowerment & High-Performing Teams,people,PE3
+full-test-01-Q86,full-test-01,86,1,D,Empowerment & High-Performing Teams,people,PE3
+full-test-01-Q87,full-test-01,87,1,D,Quality Assurance vs. Quality Control,process,PR7
+full-test-01-Q88,full-test-01,88,1,C,Quality Assurance vs. Quality Control,process,PR6
+full-test-01-Q89,full-test-01,89,1,D,Organizational Change Management Models,be,BE7
+full-test-01-Q90,full-test-01,90,1,B,Cost Baseline,process,PR6
+full-test-01-Q91,full-test-01,91,1,C,Empowerment & High-Performing Teams,people,PE3
+full-test-01-Q92,full-test-01,92,1,A,Product Backlog & Scrum Artifacts,process,PR3
+full-test-01-Q93,full-test-01,93,1,D,Change Request,be,BE3
+full-test-01-Q94,full-test-01,94,1,B,Quality Assurance vs. Quality Control,process,PR7
+full-test-01-Q95,full-test-01,95,1,D,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-01-Q96,full-test-01,96,1,A,Agile Metrics,process,PR9
+full-test-01-Q97,full-test-01,97,1,A,Compliance & Compliance Audit,be,BE2
+full-test-01-Q98,full-test-01,98,1,A,Agile Quality & Engineering Practices,process,PR7
+full-test-01-Q99,full-test-01,99,1,B,Sprint Retrospective & Kaizen,be,BE6
+full-test-01-Q100,full-test-01,100,1,A,Conflict Management,people,PE2
+full-test-01-Q101,full-test-01,101,1,B,Project Charter,process,PR1
+full-test-01-Q102,full-test-01,102,1,A,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q103,full-test-01,103,1,A,Sprint Retrospective & Kaizen,people,PE7
+full-test-01-Q104,full-test-01,104,1,A,Product Backlog & Scrum Artifacts,process,PR2
+full-test-01-Q105,full-test-01,105,1,A,Product Backlog & Scrum Artifacts,process,PR2
+full-test-01-Q106,full-test-01,106,1,D,Sprint Retrospective & Kaizen,be,BE6
+full-test-01-Q107,full-test-01,107,1,A,Compliance & Compliance Audit,be,BE2
+full-test-01-Q108,full-test-01,108,1,D,Resource Allocation,process,PR4
+full-test-01-Q109,full-test-01,109,1,A,Predictive vs. Adaptive Delivery,people,PE8
+full-test-01-Q110,full-test-01,110,1,A,Benefits Management Plan & Realization,process,PR10
+full-test-01-Q111,full-test-01,111,1,A,Resource Allocation,process,PR4
+full-test-01-Q112,full-test-01,112,1,D,Resource Allocation,process,PR4
+full-test-01-Q113,full-test-01,113,1,B,Business Value & Project Selection Metrics,process,PR3
+full-test-01-Q114,full-test-01,114,1,A,Procurement Strategy & Contract Types,process,PR5
+full-test-01-Q115,full-test-01,115,1,C,Cost Baseline,process,PR6
+full-test-01-Q116,full-test-01,116,1,A,Sprint Retrospective & Kaizen,be,BE6
+full-test-01-Q117,full-test-01,117,1,A,Quality Assurance vs. Quality Control,process,PR4
+full-test-01-Q118,full-test-01,118,1,B,Work Performance Data,be,BE4
+full-test-01-Q119,full-test-01,119,4,A;B;D;E,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q120,full-test-01,120,1,B,Stakeholder (Bên liên quan),people,PE8
+full-test-01-Q121,full-test-01,121,1,C,Stakeholder (Bên liên quan),process,PR1
+full-test-01-Q122,full-test-01,122,1,D,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q123,full-test-01,123,1,D,Quality Assurance vs. Quality Control,process,PR7
+full-test-01-Q124,full-test-01,124,1,D,Empowerment & High-Performing Teams,process,PR1
+full-test-01-Q125,full-test-01,125,1,A,Procurement Strategy & Contract Types,process,PR5
+full-test-01-Q126,full-test-01,126,1,D,Project Management Plan,people,PE4
+full-test-01-Q127,full-test-01,127,3,B;C;D,Project Management Office,be,BE2
+full-test-01-Q128,full-test-01,128,1,A,Compliance & Compliance Audit,be,BE2
+full-test-01-Q129,full-test-01,129,1,A,Agile Metrics,process,PR9
+full-test-01-Q130,full-test-01,130,1,A,Predictive vs. Adaptive Delivery,people,PE8
+full-test-01-Q131,full-test-01,131,1,C,Predictive vs. Adaptive Delivery,be,BE7
+full-test-01-Q132,full-test-01,132,1,B,Project (Dự án),process,PR10
+full-test-01-Q133,full-test-01,133,1,B,Procurement Strategy & Contract Types,process,PR5
+full-test-01-Q134,full-test-01,134,1,C,Integrated Change Control,be,BE3
+full-test-01-Q135,full-test-01,135,1,C,Cost Baseline,process,PR9
+full-test-01-Q136,full-test-01,136,1,D,Procurement Strategy & Contract Types,process,PR5
+full-test-01-Q137,full-test-01,137,1,B,Empowerment & High-Performing Teams,people,PE3
+full-test-01-Q138,full-test-01,138,1,B,Product Backlog & Scrum Artifacts,people,PE1
+full-test-01-Q139,full-test-01,139,1,D,Predictive vs. Adaptive Delivery,process,PR1
+full-test-01-Q140,full-test-01,140,1,C,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-01-Q141,full-test-01,141,1,D,Organizational Change Management Models,be,BE7
+full-test-01-Q142,full-test-01,142,1,B,Compliance & Compliance Audit,be,BE2
+full-test-01-Q143,full-test-01,143,1,D,Stakeholder (Bên liên quan),people,PE4
+full-test-01-Q144,full-test-01,144,1,D,Team Formation & Team Charter,people,PE3
+full-test-01-Q145,full-test-01,145,1,A,Procurement Strategy & Contract Types,process,PR5
+full-test-01-Q146,full-test-01,146,1,A,Resource Allocation,process,PR4
+full-test-01-Q147,full-test-01,147,1,C,Project Constraints,process,PR10
+full-test-01-Q148,full-test-01,148,1,A,Predictive vs. Adaptive Delivery,process,PR8
+full-test-01-Q149,full-test-01,149,1,C,Sprint Retrospective & Kaizen,be,BE6
+full-test-01-Q150,full-test-01,150,1,A,Team Formation & Team Charter,people,PE3
+full-test-01-Q151,full-test-01,151,1,B,Team Formation & Team Charter,people,PE3
+full-test-01-Q152,full-test-01,152,1,A,Project Charter,process,PR1
+full-test-01-Q153,full-test-01,153,1,D,Agile Suitability & Project Tailoring,process,PR1
+full-test-01-Q154,full-test-01,154,1,D,Stakeholder (Bên liên quan),people,PE8
+full-test-01-Q155,full-test-01,155,1,A,Project Charter,process,PR1
+full-test-01-Q156,full-test-01,156,1,D,Iterative & Incremental Delivery,process,PR2
+full-test-01-Q157,full-test-01,157,1,B,Work Performance Data,be,BE4
+full-test-01-Q158,full-test-01,158,1,D,Project Charter,process,PR1
+full-test-01-Q159,full-test-01,159,3,B;C;D,Team Formation & Team Charter,people,PE3
+full-test-01-Q160,full-test-01,160,1,B,Conflict Management,people,PE2
+full-test-01-Q161,full-test-01,161,1,D,Political & Cultural Awareness & Influencing,people,PE3
+full-test-01-Q162,full-test-01,162,1,C,Product Backlog & Scrum Artifacts,process,PR8
+full-test-01-Q163,full-test-01,163,1,C,Predictive vs. Adaptive Delivery,people,PE3
+full-test-01-Q164,full-test-01,164,1,A,Conflict Management,people,PE2
+full-test-01-Q165,full-test-01,165,1,B,Agile Metrics,process,PR8
+full-test-01-Q166,full-test-01,166,1,C,Cost Baseline,process,PR6
+full-test-01-Q167,full-test-01,167,1,D,Project Charter,process,PR1
+full-test-01-Q168,full-test-01,168,1,B,Resource Allocation,process,PR4
+full-test-01-Q169,full-test-01,169,1,D,Resource Allocation,process,PR4
+full-test-01-Q170,full-test-01,170,1,B,Conflict Management,people,PE3
+full-test-01-Q171,full-test-01,171,1,B,Team Formation & Team Charter,people,PE3
+full-test-01-Q172,full-test-01,172,1,B,Conflict Management,people,PE2
+full-test-01-Q173,full-test-01,173,1,C,Kanban Method & Workflow Visualization,people,PE8
+full-test-01-Q174,full-test-01,174,1,A,Critical Path Method,process,PR8
+full-test-01-Q175,full-test-01,175,1,D,Sprint Retrospective & Kaizen,be,BE4
+full-test-01-Q176,full-test-01,176,1,C,Sprint Retrospective & Kaizen,be,BE6
+full-test-01-Q177,full-test-01,177,1,B,Stakeholder (Bên liên quan),people,PE5
+full-test-01-Q178,full-test-01,178,1,A,Procurement Strategy & Contract Types,process,PR5
+full-test-01-Q179,full-test-01,179,1,A,Change Request,be,BE3
+full-test-01-Q180,full-test-01,180,1,B,Agile Quality & Engineering Practices,process,PR7
+full-test-04-Q1,full-test-04,1,1,A,Conflict Management,people,PE2
+full-test-04-Q2,full-test-04,2,1,D,Conflict Management,people,PE2
+full-test-04-Q3,full-test-04,3,1,B,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-04-Q4,full-test-04,4,1,C,Project (Dự án),people,PE3
+full-test-04-Q5,full-test-04,5,1,A,Political & Cultural Awareness & Influencing,people,PE8
+full-test-04-Q6,full-test-04,6,1,C,Political & Cultural Awareness & Influencing,people,PE3
+full-test-04-Q7,full-test-04,7,1,C,Sprint Retrospective & Kaizen,be,BE6
+full-test-04-Q8,full-test-04,8,1,D,Kanban Method & Workflow Visualization,people,PE8
+full-test-04-Q9,full-test-04,9,1,C,Work Performance Data,process,PR9
+full-test-04-Q10,full-test-04,10,1,B,Change Request,be,BE3
+full-test-04-Q11,full-test-04,11,1,C,Business Value & Project Selection Metrics,process,PR3
+full-test-04-Q12,full-test-04,12,1,C,Change Request,be,BE3
+full-test-04-Q13,full-test-04,13,1,C,Conflict Management,people,PE2
+full-test-04-Q14,full-test-04,14,1,A,Agile Quality & Engineering Practices,process,PR7
+full-test-04-Q15,full-test-04,15,1,D,Iterative & Incremental Delivery,process,PR3
+full-test-04-Q16,full-test-04,16,1,C,Iterative & Incremental Delivery,process,PR1
+full-test-04-Q17,full-test-04,17,1,B,Business Value & Project Selection Metrics,process,PR3
+full-test-04-Q18,full-test-04,18,1,A,Product Backlog & Scrum Artifacts,process,PR2
+full-test-04-Q19,full-test-04,19,1,A,Product Backlog & Scrum Artifacts,process,PR2
+full-test-04-Q20,full-test-04,20,1,A,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q21,full-test-04,21,1,A,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q22,full-test-04,22,1,A,Project Management Plan,process,PR1
+full-test-04-Q23,full-test-04,23,1,B,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q24,full-test-04,24,1,A,Team Formation & Team Charter,people,PE3
+full-test-04-Q25,full-test-04,25,2,D;E,Project Management Plan,be,BE4
+full-test-04-Q26,full-test-04,26,2,A;B,Stakeholder (Bên liên quan),people,PE4
+full-test-04-Q27,full-test-04,27,1,D,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q28,full-test-04,28,1,A,Stakeholder (Bên liên quan),people,PE5
+full-test-04-Q29,full-test-04,29,1,A,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q30,full-test-04,30,1,B,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q31,full-test-04,31,1,D,Stakeholder (Bên liên quan),people,PE4
+full-test-04-Q32,full-test-04,32,1,D,Sprint Retrospective & Kaizen,be,BE6
+full-test-04-Q33,full-test-04,33,1,A,Predictive vs. Adaptive Delivery,be,BE4
+full-test-04-Q34,full-test-04,34,1,B,Risk Response - Threats / Negative,be,BE5
+full-test-04-Q35,full-test-04,35,3,A;B;C,Stakeholder (Bên liên quan),people,PE5
+full-test-04-Q36,full-test-04,36,1,A,Risk Response - Threats / Negative,be,BE5
+full-test-04-Q37,full-test-04,37,1,C,Project Charter,process,PR1
+full-test-04-Q38,full-test-04,38,1,A,Integrated Change Control,be,BE3
+full-test-04-Q39,full-test-04,39,1,D,Qualitative Risk Analysis,be,BE5
+full-test-04-Q40,full-test-04,40,1,D,Risk Register & Prompt Lists,be,BE5
+full-test-04-Q41,full-test-04,41,1,D,Qualitative Risk Analysis,be,BE5
+full-test-04-Q42,full-test-04,42,1,B,Risk Register & Prompt Lists,be,BE5
+full-test-04-Q43,full-test-04,43,1,A,Project Charter,process,PR1
+full-test-04-Q44,full-test-04,44,1,D,Procurement Strategy & Contract Types,process,PR5
+full-test-04-Q45,full-test-04,45,1,C,Risk Register & Prompt Lists,be,BE5
+full-test-04-Q46,full-test-04,46,1,C,Servant Leadership,people,PE3
+full-test-04-Q47,full-test-04,47,1,B,Risk Register & Prompt Lists,be,BE5
+full-test-04-Q48,full-test-04,48,1,B,Qualitative Risk Analysis,be,BE5
+full-test-04-Q49,full-test-04,49,1,D,Qualitative Risk Analysis,be,BE5
+full-test-04-Q50,full-test-04,50,1,D,Risk Register & Prompt Lists,be,BE5
+full-test-04-Q51,full-test-04,51,1,C,Risk Appetite & Thresholds,be,BE5
+full-test-04-Q52,full-test-04,52,1,A,Risk Register & Prompt Lists,be,BE5
+full-test-04-Q53,full-test-04,53,1,C,Project Charter,process,PR1
+full-test-04-Q54,full-test-04,54,1,B,Risk Response - Threats / Negative,be,BE5
+full-test-04-Q55,full-test-04,55,1,D,Stakeholder (Bên liên quan),people,PE5
+full-test-04-Q56,full-test-04,56,1,C,Stakeholder (Bên liên quan),people,PE6
+full-test-04-Q57,full-test-04,57,2,A;B,Servant Leadership,people,PE4
+full-test-04-Q58,full-test-04,58,1,C,Stakeholder (Bên liên quan),people,PE4
+full-test-04-Q59,full-test-04,59,1,C,Conflict Management,people,PE1
+full-test-04-Q60,full-test-04,60,1,C,Stakeholder (Bên liên quan),people,PE6
+full-test-04-Q61,full-test-04,61,1,A,Stakeholder (Bên liên quan),people,PE4
+full-test-04-Q62,full-test-04,62,1,A,Stakeholder (Bên liên quan),people,PE4
+full-test-04-Q63,full-test-04,63,1,C,Iterative & Incremental Delivery,process,PR2
+full-test-04-Q64,full-test-04,64,2,C;D,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q65,full-test-04,65,3,A;B;C,Critical Path Method,process,PR8
+full-test-04-Q66,full-test-04,66,1,D,Baseline,process,PR9
+full-test-04-Q67,full-test-04,67,1,D,Cost Baseline,process,PR9
+full-test-04-Q68,full-test-04,68,1,B,Team Formation & Team Charter,people,PE3
+full-test-04-Q69,full-test-04,69,1,D,Baseline,process,PR9
+full-test-04-Q70,full-test-04,70,1,D,Resource Allocation,process,PR4
+full-test-04-Q71,full-test-04,71,1,B,Baseline,process,PR9
+full-test-04-Q72,full-test-04,72,1,B,Baseline,process,PR9
+full-test-04-Q73,full-test-04,73,1,D,Business Value & Project Selection Metrics,process,PR3
+full-test-04-Q74,full-test-04,74,1,D,Cost Baseline,process,PR6
+full-test-04-Q75,full-test-04,75,1,A,Critical Path Method,process,PR8
+full-test-04-Q76,full-test-04,76,1,B,Critical Path Method,process,PR8
+full-test-04-Q77,full-test-04,77,1,C,Critical Path Method,process,PR8
+full-test-04-Q78,full-test-04,78,1,D,Product Backlog & Scrum Artifacts,process,PR2
+full-test-04-Q79,full-test-04,79,1,B,Team Formation & Team Charter,people,PE3
+full-test-04-Q80,full-test-04,80,1,C,Agile Quality & Engineering Practices,process,PR7
+full-test-04-Q81,full-test-04,81,3,B;C;D,Kanban Method & Workflow Visualization,process,PR8
+full-test-04-Q82,full-test-04,82,1,B,Agile Metrics,process,PR9
+full-test-04-Q83,full-test-04,83,1,A,Product Backlog & Scrum Artifacts,be,BE4
+full-test-04-Q84,full-test-04,84,2,B;C,Predictive vs. Adaptive Delivery,process,PR8
+full-test-04-Q85,full-test-04,85,1,D,Product Backlog & Scrum Artifacts,process,PR2
+full-test-04-Q86,full-test-04,86,1,D,Quality Assurance vs. Quality Control,process,PR7
+full-test-04-Q87,full-test-04,87,1,B,Quality Assurance vs. Quality Control,process,PR7
+full-test-04-Q88,full-test-04,88,1,C,Quality Assurance vs. Quality Control,process,PR7
+full-test-04-Q89,full-test-04,89,1,C,Quality Assurance vs. Quality Control,process,PR7
+full-test-04-Q90,full-test-04,90,1,C,Political & Cultural Awareness & Influencing,people,PE6
+full-test-04-Q91,full-test-04,91,1,D,Quality Assurance vs. Quality Control,process,PR7
+full-test-04-Q92,full-test-04,92,1,B,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-04-Q93,full-test-04,93,1,B,Team Formation & Team Charter,people,PE3
+full-test-04-Q94,full-test-04,94,1,D,Empowerment & High-Performing Teams,people,PE3
+full-test-04-Q95,full-test-04,95,1,A,"Agile Coaching, Mentoring & Facilitation",people,PE4
+full-test-04-Q96,full-test-04,96,1,A,Kanban Method & Workflow Visualization,be,BE6
+full-test-04-Q97,full-test-04,97,1,B,Baseline,process,PR9
+full-test-04-Q98,full-test-04,98,1,A,Baseline,process,PR9
+full-test-04-Q99,full-test-04,99,2,B;D,Work Performance Data,process,PR9
+full-test-04-Q100,full-test-04,100,1,D,Empowerment & High-Performing Teams,people,PE3
+full-test-04-Q101,full-test-04,101,1,B,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-04-Q102,full-test-04,102,1,C,Empowerment & High-Performing Teams,people,PE3
+full-test-04-Q103,full-test-04,103,1,A,Resource Allocation,process,PR4
+full-test-04-Q104,full-test-04,104,1,D,Team Formation & Team Charter,people,PE3
+full-test-04-Q105,full-test-04,105,1,D,Resource Allocation,process,PR4
+full-test-04-Q106,full-test-04,106,1,D,Resource Allocation,process,PR4
+full-test-04-Q107,full-test-04,107,1,C,Resource Allocation,process,PR4
+full-test-04-Q108,full-test-04,108,1,D,Resource Allocation,process,PR4
+full-test-04-Q109,full-test-04,109,1,C,Resource Allocation,process,PR4
+full-test-04-Q110,full-test-04,110,2,A;C,Agile Metrics,process,PR9
+full-test-04-Q111,full-test-04,111,1,D,Resource Allocation,process,PR4
+full-test-04-Q112,full-test-04,112,2,B;C,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-04-Q113,full-test-04,113,1,C,Resource Allocation,process,PR4
+full-test-04-Q114,full-test-04,114,1,B,Resource Allocation,process,PR4
+full-test-04-Q115,full-test-04,115,1,B,Conflict Management,people,PE2
+full-test-04-Q116,full-test-04,116,1,C,Servant Leadership,people,PE3
+full-test-04-Q117,full-test-04,117,1,B,Resource Allocation,process,PR4
+full-test-04-Q118,full-test-04,118,1,B,Resource Allocation,process,PR4
+full-test-04-Q119,full-test-04,119,1,A,Political & Cultural Awareness & Influencing,people,PE3
+full-test-04-Q120,full-test-04,120,2,C;E,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-04-Q121,full-test-04,121,1,D,Product Backlog & Scrum Artifacts,be,BE4
+full-test-04-Q122,full-test-04,122,1,B,Product Backlog & Scrum Artifacts,be,BE4
+full-test-04-Q123,full-test-04,123,1,B,Resource Allocation,process,PR4
+full-test-04-Q124,full-test-04,124,1,A,Kanban Method & Workflow Visualization,be,BE4
+full-test-04-Q125,full-test-04,125,1,D,Resource Allocation,process,PR4
+full-test-04-Q126,full-test-04,126,1,B,Conflict Management,people,PE2
+full-test-04-Q127,full-test-04,127,1,B,Empowerment & High-Performing Teams,be,BE4
+full-test-04-Q128,full-test-04,128,1,D,Kanban Method & Workflow Visualization,people,PE8
+full-test-04-Q129,full-test-04,129,1,A,Servant Leadership,people,PE3
+full-test-04-Q130,full-test-04,130,2,C;E,Stakeholder (Bên liên quan),people,PE5
+full-test-04-Q131,full-test-04,131,1,D,Resource Allocation,process,PR4
+full-test-04-Q132,full-test-04,132,1,D,Stakeholder (Bên liên quan),people,PE6
+full-test-04-Q133,full-test-04,133,2,C;D,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q134,full-test-04,134,1,C,Sprint Retrospective & Kaizen,be,BE6
+full-test-04-Q135,full-test-04,135,1,B,Stakeholder (Bên liên quan),people,PE6
+full-test-04-Q136,full-test-04,136,1,D,Stakeholder (Bên liên quan),people,PE6
+full-test-04-Q137,full-test-04,137,1,C,Stakeholder (Bên liên quan),people,PE6
+full-test-04-Q138,full-test-04,138,1,B,Product Backlog & Scrum Artifacts,process,PR2
+full-test-04-Q139,full-test-04,139,1,D,Team Formation & Team Charter,people,PE3
+full-test-04-Q140,full-test-04,140,1,C,Political & Cultural Awareness & Influencing,people,PE3
+full-test-04-Q141,full-test-04,141,1,A,Sprint Retrospective & Kaizen,be,BE6
+full-test-04-Q142,full-test-04,142,1,A,Stakeholder (Bên liên quan),people,PE4
+full-test-04-Q143,full-test-04,143,2,A;C,Resource Allocation,process,PR4
+full-test-04-Q144,full-test-04,144,1,B,Resource Allocation,process,PR4
+full-test-04-Q145,full-test-04,145,2,A;B,Resource Allocation,process,PR4
+full-test-04-Q146,full-test-04,146,2,C;D,Team Formation & Team Charter,people,PE3
+full-test-04-Q147,full-test-04,147,1,A,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-04-Q148,full-test-04,148,1,B,Conflict Management,people,PE2
+full-test-04-Q149,full-test-04,149,2,C;D,Compliance & Compliance Audit,be,BE2
+full-test-04-Q150,full-test-04,150,2,C;D,Project Charter,process,PR1
+full-test-04-Q151,full-test-04,151,1,D,Iterative & Incremental Delivery,process,PR8
+full-test-04-Q152,full-test-04,152,1,A,Product Backlog & Scrum Artifacts,process,PR8
+full-test-04-Q153,full-test-04,153,2,B;C,Procurement Strategy & Contract Types,process,PR5
+full-test-04-Q154,full-test-04,154,2,A;D,Product Backlog & Scrum Artifacts,process,PR2
+full-test-04-Q155,full-test-04,155,2,A;B,Work Performance Data,process,PR9
+full-test-04-Q156,full-test-04,156,1,A,Product Backlog & Scrum Artifacts,process,PR8
+full-test-04-Q157,full-test-04,157,2,B;C,Empowerment & High-Performing Teams,people,PE3
+full-test-04-Q158,full-test-04,158,2,C;D,Sprint Retrospective & Kaizen,be,BE6
+full-test-04-Q159,full-test-04,159,1,A,Stakeholder (Bên liên quan),people,PE6
+full-test-04-Q160,full-test-04,160,2,A;D,Resource Allocation,process,PR4
+full-test-04-Q161,full-test-04,161,1,D,Cost Baseline,process,PR6
+full-test-04-Q162,full-test-04,162,2,A;B,Resource Allocation,process,PR4
+full-test-04-Q163,full-test-04,163,1,A,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q164,full-test-04,164,2,B;C,Kanban Method & Workflow Visualization,people,PE8
+full-test-04-Q165,full-test-04,165,2,B;D,Stakeholder (Bên liên quan),people,PE8
+full-test-04-Q166,full-test-04,166,1,C,Team Formation & Team Charter,people,PE3
+full-test-04-Q167,full-test-04,167,1,B,Conflict Management,people,PE2
+full-test-04-Q168,full-test-04,168,1,B,Conflict Management,people,PE2
+full-test-04-Q169,full-test-04,169,1,A,Stakeholder (Bên liên quan),people,PE4
+full-test-04-Q170,full-test-04,170,1,C,Conflict Management,people,PE2
+full-test-04-Q171,full-test-04,171,1,D,Stakeholder (Bên liên quan),people,PE4
+full-test-04-Q172,full-test-04,172,1,B,Stakeholder (Bên liên quan),people,PE5
+full-test-04-Q173,full-test-04,173,1,B,Servant Leadership,people,PE3
+full-test-04-Q174,full-test-04,174,1,B,Empowerment & High-Performing Teams,people,PE3
+full-test-04-Q175,full-test-04,175,1,D,Servant Leadership,people,PE3
+full-test-04-Q176,full-test-04,176,1,B,Product Backlog & Scrum Artifacts,be,BE4
+full-test-04-Q177,full-test-04,177,1,B,Product Backlog & Scrum Artifacts,be,BE4
+full-test-04-Q178,full-test-04,178,1,B,Product Backlog & Scrum Artifacts,be,BE4
+full-test-04-Q179,full-test-04,179,1,A,"Agile Coaching, Mentoring & Facilitation",people,PE3
+full-test-04-Q180,full-test-04,180,1,A,"Agile Coaching, Mentoring & Facilitation",people,PE3
+mini-pe1-be8-01-Q1,mini-pe1-be8-01,1,1,B,Stakeholder (Bên liên quan),people,PE1
+mini-pe1-be8-01-Q2,mini-pe1-be8-01,2,1,D,Product Backlog & Scrum Artifacts,people,PE1
+mini-pe1-be8-01-Q3,mini-pe1-be8-01,3,1,A,Stakeholder (Bên liên quan),people,PE1
+mini-pe1-be8-01-Q4,mini-pe1-be8-01,4,1,C,Product Backlog & Scrum Artifacts,people,PE1
+mini-pe1-be8-01-Q5,mini-pe1-be8-01,5,2,B;E,Stakeholder (Bên liên quan),people,PE1
+mini-pe1-be8-01-Q6,mini-pe1-be8-01,6,1,D,"Agile Coaching, Mentoring & Facilitation",people,PE1
+mini-pe1-be8-01-Q7,mini-pe1-be8-01,7,1,B,Benefits Management Plan & Realization,people,PE1
+mini-pe1-be8-01-Q8,mini-pe1-be8-01,8,1,A,"Agile Coaching, Mentoring & Facilitation",people,PE1
+mini-pe1-be8-01-Q9,mini-pe1-be8-01,9,1,C,Stakeholder (Bên liên quan),people,PE1
+mini-pe1-be8-01-Q10,mini-pe1-be8-01,10,2,A;D,Product Backlog & Scrum Artifacts,people,PE1
+mini-pe1-be8-01-Q11,mini-pe1-be8-01,11,1,D,Compliance & Compliance Audit,be,BE8
+mini-pe1-be8-01-Q12,mini-pe1-be8-01,12,1,B,Business Value & Project Selection Metrics,be,BE8
+mini-pe1-be8-01-Q13,mini-pe1-be8-01,13,2,C;E,Uncertainty & Agile Risk,be,BE8
+mini-pe1-be8-01-Q14,mini-pe1-be8-01,14,1,A,Uncertainty & Agile Risk,be,BE8
+mini-pe1-be8-01-Q15,mini-pe1-be8-01,15,1,C,Compliance & Compliance Audit,be,BE8

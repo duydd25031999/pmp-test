@@ -1,0 +1,6 @@
+﻿set_id,round,due_date,interval_days,status,session_id,note
+domain-people,2,2026-11-22,3,pending,,lượt đầu 2026-11-19; anh chọn ngày làm lại 2026-11-22; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại
+domain-process,2,2026-11-23,3,pending,,lượt đầu 2026-11-20; anh chọn ngày làm lại 2026-11-23; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại
+domain-business,2,2026-11-23,3,pending,,lượt đầu 2026-11-20; anh chọn ngày làm lại 2026-11-23; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại
+mini-cute-01,2,2026-11-24,3,pending,,lượt đầu
+mock-test-01,2,2026-11-26,3,pending,,lượt đầu; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại

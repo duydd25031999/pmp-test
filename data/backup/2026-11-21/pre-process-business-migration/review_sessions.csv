@@ -1,0 +1,4 @@
+﻿session_id,set_id,round,date,scope,n_questions,n_correct,minutes
+domain-people-r1,domain-people,1,2026-11-19,full,80,45,
+lms-process-r1,lms-process,1,2026-11-20,full,80,39,
+lms-business-r1,lms-business,1,2026-11-21,full,80,37,

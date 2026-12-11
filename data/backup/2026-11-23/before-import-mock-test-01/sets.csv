@@ -1,0 +1,5 @@
+﻿set_id,title,source,n_questions,minutes,status
+domain-business,Domain Business,lms,80,120,active
+domain-people,Domain People,lms,80,120,active
+domain-process,Domain Process,lms,80,120,active
+mini-cute-01,Mini-Cute 01,lms,10,20,active

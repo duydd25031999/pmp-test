@@ -1,0 +1,251 @@
+﻿date,session_id,round,question_ref,first_attempt,item_type,answer,correct,trap_type,key_phrase,why_best
+2026-11-19,domain-people-r1,1,domain-people-Q1,1,mcq,C,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q2,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q3,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q4,1,mcq,D,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q5,1,mcq,D,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q6,1,multi,E,0,R3;R5,(Answer - E) Submit a change request to expand the scope,implement compliance and design modifications
+2026-11-19,domain-people-r1,1,domain-people-Q7,1,mcq,C,0,R4,(Question) a single approach must be established,ask the sponsor to choose the better plan
+2026-11-19,domain-people-r1,1,domain-people-Q8,1,mcq,A,0,R3,(Answer - A) Identify the matter as a risk,check available budget reserves
+2026-11-19,domain-people-r1,1,domain-people-Q9,1,mcq,C,0,R4,(Question) Each stakeholder has provided their expectations for the project,document all expectations for transparency
+2026-11-19,domain-people-r1,1,domain-people-Q10,1,mcq,D,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q11,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q12,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q13,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q14,1,multi,D;E,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q15,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q16,1,mcq,A,0,R2;R4,(Question) the functionality of a key architectural component is unclear,Research regulatory requirements regarding the component
+2026-11-19,domain-people-r1,1,domain-people-Q17,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q18,1,mcq,C,0,R1,(Answer - C) reinforce the mindset and guide the behavior of team members,Demonstrate the principles of project management
+2026-11-19,domain-people-r1,1,domain-people-Q19,1,mcq,C,0,R2;R3,(Question) What should the project manager do first,assign and track this situation
+2026-11-19,domain-people-r1,1,domain-people-Q20,1,mcq,A,0,R2,(Question) This has been an ongoing issue despite previous discussions,Review the resource management plan
+2026-11-19,domain-people-r1,1,domain-people-Q21,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q22,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q23,1,mcq,D,0,R1;R2,(Question) they don't see the value,participation expectations through governance
+2026-11-19,domain-people-r1,1,domain-people-Q24,1,mcq,B,0,R2,(Question) amount of information that can be lost during the transfer to a new operations team,performing partial transfers as phases of the project are completed
+2026-11-19,domain-people-r1,1,domain-people-Q25,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q26,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q27,1,mcq,D,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q28,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q29,1,mcq,C,0,R5,(Answer - C) Use negotiation techniques,convince the product owner to prioritize
+2026-11-19,domain-people-r1,1,domain-people-Q30,1,mcq,C,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q31,1,mcq,B,0,R2;R5,(Answer - B) risk breakdown structure (RBS),prioritizes the risks associated with each approach
+2026-11-19,domain-people-r1,1,domain-people-Q32,1,mcq,C,0,R1,(Question) before the vendor begins working with the team,decision-making authority
+2026-11-19,domain-people-r1,1,domain-people-Q33,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q34,1,mcq,C,0,R2;R4,(Question) how previous project teams have managed the resources and labor requirements,scope baselines from previous projects with this scope
+2026-11-19,domain-people-r1,1,domain-people-Q35,1,mcq,C,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q36,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q37,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q38,1,mcq,A,0,R1;R2,(Question) What should the project manager aim to achieve when facilitating resolution,supplier maintains reasonable profit margins
+2026-11-19,domain-people-r1,1,domain-people-Q39,1,mcq,C,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q40,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q41,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q42,1,mcq,B,0,R4,(Question) allows the project to be completed in just three weeks,add more deliverables
+2026-11-19,domain-people-r1,1,domain-people-Q43,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q44,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q45,1,mcq,C,0,R1,(Question) applied systematically to the other through a knowledge transfer mechanism,complex tasks that save significant time
+2026-11-19,domain-people-r1,1,domain-people-Q46,1,mcq,C,0,R4,(Question) There's growing tension between the functional manager and the team regarding reporting accuracy,Examine the RACI matrix
+2026-11-19,domain-people-r1,1,domain-people-Q47,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q48,1,mcq,B,0,R2;R5,(Question) What should the project manager have done to prevent this complaint,the risk management plan
+2026-11-19,domain-people-r1,1,domain-people-Q49,1,mcq,C,0,R2,(Question) help bring the team to consensus,Assign a new team lead
+2026-11-19,domain-people-r1,1,domain-people-Q50,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q51,1,mcq,C,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q52,1,mcq,C,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q53,1,mcq,C,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q54,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q55,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q56,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q57,1,mcq,A,0,R2,(Question) a critical need for experienced team members to share their knowledge with newer resources,Hold brainstorming sessions
+2026-11-19,domain-people-r1,1,domain-people-Q58,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q59,1,mcq,C,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q60,1,mcq,D,0,R3,(Question) a clear picture of the relative importance of the various types of stakeholders,frequently changing membership
+2026-11-19,domain-people-r1,1,domain-people-Q61,1,mcq,C,0,R4,(Question) fails to respond to team questions within the required timeframes,mandatory response timeframes and escalation
+2026-11-19,domain-people-r1,1,domain-people-Q62,1,mcq,D,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q63,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q64,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q65,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q66,1,mcq,A,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q67,1,mcq,B,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q68,1,mcq,C,0,R1,(Question) 40% high-priority features and 60% nice-to-have enhancements,Conduct stakeholder workshops
+2026-11-19,domain-people-r1,1,domain-people-Q69,1,mcq,D,0,R3,(Question) implementing an adaptive approach,identify the ones that are outdated
+2026-11-19,domain-people-r1,1,domain-people-Q70,1,mcq,B,0,R2,(Question) engage the IT security officer based on the current level of power and interest,Manage the officer closely
+2026-11-19,domain-people-r1,1,domain-people-Q71,1,mcq,D,0,R1,(Question) The project manager must align stakeholder expectations,based on the amount of influence
+2026-11-19,domain-people-r1,1,domain-people-Q72,1,mcq,C,1,,,
+2026-11-19,domain-people-r1,1,domain-people-Q73,1,mcq,D,0,R2;R4,(Question) The sponsor confirms that the agencies are not backlogged,formal schedule change request
+2026-11-19,domain-people-r1,1,domain-people-Q74,1,mcq,B,0,R1;R2,(Question) address this knowledge gap and compliance risk,Conduct comprehensive technical review
+2026-11-19,domain-people-r1,1,domain-people-Q75,1,mcq,B,0,R2,(Question) reduce resistance and align perspectives proactively,customized stakeholder workshop
+2026-11-19,domain-people-r1,1,domain-people-Q76,1,mcq,C,0,R2,(Question) What should the project manager have done earlier to ensure that training was effective,user manual and FAQ documents
+2026-11-19,domain-people-r1,1,domain-people-Q77,1,mcq,A,0,R2;R3,(Question) who owns the benefits derived from the deliverable,Recognized the project sponsor
+2026-11-19,domain-people-r1,1,domain-people-Q78,1,mcq,D,0,R1,(Question) What should the project manager do to establish trust across the teams,according to cultural preferences
+2026-11-19,domain-people-r1,1,domain-people-Q79,1,mcq,B,0,R3;R5,(Answer - B) risk register,Document the availability issue
+2026-11-19,domain-people-r1,1,domain-people-Q80,1,mcq,D,0,R2,(Question) no additional time has been allocated for extended training or onboarding activities,documentary training videos
+2026-11-20,domain-process-r1,1,domain-process-Q1,1,mcq,B,0,R3;R5,(Answer - B) return on investment (ROI),tangible benefits and divide them by the total project expenses
+2026-11-20,domain-process-r1,1,domain-process-Q2,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q3,1,mcq,D,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q4,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q5,1,mcq,C,0,R4,(Question) how to control access to it,control mechanisms that are strict enough
+2026-11-20,domain-process-r1,1,domain-process-Q6,1,mcq,C,0,R3,(Question) include adequate contingency in the budget baseline,Develop justification for contingency reserves
+2026-11-20,domain-process-r1,1,domain-process-Q7,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q8,1,mcq,A,0,R3;R5,(Answer - A) work-in-progress limit,Create a performance metric
+2026-11-20,domain-process-r1,1,domain-process-Q9,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q10,1,mcq,A,0,R1,(Question) project closure is conducted in compliance with organizational and contractual procedures,release rented equipment formally
+2026-11-20,domain-process-r1,1,domain-process-Q11,1,mcq,A,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q12,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q13,1,mcq,B,0,R4,(Question) without a formal change request for an increase in costs,Continue execution without change
+2026-11-20,domain-process-r1,1,domain-process-Q14,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q15,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q16,1,mcq,C,0,R2;R5,(Question) effective in the very near term,update the risk register
+2026-11-20,domain-process-r1,1,domain-process-Q17,1,mcq,B,0,R1,(Question) governance-mandated closure activities remain incomplete,final feedback and lessons learned
+2026-11-20,domain-process-r1,1,domain-process-Q18,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q19,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q20,1,mcq,A,0,R2,(Question) What should the project manager have done to prevent this situation,monitored it during execution
+2026-11-20,domain-process-r1,1,domain-process-Q21,1,mcq,A,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q22,1,mcq,D,0,R4,"(Question) work will be delivered every two weeks, so no time sheets are required",from biweekly to weekly
+2026-11-20,domain-process-r1,1,domain-process-Q23,1,mcq,B,0,R1,(Answer - D) redefine MVP scope and adjust the release plan to launch earlier,defer noncritical features
+2026-11-20,domain-process-r1,1,domain-process-Q24,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q25,1,mcq,C,0,R4,(Question) stakeholders voice concerns about associated project risks and uncertainty,lowest overall risk exposure
+2026-11-20,domain-process-r1,1,domain-process-Q26,1,mcq,A,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q27,1,multi,A;C,0,R3,(Answer - A) reprioritize the scope,"reprioritize the scope, as needed, to address cost concerns"
+2026-11-20,domain-process-r1,1,domain-process-Q28,1,mcq,D,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q29,1,mcq,A,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q30,1,mcq,B,0,R5,(Answer - B) root cause analysis,assign responsibility for the failure and reallocate resources
+2026-11-20,domain-process-r1,1,domain-process-Q31,1,mcq,D,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q32,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q33,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q34,1,mcq,B,0,R4,(Question) show a single overall status metric,highlights only the positive values
+2026-11-20,domain-process-r1,1,domain-process-Q35,1,mcq,A,0,R3;R4,(Question) pressure from key stakeholders to demonstrate progress,evaluate progress against performance baselines and objectives
+2026-11-20,domain-process-r1,1,domain-process-Q36,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q37,1,mcq,B,0,R3;R5,(Answer - B) frequent quality audits and product defect tracking,frequent quality audits and product defect tracking
+2026-11-20,domain-process-r1,1,domain-process-Q38,1,mcq,D,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q39,1,mcq,D,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q40,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q41,1,mcq,A,0,R2,(Question) What should the project manager do first,Schedule high-risk and high-cost activities earlier
+2026-11-20,domain-process-r1,1,domain-process-Q42,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q43,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q44,1,mcq,B,0,R1;R3,(Question) closing off the entire development area during construction is not feasible,iterations on the project design phase
+2026-11-20,domain-process-r1,1,domain-process-Q45,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q46,1,mcq,D,0,R2,(Question) make these artifacts easily accessible,Hold workshops on how to use
+2026-11-20,domain-process-r1,1,domain-process-Q47,1,mcq,D,0,R4,(Question) public safety and compliance implications,Implement the safest technical solution
+2026-11-20,domain-process-r1,1,domain-process-Q48,1,mcq,A,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q49,1,mcq,C,0,R5,(Answer - C) net present value (NPV),as a measure of its success
+2026-11-20,domain-process-r1,1,domain-process-Q50,1,mcq,C,0,R2,(Question) What should the project manager have done to prevent this situation,thorough review of the project folder before sharing it
+2026-11-20,domain-process-r1,1,domain-process-Q51,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q52,1,mcq,B,0,R2;R4,(Question) weigh the expected value of the deliverables against the performance indices,detailed descriptions of all scope components
+2026-11-20,domain-process-r1,1,domain-process-Q53,1,mcq,A,0,R3,(Question) confirmation that work is being delivered as originally planned,performance index
+2026-11-20,domain-process-r1,1,domain-process-Q54,1,mcq,B,0,R5,(Answer - B) document the lessons learned,Research the causes
+2026-11-20,domain-process-r1,1,domain-process-Q55,1,mcq,A,0,R4,"(Question) In order to avoid delays, the project sponsor urges the supplier to continue work",Accept the supplier's work to protect the schedule
+2026-11-20,domain-process-r1,1,domain-process-Q56,1,mcq,D,0,R4,(Question) The project sponsor is pressuring the project manager to reduce scope to save money,scope could be reduced with little consequence
+2026-11-20,domain-process-r1,1,domain-process-Q57,1,mcq,A,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q58,1,mcq,C,0,R2;R4,(Question) The client notes that benefits should be evaluated only after feedback is obtained,before requesting additional budget
+2026-11-20,domain-process-r1,1,domain-process-Q59,1,mcq,C,0,R2,(Question) the contract requires the vendor to maintain named resources,Assign internal resources temporarily to fill the gap
+2026-11-20,domain-process-r1,1,domain-process-Q60,1,mcq,D,0,R4,(Question) The client is pushing for early product delivery,rank the tasks related to regulatory compliance secondary
+2026-11-20,domain-process-r1,1,domain-process-Q61,1,mcq,B,0,R4,(Question) Two critical milestones were delayed by four weeks,Report red status and suspend project activities
+2026-11-20,domain-process-r1,1,domain-process-Q62,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q63,1,mcq,A,0,R5,(Answer - A) key performance indicators (KPIs) from prior contracts as objective measures,(KPIs) from prior contracts
+2026-11-20,domain-process-r1,1,domain-process-Q64,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q65,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q66,1,mcq,B,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q67,1,mcq,A,0,R2,(Question) clarifying whether the customer's concerns are justified,investigate why the features were not delivered
+2026-11-20,domain-process-r1,1,domain-process-Q68,1,mcq,A,0,R1,(Question) The customer stresses that the magnitude of the project demands a more closely examined approach,in the project charter
+2026-11-20,domain-process-r1,1,domain-process-Q69,1,mcq,D,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q70,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q71,1,mcq,D,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q72,1,mcq,C,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q73,1,mcq,A,0,R2,(Question) The cause is not yet clear,offer solutions to the team members
+2026-11-20,domain-process-r1,1,domain-process-Q74,1,mcq,A,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q75,1,mcq,B,0,R3;R5,(Answer - B) contract type and procurement strategy,reassess contract type and procurement strategy
+2026-11-20,domain-process-r1,1,domain-process-Q76,1,mcq,D,0,R2,(Question) require more information about the project before making an investment,involve investors in various project
+2026-11-20,domain-process-r1,1,domain-process-Q77,1,mcq,D,1,,,
+2026-11-20,domain-process-r1,1,domain-process-Q78,1,mcq,A,0,R2,(Question) they have limited information about customer preferences,clear scope and schedule baseline
+2026-11-20,domain-process-r1,1,domain-process-Q79,1,mcq,A,0,R3,(Question) identify value components and measure the value of the project,A value breakdown structure
+2026-11-20,domain-process-r1,1,domain-process-Q80,1,mcq,A,0,R2,(Question) The project team is uncertain how the defect might affect the batch,reviewing adherence to the quality management plan
+2026-11-20,domain-business-r1,1,domain-business-Q1,1,mcq,C,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q2,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q3,1,mcq,A,0,R4,(Question) sponsor has requested immediate visibility on any anticipated delays and their business impact,evaluate political risks and develop strategies
+2026-11-20,domain-business-r1,1,domain-business-Q4,1,mcq,D,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q5,1,mcq,D,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q6,1,mcq,D,0,R5,(Answer - A) stakeholders early to identify potential risks,Establish a process for continuous risk identification
+2026-11-20,domain-business-r1,1,domain-business-Q7,1,mcq,C,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q8,1,mcq,B,0,R1;R3,(Question) The sponsor emphasizes the need for innovative measures to anticipate delivery risks,assess the quality of product delivery
+2026-11-20,domain-business-r1,1,domain-business-Q9,1,mcq,D,0,R3;R4,(Question) issue fall outside the project team’s authority,session to identify a solution
+2026-11-20,domain-business-r1,1,domain-business-Q10,1,mcq,A,0,R1,(Answer - D) change requests at a global level,Prevent authorization of change requests
+2026-11-20,domain-business-r1,1,domain-business-Q11,1,mcq,B,0,R4;R5,(Question) other departments ... do not use agile,introduce agile techniques across all departments
+2026-11-20,domain-business-r1,1,domain-business-Q12,1,mcq,B,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q13,1,mcq,C,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q14,1,mcq,D,0,R1;R2,(Answer - C) Identify critical tasks and dependencies,Adjust the project plan
+2026-11-20,domain-business-r1,1,domain-business-Q15,1,mcq,C,0,R3;R5,(Answer - D) update it with the latest conditions,document the incident for future review
+2026-11-20,domain-business-r1,1,domain-business-Q16,1,mcq,D,0,R3;R5,(Answer - A) regular risk review meetings with the team and stakeholders,sprint planning and retrospective ceremonies
+2026-11-20,domain-business-r1,1,domain-business-Q17,1,multi,B;E,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q18,1,mcq,B,0,R3,(Question) team may not fully understand,additional brainstorming sessions with the team
+2026-11-20,domain-business-r1,1,domain-business-Q19,1,mcq,C,0,R3,"(Question) however, warns that introducing the technology now might increase rework",before completing a structured impact evaluation
+2026-11-20,domain-business-r1,1,domain-business-Q20,1,mcq,C,0,R3;R5,(Answer - A) establish acceptable limits that meet regulatory,after thresholds have already been exceeded
+2026-11-20,domain-business-r1,1,domain-business-Q21,1,mcq,A,0,R5,(Answer - C) Assess how the delay impacts,notify all stakeholders
+2026-11-20,domain-business-r1,1,domain-business-Q22,1,mcq,D,0,R4,(Question) determine whether the review accurately captures faculty priorities,Launch a communication campaign
+2026-11-20,domain-business-r1,1,domain-business-Q23,1,mcq,B,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q24,1,mcq,C,0,R2;R5,(Awswer - A) Assess each project risk,Identify all potential risk owners
+2026-11-20,domain-business-r1,1,domain-business-Q25,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q26,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q27,1,mcq,B,0,R2,(Question) ambiguities may affect the ability to meet the agreed deadline,change request to extend the timeline
+2026-11-20,domain-business-r1,1,domain-business-Q28,1,mcq,C,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q29,1,mcq,A,0,R1,(Answer - C) Tailor stakeholder engagement strategies,Update methodologies as necessary
+2026-11-20,domain-business-r1,1,domain-business-Q30,1,mcq,B,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q31,1,mcq,B,0,R5,(Answer - D) Work with the sponsor to assess the value of the new technology,expect an expansion of scope and delays in the timeline
+2026-11-20,domain-business-r1,1,domain-business-Q32,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q33,1,mcq,C,0,R3,(Answer - B) Seek support from the project sponsor,acquiring company's product team
+2026-11-20,domain-business-r1,1,domain-business-Q34,1,mcq,C,0,R2,(Question) project manager do first to resolve this issue,stakeholder alignment on trade-offs
+2026-11-20,domain-business-r1,1,domain-business-Q35,1,mcq,A,0,R5,(Answer - C) Search the knowledge repositories,lessons learned register
+2026-11-20,domain-business-r1,1,domain-business-Q36,1,mcq,B,0,R4,(Question) new deliverable must be added due to recently passed legislation,not part of the defined exit criteria
+2026-11-20,domain-business-r1,1,domain-business-Q37,1,mcq,C,0,R3;R4,(Question) drastically different from the original mitigation plan and must be implemented as soon as possible,inform the stakeholders afterward
+2026-11-20,domain-business-r1,1,domain-business-Q38,1,mcq,C,0,R3,(Answer - D) Review the requested changes with the team,change request to the change control board
+2026-11-20,domain-business-r1,1,domain-business-Q39,1,mcq,A,0,R3;R5,(Answer - D) identify the types of changes that may require immediate action,scope modifications if conditions change
+2026-11-20,domain-business-r1,1,domain-business-Q40,1,mcq,C,0,R5,(Answer - D) Request a change to the stakeholder engagement plan,monitor stakeholder satisfaction across projects
+2026-11-20,domain-business-r1,1,domain-business-Q41,1,mcq,C,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q42,1,mcq,A,0,R1,(Answer - C) workshop ... review the new regulation and identify a resolution,Additional tasks required for the new regulation
+2026-11-20,domain-business-r1,1,domain-business-Q43,1,mcq,B,0,R2,(Question) unexpected material price increases and lengthy permit approval delays,"Revise the implementation plan, closely monitor changes"
+2026-11-20,domain-business-r1,1,domain-business-Q44,1,mcq,B,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q45,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q46,1,mcq,A,0,R1,(Answer - D) Speak with the product owner to prioritize compliance activities,prioritize them directly in the backlog
+2026-11-20,domain-business-r1,1,domain-business-Q47,1,mcq,B,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q48,1,mcq,B,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q49,1,mcq,A,0,R3,(Answer - C) detailed rationalization and a cost-impact analysis,indicating that the customer will cover all additional costs
+2026-11-20,domain-business-r1,1,domain-business-Q50,1,mcq,B,0,R2,(Question) proceeding without the permit,negotiate with local authorities while pausing
+2026-11-20,domain-business-r1,1,domain-business-Q51,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q52,1,mcq,A,0,R5,(Answer - D) Review the contract terms,Conduct a stakeholder impact analysis
+2026-11-20,domain-business-r1,1,domain-business-Q53,1,mcq,D,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q54,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q55,1,mcq,C,0,R3,(Answer - D) Conduct a cultural assessment,Launch training sessions
+2026-11-20,domain-business-r1,1,domain-business-Q56,1,mcq,D,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q57,1,mcq,D,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q58,1,mcq,C,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q59,1,mcq,D,0,R3,"(Answer - C) assess any impact on time, cost, and resources",Postpone the proposed changes
+2026-11-20,domain-business-r1,1,domain-business-Q60,1,mcq,A,0,R3,(Answer - C) procurement management plan’s vendor management practices,Increase the frequency of vendor status meetings
+2026-11-20,domain-business-r1,1,domain-business-Q61,1,mcq,A,0,R3,(Answer - D) organization’s quality repository,Ask the project sponsor to approve the checklists
+2026-11-20,domain-business-r1,1,domain-business-Q62,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q63,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q64,1,mcq,D,0,R3,(Answer - B) identify norms and behaviors that could affect protocol adoption,Develop and launch protocol training
+2026-11-20,domain-business-r1,1,domain-business-Q65,1,mcq,C,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q66,1,mcq,B,0,R5,(Answer - C) Evaluate the concern and submit a formal change request,Discuss potential impacts and persuade the test lead
+2026-11-20,domain-business-r1,1,domain-business-Q67,1,mcq,C,0,R4,(Question) receiving multiple out-of-scope requests from the client,provide a clearer explanation of the requests
+2026-11-20,domain-business-r1,1,domain-business-Q68,1,mcq,B,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q69,1,mcq,B,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q70,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q71,1,mcq,D,0,R1;R2,(Question) Some of the manager’s conventional practices are meeting resistance from the team,fully detailed schedule with clear milestones
+2026-11-20,domain-business-r1,1,domain-business-Q72,1,mcq,D,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q73,1,mcq,D,0,R5,(Answer - A) Review the risk register,add it to the bid documents
+2026-11-20,domain-business-r1,1,domain-business-Q74,1,mcq,B,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q75,1,mcq,D,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q76,1,mcq,A,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q77,1,mcq,C,1,,,
+2026-11-20,domain-business-r1,1,domain-business-Q78,1,mcq,A,0,R2,(Question) a team member raises concerns about the compliance of the technology being used,support from the information technology (IT) department
+2026-11-20,domain-business-r1,1,domain-business-Q79,1,mcq,B,0,R1;R2,(Question) integrate the project’s ethics policies into its governance framework,Update the integrated project management plan document
+2026-11-20,domain-business-r1,1,domain-business-Q80,1,mcq,D,1,,,
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q1,1,mcq,B,1,,,
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q2,1,mcq,A,1,,,
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q3,1,mcq,C,0,R3;R5,(Question) The HR manager refuses to authorize additional training costs,Reassign critical tasks to experienced team members
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q4,1,mcq,A,1,,,
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q5,1,mcq,D,0,R1;R3,(Answer - C) business benefits throughout the project life cycle against the baseline,post-implementation benefits realization review
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q6,1,mcq,D,1,,,
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q7,1,mcq,B,1,,,
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q8,1,mcq,B,0,R5,(Answer - A) Apply structured scenario planning techniques to anticipate multiple risks,Provide stakeholders with political risk updates
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q9,1,mcq,D,1,,,
+2026-11-21,mini-cute-01-r1,1,mini-cute-01-Q10,1,mcq,B,1,,,

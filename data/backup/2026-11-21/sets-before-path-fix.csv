@@ -1,0 +1,4 @@
+﻿set_id,title,source,domain_focus,n_questions,path,status
+lms-business,LMS Domain Business,lms,be,80,question-bank/domain-business/question.md,active
+lms-people,LMS Domain People,lms,people,80,question-bank/domain-people/lms-domain-people-question.md,active
+lms-process,LMS Domain Process,lms,process,80,question-bank/domain-process/lms-domain-process-question.md,active

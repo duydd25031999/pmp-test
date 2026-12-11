@@ -1,0 +1,13 @@
+﻿tag_id,learned,date,grade,next_date
+project,1,2026-11-22,,2026-11-25
+project,1,2026-11-25,2,2026-12-09
+stakeholder,1,2026-11-27,,2026-12-04
+icc,1,2026-11-28,,2026-12-05
+compliance,1,2026-11-30,,2026-12-07
+retrospective,1,2026-12-01,,2026-12-08
+stewardship,1,2026-12-02,,2026-12-09
+contract,1,2026-12-03,,2026-12-10
+stakeholder,1,2026-12-04,1,2026-12-18
+benefits-management,1,2026-12-04,,2026-12-11
+resource,1,2026-12-05,,2026-12-12
+conflict-management,1,2026-12-07,,2026-12-14

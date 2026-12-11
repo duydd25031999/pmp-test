@@ -1,0 +1,3 @@
+﻿set_id,round,due_date,interval_days,status,session_id,note
+lms-people,2,2026-11-23,3,pending,,"lượt đầu; không có ngày đủ thời gian trong 2 ngày tới (cần khoảng 100 phút); giữ ngày 2026-11-23, anh tự quyết; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại"
+lms-process,2,2026-11-24,3,pending,,"lượt đầu; không có ngày đủ thời gian trong 2 ngày tới (cần khoảng 100 phút); giữ ngày 2026-11-24, anh tự quyết; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại"

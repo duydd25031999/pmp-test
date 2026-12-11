@@ -1,0 +1,4 @@
+﻿set_id,title,source,domain_focus,n_questions,status
+domain-business,Domain Business,lms,be,80,active
+domain-people,Domain People,lms,people,80,active
+domain-process,Domain Process,lms,process,80,active

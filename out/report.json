@@ -1,0 +1,2892 @@
+{
+  "generated_at": "2026-12-10T22:04:09",
+  "today": "2026-12-10",
+  "data_status": {
+    "tables": {
+      "attempts": 975,
+      "questions": 655,
+      "sets": 8,
+      "review_sessions": 15,
+      "review_schedule": 14,
+      "tags": 45,
+      "tag_reviews": 11
+    },
+    "invalid_rows": {},
+    "attempts_unknown_task_code": 0,
+    "attempts_domain_only": 0,
+    "rule": "chỉ tính lượt làm đầu (first_attempt = 1) vào RI và heatmap"
+  },
+  "overview": {
+    "today": "2026-12-10",
+    "exam_date": "2027-01-18",
+    "days_left": 39,
+    "study_days_left": 38,
+    "day_no": 20,
+    "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+    "ri": {
+      "as_of": "2026-12-10",
+      "window": 150,
+      "window_by_domain": {
+        "people": 50,
+        "process": 62,
+        "be": 39
+      },
+      "n": 151,
+      "by_domain": {
+        "people": {
+          "n": 50,
+          "correct": 30,
+          "pct": 60.0
+        },
+        "process": {
+          "n": 62,
+          "correct": 32,
+          "pct": 51.6
+        },
+        "be": {
+          "n": 39,
+          "correct": 23,
+          "pct": 59.0
+        }
+      },
+      "status": "ok",
+      "value": 56.3,
+      "band": "red",
+      "basis": "attempts"
+    },
+    "ri_previous_week": {
+      "as_of": "2026-12-03",
+      "value": 42.4,
+      "basis": "attempts"
+    },
+    "ri_delta_7d": 13.9,
+    "light": "red",
+    "accuracy_by_domain": {
+      "people": {
+        "n": 241,
+        "correct": 135,
+        "pct": 56.0
+      },
+      "process": {
+        "n": 251,
+        "correct": 122,
+        "pct": 48.6
+      },
+      "be": {
+        "n": 163,
+        "correct": 75,
+        "pct": 46.0
+      }
+    },
+    "ri_bands": {
+      "green_min": 75,
+      "yellow_min": 65
+    },
+    "domain_below_warn": [
+      "people",
+      "process",
+      "be"
+    ],
+    "domain_warn_pct": 70,
+    "gates": {
+      "G1": {
+        "start": "2026-12-16",
+        "end": "2026-12-18",
+        "status": "upcoming",
+        "days_to_start": 6,
+        "days_to_deadline": 8,
+        "free_reschedule_until": "2026-12-18"
+      },
+      "G2": {
+        "date": "2027-01-06",
+        "status": "upcoming",
+        "days_to": 27,
+        "reschedule_fee_usd": 70
+      },
+      "lock_deadline": "2027-01-16",
+      "days_to_lock_deadline": 37
+    }
+  },
+  "progress": {
+    "as_of": "2026-12-09",
+    "today": {
+      "date": "2026-12-10",
+      "milestone": null,
+      "checkpoint": null,
+      "is_buffer": false
+    },
+    "questions": {
+      "status": "ok",
+      "done": 655,
+      "all_rounds": 975,
+      "target": {
+        "min": 1000,
+        "max": 1000
+      },
+      "expected_by_yesterday": 346.2,
+      "pace_ratio": 1.89
+    },
+    "next_checkpoints": [
+      {
+        "date": "2026-12-12",
+        "checkpoint": "mock",
+        "day_no": 22
+      },
+      {
+        "date": "2026-12-16",
+        "checkpoint": "G1",
+        "day_no": 26
+      },
+      {
+        "date": "2026-12-17",
+        "checkpoint": "G1",
+        "day_no": 27
+      },
+      {
+        "date": "2026-12-18",
+        "checkpoint": "G1",
+        "day_no": 28
+      }
+    ]
+  },
+  "heatmap": {
+    "status": "ok",
+    "window": 30,
+    "min_n": 10,
+    "red_below": 65,
+    "tasks": [
+      {
+        "task_code": "PE1",
+        "domain": "people",
+        "title": "Develop a common vision",
+        "n": 14,
+        "correct": 8,
+        "pct": 57.1,
+        "pct_raw": 57.1,
+        "status": "red",
+        "weight_pct": 4.12,
+        "n_all": 14
+      },
+      {
+        "task_code": "PE2",
+        "domain": "people",
+        "title": "Manage conflicts",
+        "n": 26,
+        "correct": 12,
+        "pct": 46.2,
+        "pct_raw": 46.2,
+        "status": "red",
+        "weight_pct": 4.12,
+        "n_all": 26
+      },
+      {
+        "task_code": "PE3",
+        "domain": "people",
+        "title": "Lead the project team",
+        "n": 30,
+        "correct": 19,
+        "pct": 63.3,
+        "pct_raw": 63.3,
+        "status": "red",
+        "weight_pct": 4.12,
+        "n_all": 79
+      },
+      {
+        "task_code": "PE4",
+        "domain": "people",
+        "title": "Engage stakeholders",
+        "n": 30,
+        "correct": 13,
+        "pct": 43.3,
+        "pct_raw": 43.3,
+        "status": "red",
+        "weight_pct": 4.12,
+        "n_all": 36
+      },
+      {
+        "task_code": "PE5",
+        "domain": "people",
+        "title": "Align stakeholder expectations",
+        "n": 21,
+        "correct": 10,
+        "pct": 47.6,
+        "pct_raw": 47.6,
+        "status": "red",
+        "weight_pct": 4.12,
+        "n_all": 21
+      },
+      {
+        "task_code": "PE6",
+        "domain": "people",
+        "title": "Manage stakeholder expectations",
+        "n": 20,
+        "correct": 12,
+        "pct": 60.0,
+        "pct_raw": 60.0,
+        "status": "red",
+        "weight_pct": 4.12,
+        "n_all": 20
+      },
+      {
+        "task_code": "PE7",
+        "domain": "people",
+        "title": "Help ensure knowledge transfer",
+        "n": 11,
+        "correct": 3,
+        "pct": 27.3,
+        "pct_raw": 27.3,
+        "status": "red",
+        "weight_pct": 4.12,
+        "n_all": 11
+      },
+      {
+        "task_code": "PE8",
+        "domain": "people",
+        "title": "Plan and manage communication",
+        "n": 30,
+        "correct": 19,
+        "pct": 63.3,
+        "pct_raw": 63.3,
+        "status": "red",
+        "weight_pct": 4.12,
+        "n_all": 34
+      },
+      {
+        "task_code": "PR1",
+        "domain": "process",
+        "title": "Develop an integrated project management plan and plan delivery",
+        "n": 30,
+        "correct": 17,
+        "pct": 56.7,
+        "pct_raw": 56.7,
+        "status": "red",
+        "weight_pct": 4.1,
+        "n_all": 36
+      },
+      {
+        "task_code": "PR2",
+        "domain": "process",
+        "title": "Develop and manage project scope",
+        "n": 28,
+        "correct": 19,
+        "pct": 67.9,
+        "pct_raw": 67.9,
+        "status": "ok",
+        "weight_pct": 4.1,
+        "n_all": 28
+      },
+      {
+        "task_code": "PR3",
+        "domain": "process",
+        "title": "Help ensure value-based delivery",
+        "n": 22,
+        "correct": 9,
+        "pct": 40.9,
+        "pct_raw": 40.9,
+        "status": "red",
+        "weight_pct": 4.1,
+        "n_all": 22
+      },
+      {
+        "task_code": "PR4",
+        "domain": "process",
+        "title": "Plan and manage resources",
+        "n": 30,
+        "correct": 12,
+        "pct": 40.0,
+        "pct_raw": 40.0,
+        "status": "red",
+        "weight_pct": 4.1,
+        "n_all": 37
+      },
+      {
+        "task_code": "PR5",
+        "domain": "process",
+        "title": "Plan and manage procurement",
+        "n": 20,
+        "correct": 9,
+        "pct": 45.0,
+        "pct_raw": 45.0,
+        "status": "red",
+        "weight_pct": 4.1,
+        "n_all": 20
+      },
+      {
+        "task_code": "PR6",
+        "domain": "process",
+        "title": "Plan and manage finance",
+        "n": 19,
+        "correct": 5,
+        "pct": 26.3,
+        "pct_raw": 26.3,
+        "status": "red",
+        "weight_pct": 4.1,
+        "n_all": 19
+      },
+      {
+        "task_code": "PR7",
+        "domain": "process",
+        "title": "Plan and optimize quality of products/deliverables",
+        "n": 24,
+        "correct": 13,
+        "pct": 54.2,
+        "pct_raw": 54.2,
+        "status": "red",
+        "weight_pct": 4.1,
+        "n_all": 24
+      },
+      {
+        "task_code": "PR8",
+        "domain": "process",
+        "title": "Plan and manage schedule",
+        "n": 20,
+        "correct": 12,
+        "pct": 60.0,
+        "pct_raw": 60.0,
+        "status": "red",
+        "weight_pct": 4.1,
+        "n_all": 20
+      },
+      {
+        "task_code": "PR9",
+        "domain": "process",
+        "title": "Evaluate project status",
+        "n": 30,
+        "correct": 16,
+        "pct": 53.3,
+        "pct_raw": 53.3,
+        "status": "red",
+        "weight_pct": 4.1,
+        "n_all": 35
+      },
+      {
+        "task_code": "PR10",
+        "domain": "process",
+        "title": "Manage project closure",
+        "n": 10,
+        "correct": 2,
+        "pct": 20.0,
+        "pct_raw": 20.0,
+        "status": "red",
+        "weight_pct": 4.1,
+        "n_all": 10
+      },
+      {
+        "task_code": "BE1",
+        "domain": "be",
+        "title": "Define and establish project governance",
+        "n": 14,
+        "correct": 9,
+        "pct": 64.3,
+        "pct_raw": 64.3,
+        "status": "red",
+        "weight_pct": 3.25,
+        "n_all": 14
+      },
+      {
+        "task_code": "BE2",
+        "domain": "be",
+        "title": "Plan and manage project compliance",
+        "n": 19,
+        "correct": 8,
+        "pct": 42.1,
+        "pct_raw": 42.1,
+        "status": "red",
+        "weight_pct": 3.25,
+        "n_all": 19
+      },
+      {
+        "task_code": "BE3",
+        "domain": "be",
+        "title": "Manage and control changes",
+        "n": 24,
+        "correct": 10,
+        "pct": 41.7,
+        "pct_raw": 41.7,
+        "status": "red",
+        "weight_pct": 3.25,
+        "n_all": 24
+      },
+      {
+        "task_code": "BE4",
+        "domain": "be",
+        "title": "Remove impediments and manage issues",
+        "n": 29,
+        "correct": 12,
+        "pct": 41.4,
+        "pct_raw": 41.4,
+        "status": "red",
+        "weight_pct": 3.25,
+        "n_all": 29
+      },
+      {
+        "task_code": "BE5",
+        "domain": "be",
+        "title": "Plan and manage risk",
+        "n": 30,
+        "correct": 15,
+        "pct": 50.0,
+        "pct_raw": 50.0,
+        "status": "red",
+        "weight_pct": 3.25,
+        "n_all": 32
+      },
+      {
+        "task_code": "BE6",
+        "domain": "be",
+        "title": "Continuous improvement",
+        "n": 22,
+        "correct": 8,
+        "pct": 36.4,
+        "pct_raw": 36.4,
+        "status": "red",
+        "weight_pct": 3.25,
+        "n_all": 22
+      },
+      {
+        "task_code": "BE7",
+        "domain": "be",
+        "title": "Support organizational change",
+        "n": 11,
+        "correct": 4,
+        "pct": 36.4,
+        "pct_raw": 36.4,
+        "status": "red",
+        "weight_pct": 3.25,
+        "n_all": 11
+      },
+      {
+        "task_code": "BE8",
+        "domain": "be",
+        "title": "Evaluate external business environment changes",
+        "n": 12,
+        "correct": 7,
+        "pct": 58.3,
+        "pct_raw": 58.3,
+        "status": "red",
+        "weight_pct": 3.25,
+        "n_all": 12
+      }
+    ],
+    "measured_tasks": 26,
+    "n_all": 655,
+    "n_without_task": 0,
+    "unmeasured_tasks": [],
+    "by_item_type": [
+      {
+        "value": "mcq",
+        "n": 30,
+        "pct": 66.7,
+        "status": "ok"
+      },
+      {
+        "value": "multi",
+        "n": 30,
+        "pct": 50.0,
+        "status": "ok"
+      }
+    ],
+    "priority_formula": "expected_loss_pts = weight_pct x (100 - pct) / 100; weight_pct = trọng số domain / số task trong domain"
+  },
+  "priorities": [
+    {
+      "rank": 1,
+      "task_code": "PR10",
+      "domain": "process",
+      "title": "Manage project closure",
+      "pct": 20.0,
+      "n": 10,
+      "weight_pct": 4.1,
+      "expected_loss_pts": 3.28,
+      "status": "red"
+    },
+    {
+      "rank": 2,
+      "task_code": "PR6",
+      "domain": "process",
+      "title": "Plan and manage finance",
+      "pct": 26.3,
+      "n": 19,
+      "weight_pct": 4.1,
+      "expected_loss_pts": 3.02,
+      "status": "red"
+    },
+    {
+      "rank": 3,
+      "task_code": "PE7",
+      "domain": "people",
+      "title": "Help ensure knowledge transfer",
+      "pct": 27.3,
+      "n": 11,
+      "weight_pct": 4.12,
+      "expected_loss_pts": 3.0,
+      "status": "red"
+    },
+    {
+      "rank": 4,
+      "task_code": "PR4",
+      "domain": "process",
+      "title": "Plan and manage resources",
+      "pct": 40.0,
+      "n": 30,
+      "weight_pct": 4.1,
+      "expected_loss_pts": 2.46,
+      "status": "red"
+    },
+    {
+      "rank": 5,
+      "task_code": "PR3",
+      "domain": "process",
+      "title": "Help ensure value-based delivery",
+      "pct": 40.9,
+      "n": 22,
+      "weight_pct": 4.1,
+      "expected_loss_pts": 2.42,
+      "status": "red"
+    }
+  ],
+  "errors": {
+    "status": "ok",
+    "total": 348,
+    "wrong_total": 397,
+    "by_cause": [
+      {
+        "code": "R3",
+        "label": "Không nắm rõ kiến thức của Tag",
+        "n": 139,
+        "pct": 39.9
+      },
+      {
+        "code": "R5",
+        "label": "Bị lừa bởi từ khóa trong lựa chọn",
+        "n": 83,
+        "pct": 23.9
+      },
+      {
+        "code": "R2",
+        "label": "Không hiểu câu hỏi",
+        "n": 73,
+        "pct": 21.0
+      },
+      {
+        "code": "R4",
+        "label": "Bị lừa bởi từ khóa trong câu hỏi",
+        "n": 52,
+        "pct": 14.9
+      },
+      {
+        "code": "R1",
+        "label": "Không hiểu các lựa chọn",
+        "n": 41,
+        "pct": 11.8
+      }
+    ],
+    "multi_cause": {
+      "n": 40
+    },
+    "groups": {
+      "comprehension": {
+        "codes": [
+          "R1",
+          "R2"
+        ],
+        "n": 106,
+        "pct": 30.5
+      },
+      "knowledge": {
+        "codes": [
+          "R3"
+        ],
+        "n": 139,
+        "pct": 39.9
+      },
+      "keyword": {
+        "codes": [
+          "R4",
+          "R5"
+        ],
+        "n": 132,
+        "pct": 37.9
+      }
+    },
+    "analyzed_rate": {
+      "status": "ok",
+      "wrong_first_attempts": 323,
+      "logged": 323,
+      "pct": 100.0
+    },
+    "top_tasks": [
+      {
+        "task_code": "PE3",
+        "domain": "people",
+        "n": 31
+      },
+      {
+        "task_code": "PR4",
+        "domain": "process",
+        "n": 23
+      },
+      {
+        "task_code": "BE5",
+        "domain": "be",
+        "n": 19
+      },
+      {
+        "task_code": "PE4",
+        "domain": "people",
+        "n": 19
+      },
+      {
+        "task_code": "BE4",
+        "domain": "be",
+        "n": 17
+      }
+    ],
+    "by_domain": {
+      "people": 108,
+      "process": 131,
+      "be": 109
+    },
+    "by_set": [
+      {
+        "set_id": "domain-business",
+        "n": 59,
+        "causes": {
+          "R1": 9,
+          "R2": 15,
+          "R3": 20,
+          "R4": 9,
+          "R5": 19
+        }
+      },
+      {
+        "set_id": "domain-people",
+        "n": 35,
+        "causes": {
+          "R1": 4,
+          "R2": 6,
+          "R3": 9,
+          "R4": 2,
+          "R5": 20
+        }
+      },
+      {
+        "set_id": "domain-process",
+        "n": 41,
+        "causes": {
+          "R1": 5,
+          "R2": 14,
+          "R3": 10,
+          "R4": 13,
+          "R5": 8
+        }
+      },
+      {
+        "set_id": "full-test-01",
+        "n": 105,
+        "causes": {
+          "R1": 16,
+          "R2": 7,
+          "R3": 55,
+          "R4": 15,
+          "R5": 15
+        }
+      },
+      {
+        "set_id": "full-test-04",
+        "n": 78,
+        "causes": {
+          "R1": 2,
+          "R2": 23,
+          "R3": 33,
+          "R4": 6,
+          "R5": 14
+        }
+      },
+      {
+        "set_id": "mini-cute-01",
+        "n": 3,
+        "causes": {
+          "R1": 1,
+          "R2": 0,
+          "R3": 2,
+          "R4": 0,
+          "R5": 2
+        }
+      },
+      {
+        "set_id": "mini-pe1-be8-01",
+        "n": 5,
+        "causes": {
+          "R1": 0,
+          "R2": 2,
+          "R3": 0,
+          "R4": 3,
+          "R5": 1
+        }
+      },
+      {
+        "set_id": "mock-test-01",
+        "n": 22,
+        "causes": {
+          "R1": 4,
+          "R2": 6,
+          "R3": 10,
+          "R4": 4,
+          "R5": 4
+        }
+      }
+    ],
+    "incomplete_entries": 0,
+    "missing_key_phrase": 0
+  },
+  "review_queue": {
+    "status": "ok",
+    "sets": {
+      "minutes_7d": {
+        "window_days": 7,
+        "days": [
+          {
+            "date": "2026-12-04",
+            "tests": [],
+            "total_min": 0,
+            "tests_without_minutes": 0
+          },
+          {
+            "date": "2026-12-05",
+            "tests": [],
+            "total_min": 0,
+            "tests_without_minutes": 0
+          },
+          {
+            "date": "2026-12-06",
+            "tests": [
+              {
+                "set_id": "full-test-04",
+                "title": "Full Test 04",
+                "sessions": 1,
+                "minutes": 225
+              }
+            ],
+            "total_min": 225,
+            "tests_without_minutes": 0
+          },
+          {
+            "date": "2026-12-07",
+            "tests": [],
+            "total_min": 0,
+            "tests_without_minutes": 0
+          },
+          {
+            "date": "2026-12-08",
+            "tests": [],
+            "total_min": 0,
+            "tests_without_minutes": 0
+          },
+          {
+            "date": "2026-12-09",
+            "tests": [
+              {
+                "set_id": "mini-pe1-be8-01",
+                "title": "Mini PE1 + BE8 (15 câu khó)",
+                "sessions": 1,
+                "minutes": 20
+              }
+            ],
+            "total_min": 20,
+            "tests_without_minutes": 0
+          },
+          {
+            "date": "2026-12-10",
+            "tests": [],
+            "total_min": 0,
+            "tests_without_minutes": 0
+          }
+        ],
+        "total_min": 245
+      },
+      "items": [
+        {
+          "set_id": "domain-business",
+          "title": "Domain Business",
+          "status": "active",
+          "n_questions": 80,
+          "rounds_done": 2,
+          "rounds": [
+            {
+              "round": 1,
+              "date": "2026-11-20",
+              "n": 80,
+              "correct": 37,
+              "pct": 46.2
+            },
+            {
+              "round": 2,
+              "date": "2026-12-01",
+              "n": 80,
+              "correct": 64,
+              "pct": 80.0
+            }
+          ],
+          "last_pct": 80.0,
+          "change_vs_previous_round": 33.8,
+          "next": {
+            "round": 3,
+            "due_date": "2026-12-15",
+            "interval_days": 14,
+            "note": "cách lượt 2 ít nhất 14 ngày; xếp lại theo quy tắc 3 lượt ngày 2026-12-08"
+          },
+          "due_today": false,
+          "overdue_days": 0,
+          "overdue_warn": false,
+          "not_started": false
+        },
+        {
+          "set_id": "domain-people",
+          "title": "Domain People",
+          "status": "active",
+          "n_questions": 80,
+          "rounds_done": 2,
+          "rounds": [
+            {
+              "round": 1,
+              "date": "2026-11-19",
+              "n": 80,
+              "correct": 45,
+              "pct": 56.2
+            },
+            {
+              "round": 2,
+              "date": "2026-11-28",
+              "n": 80,
+              "correct": 60,
+              "pct": 75.0
+            }
+          ],
+          "last_pct": 75.0,
+          "change_vs_previous_round": 18.8,
+          "next": {
+            "round": 3,
+            "due_date": "2026-12-16",
+            "interval_days": 14,
+            "note": "cách lượt 2 ít nhất 14 ngày; anh dời từ 2026-12-12 để tránh trùng Mock 1"
+          },
+          "due_today": false,
+          "overdue_days": 0,
+          "overdue_warn": false,
+          "not_started": false
+        },
+        {
+          "set_id": "domain-process",
+          "title": "Domain Process",
+          "status": "active",
+          "n_questions": 80,
+          "rounds_done": 2,
+          "rounds": [
+            {
+              "round": 1,
+              "date": "2026-11-20",
+              "n": 80,
+              "correct": 39,
+              "pct": 48.8
+            },
+            {
+              "round": 2,
+              "date": "2026-11-29",
+              "n": 80,
+              "correct": 58,
+              "pct": 72.5
+            }
+          ],
+          "last_pct": 72.5,
+          "change_vs_previous_round": 23.7,
+          "next": {
+            "round": 3,
+            "due_date": "2026-12-13",
+            "interval_days": 14,
+            "note": "cách lượt 2 ít nhất 14 ngày; xếp lại theo quy tắc 3 lượt ngày 2026-12-08"
+          },
+          "due_today": false,
+          "overdue_days": 0,
+          "overdue_warn": false,
+          "not_started": false
+        },
+        {
+          "set_id": "mini-cute-01",
+          "title": "Mini-Cute 01",
+          "status": "mastered",
+          "n_questions": 10,
+          "rounds_done": 3,
+          "rounds": [
+            {
+              "round": 1,
+              "date": "2026-11-21",
+              "n": 10,
+              "correct": 7,
+              "pct": 70.0
+            },
+            {
+              "round": 2,
+              "date": "2026-11-29",
+              "n": 10,
+              "correct": 9,
+              "pct": 90.0
+            },
+            {
+              "round": 3,
+              "date": "2026-11-30",
+              "n": 10,
+              "correct": 9,
+              "pct": 90.0
+            }
+          ],
+          "last_pct": 90.0,
+          "change_vs_previous_round": 0.0,
+          "next": null,
+          "due_today": false,
+          "overdue_days": 0,
+          "overdue_warn": false,
+          "not_started": false
+        },
+        {
+          "set_id": "mock-test-01",
+          "title": "Mock Test 01",
+          "status": "mastered",
+          "n_questions": 30,
+          "rounds_done": 3,
+          "rounds": [
+            {
+              "round": 1,
+              "date": "2026-11-23",
+              "n": 30,
+              "correct": 17,
+              "pct": 56.7
+            },
+            {
+              "round": 2,
+              "date": "2026-11-26",
+              "n": 30,
+              "correct": 21,
+              "pct": 70.0
+            },
+            {
+              "round": 3,
+              "date": "2026-11-30",
+              "n": 30,
+              "correct": 25,
+              "pct": 83.3
+            }
+          ],
+          "last_pct": 83.3,
+          "change_vs_previous_round": 13.3,
+          "next": null,
+          "due_today": false,
+          "overdue_days": 0,
+          "overdue_warn": false,
+          "not_started": false
+        },
+        {
+          "set_id": "full-test-01",
+          "title": "Full Test 01",
+          "status": "active",
+          "n_questions": 180,
+          "rounds_done": 1,
+          "rounds": [
+            {
+              "round": 1,
+              "date": "2026-11-24",
+              "n": 180,
+              "correct": 75,
+              "pct": 41.7
+            }
+          ],
+          "last_pct": 41.7,
+          "change_vs_previous_round": null,
+          "next": {
+            "round": 2,
+            "due_date": "2026-12-01",
+            "interval_days": 7,
+            "note": "cách lượt 1 ít nhất 7 ngày; xếp lại theo quy tắc 3 lượt ngày 2026-12-08; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại"
+          },
+          "due_today": true,
+          "overdue_days": 9,
+          "overdue_warn": true,
+          "not_started": false
+        },
+        {
+          "set_id": "full-test-04",
+          "title": "Full Test 04",
+          "status": "active",
+          "n_questions": 180,
+          "rounds_done": 1,
+          "rounds": [
+            {
+              "round": 1,
+              "date": "2026-12-06",
+              "n": 180,
+              "correct": 102,
+              "pct": 56.7
+            }
+          ],
+          "last_pct": 56.7,
+          "change_vs_previous_round": null,
+          "next": {
+            "round": 2,
+            "due_date": "2026-12-14",
+            "interval_days": 7,
+            "note": "cách lượt 1 ít nhất 7 ngày; xếp lại theo quy tắc 3 lượt ngày 2026-12-08; dời 1 ngày để đủ thời gian và không trùng đề khác; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại"
+          },
+          "due_today": false,
+          "overdue_days": 0,
+          "overdue_warn": false,
+          "not_started": false
+        },
+        {
+          "set_id": "mini-pe1-be8-01",
+          "title": "Mini PE1 + BE8 (15 câu khó)",
+          "status": "active",
+          "n_questions": 15,
+          "rounds_done": 1,
+          "rounds": [
+            {
+              "round": 1,
+              "date": "2026-12-09",
+              "n": 15,
+              "correct": 10,
+              "pct": 66.7
+            }
+          ],
+          "last_pct": 66.7,
+          "change_vs_previous_round": null,
+          "next": {
+            "round": 2,
+            "due_date": "2026-12-17",
+            "interval_days": 7,
+            "note": "cách lượt 1 ít nhất 7 ngày; dời 1 ngày để đủ thời gian và không trùng đề khác"
+          },
+          "due_today": false,
+          "overdue_days": 0,
+          "overdue_warn": false,
+          "not_started": false
+        }
+      ],
+      "due": [
+        "full-test-01"
+      ],
+      "overdue": [
+        "full-test-01"
+      ],
+      "overdue_warn": [
+        "full-test-01"
+      ],
+      "not_started": [],
+      "mastered": [
+        "mini-cute-01",
+        "mock-test-01"
+      ],
+      "overdue_warn_days": 3,
+      "gaps_days": [
+        7,
+        14
+      ],
+      "status": "ok"
+    },
+    "question_outcomes": {
+      "counts": {
+        "stable": 103,
+        "learned": 113,
+        "regressed": 39,
+        "persistent": 25
+      },
+      "by_set": {
+        "domain-business": {
+          "stable": 27,
+          "learned": 37,
+          "regressed": 10,
+          "persistent": 6
+        },
+        "domain-people": {
+          "stable": 27,
+          "learned": 33,
+          "regressed": 18,
+          "persistent": 2
+        },
+        "domain-process": {
+          "stable": 31,
+          "learned": 27,
+          "regressed": 8,
+          "persistent": 14
+        },
+        "mini-cute-01": {
+          "stable": 6,
+          "learned": 3,
+          "regressed": 1,
+          "persistent": 0
+        },
+        "mock-test-01": {
+          "stable": 12,
+          "learned": 13,
+          "regressed": 2,
+          "persistent": 3
+        }
+      },
+      "persistent": [
+        {
+          "question_ref": "domain-business-Q22",
+          "task_code": "BE7",
+          "rounds": 2,
+          "answers": [
+            "D",
+            "D"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-business-Q29",
+          "task_code": "BE6",
+          "rounds": 2,
+          "answers": [
+            "A",
+            "A"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-business-Q31",
+          "task_code": "BE8",
+          "rounds": 2,
+          "answers": [
+            "B",
+            "B"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-business-Q39",
+          "task_code": "BE8",
+          "rounds": 2,
+          "answers": [
+            "A",
+            "A"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-business-Q50",
+          "task_code": "BE2",
+          "rounds": 2,
+          "answers": [
+            "B",
+            "B"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-business-Q60",
+          "task_code": "BE6",
+          "rounds": 2,
+          "answers": [
+            "A",
+            "A"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-people-Q69",
+          "task_code": "PE6",
+          "rounds": 2,
+          "answers": [
+            "D",
+            "D"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-people-Q74",
+          "task_code": "PE7",
+          "rounds": 2,
+          "answers": [
+            "B",
+            "B"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q16",
+          "task_code": "PR2",
+          "rounds": 2,
+          "answers": [
+            "C",
+            "C"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q22",
+          "task_code": "PR4",
+          "rounds": 2,
+          "answers": [
+            "D",
+            "D"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q23",
+          "task_code": "PR3",
+          "rounds": 2,
+          "answers": [
+            "B",
+            "B"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q25",
+          "task_code": "PR3",
+          "rounds": 2,
+          "answers": [
+            "C",
+            "C"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q27",
+          "task_code": "PR6",
+          "rounds": 2,
+          "answers": [
+            "A;C",
+            "A;C"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q30",
+          "task_code": "PR10",
+          "rounds": 2,
+          "answers": [
+            "B",
+            "B"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q37",
+          "task_code": "PR7",
+          "rounds": 2,
+          "answers": [
+            "B",
+            "B"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q50",
+          "task_code": "PR9",
+          "rounds": 2,
+          "answers": [
+            "C",
+            "C"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q52",
+          "task_code": "PR6",
+          "rounds": 2,
+          "answers": [
+            "B",
+            "B"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q53",
+          "task_code": "PR9",
+          "rounds": 2,
+          "answers": [
+            "A",
+            "A"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q58",
+          "task_code": "PR2",
+          "rounds": 2,
+          "answers": [
+            "C",
+            "C"
+          ],
+          "same_wrong_answer": true
+        },
+        {
+          "question_ref": "domain-process-Q60",
+          "task_code": "PR4",
+          "rounds": 2,
+          "answers": [
+            "D",
+            "D"
+          ],
+          "same_wrong_answer": true
+        }
+      ],
+      "persistent_same_wrong_answer": 25,
+      "rule": "dựa trên hai lượt gần nhất của mỗi câu; chỉ xét câu có từ 2 lượt trở lên",
+      "status": "ok"
+    }
+  },
+  "tag_review": {
+    "status": "ok",
+    "total": 45,
+    "learned": 9,
+    "unlearned": 36,
+    "due": 6,
+    "overdue": 5,
+    "daily_max": 10,
+    "gaps_days": [
+      7,
+      14
+    ],
+    "by_times": {
+      "1": 7,
+      "2": 2,
+      "3": 0
+    },
+    "reviews_7d": 1,
+    "queue": [
+      {
+        "tag_id": "icc",
+        "keyword": "Integrated Change Control",
+        "file": "knowledge/pmp_icc.md",
+        "questions_n": 18,
+        "questions_wrong": 11,
+        "times": 1,
+        "due": "2026-12-05",
+        "overdue_days": 5,
+        "n_reviews": 0,
+        "lapses": 0
+      },
+      {
+        "tag_id": "compliance",
+        "keyword": "Compliance & Compliance Audit",
+        "file": "knowledge/pmp_compliance.md",
+        "questions_n": 28,
+        "questions_wrong": 13,
+        "times": 1,
+        "due": "2026-12-07",
+        "overdue_days": 3,
+        "n_reviews": 0,
+        "lapses": 0
+      },
+      {
+        "tag_id": "retrospective",
+        "keyword": "Sprint Retrospective & Kaizen",
+        "file": "knowledge/pmp_retrospective.md",
+        "questions_n": 25,
+        "questions_wrong": 14,
+        "times": 1,
+        "due": "2026-12-08",
+        "overdue_days": 2,
+        "n_reviews": 0,
+        "lapses": 0
+      },
+      {
+        "tag_id": "stewardship",
+        "keyword": "Stewardship, Governance & PMBOK 7th Principles",
+        "file": "knowledge/pmp_stewardship.md",
+        "questions_n": 14,
+        "questions_wrong": 8,
+        "times": 1,
+        "due": "2026-12-09",
+        "overdue_days": 1,
+        "n_reviews": 0,
+        "lapses": 0
+      },
+      {
+        "tag_id": "project",
+        "keyword": "Project (Dự án)",
+        "file": "knowledge/pmp_project.md",
+        "questions_n": 3,
+        "questions_wrong": 2,
+        "times": 2,
+        "due": "2026-12-09",
+        "overdue_days": 1,
+        "n_reviews": 1,
+        "lapses": 0
+      },
+      {
+        "tag_id": "contract",
+        "keyword": "Procurement Strategy & Contract Types",
+        "file": "knowledge/pmp_contract.md",
+        "questions_n": 21,
+        "questions_wrong": 12,
+        "times": 1,
+        "due": "2026-12-10",
+        "overdue_days": 0,
+        "n_reviews": 0,
+        "lapses": 0
+      }
+    ],
+    "queue_hidden": 0,
+    "overdue_items": [
+      {
+        "tag_id": "icc",
+        "keyword": "Integrated Change Control",
+        "file": "knowledge/pmp_icc.md",
+        "questions_n": 18,
+        "questions_wrong": 11,
+        "times": 1,
+        "due": "2026-12-05",
+        "overdue_days": 5,
+        "n_reviews": 0,
+        "lapses": 0
+      },
+      {
+        "tag_id": "compliance",
+        "keyword": "Compliance & Compliance Audit",
+        "file": "knowledge/pmp_compliance.md",
+        "questions_n": 28,
+        "questions_wrong": 13,
+        "times": 1,
+        "due": "2026-12-07",
+        "overdue_days": 3,
+        "n_reviews": 0,
+        "lapses": 0
+      },
+      {
+        "tag_id": "retrospective",
+        "keyword": "Sprint Retrospective & Kaizen",
+        "file": "knowledge/pmp_retrospective.md",
+        "questions_n": 25,
+        "questions_wrong": 14,
+        "times": 1,
+        "due": "2026-12-08",
+        "overdue_days": 2,
+        "n_reviews": 0,
+        "lapses": 0
+      },
+      {
+        "tag_id": "stewardship",
+        "keyword": "Stewardship, Governance & PMBOK 7th Principles",
+        "file": "knowledge/pmp_stewardship.md",
+        "questions_n": 14,
+        "questions_wrong": 8,
+        "times": 1,
+        "due": "2026-12-09",
+        "overdue_days": 1,
+        "n_reviews": 0,
+        "lapses": 0
+      },
+      {
+        "tag_id": "project",
+        "keyword": "Project (Dự án)",
+        "file": "knowledge/pmp_project.md",
+        "questions_n": 3,
+        "questions_wrong": 2,
+        "times": 2,
+        "due": "2026-12-09",
+        "overdue_days": 1,
+        "n_reviews": 1,
+        "lapses": 0
+      }
+    ],
+    "to_learn": [
+      {
+        "tag_id": "conflict-management",
+        "keyword": "Conflict Management",
+        "file": "knowledge/pmp_conflict-management.md",
+        "questions_n": 28,
+        "questions_wrong": 13
+      },
+      {
+        "tag_id": "coaching",
+        "keyword": "Agile Coaching, Mentoring & Facilitation",
+        "file": "knowledge/pmp_coaching.md",
+        "questions_n": 25,
+        "questions_wrong": 11
+      },
+      {
+        "tag_id": "cost-baseline",
+        "keyword": "Cost Baseline",
+        "file": "knowledge/pmp_cost-baseline.md",
+        "questions_n": 12,
+        "questions_wrong": 11
+      },
+      {
+        "tag_id": "empowerment",
+        "keyword": "Empowerment & High-Performing Teams",
+        "file": "knowledge/pmp_empowerment.md",
+        "questions_n": 21,
+        "questions_wrong": 11
+      },
+      {
+        "tag_id": "qa_qc",
+        "keyword": "Quality Assurance vs. Quality Control",
+        "file": "knowledge/pmp_qa_qc.md",
+        "questions_n": 21,
+        "questions_wrong": 10
+      }
+    ],
+    "forgetful": []
+  },
+  "roadmap": {
+    "status": "ok",
+    "as_of": "2026-12-10",
+    "day_no": 20,
+    "total_days": 57,
+    "current_phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+    "phases": [
+      {
+        "phase": "P1 Initial - Bắt đầu và thử nghiệm",
+        "code": "P1",
+        "goals": {
+          "goals": [
+            {
+              "key": "full_tests",
+              "text": "Làm ít nhất 1 bài test full (180 câu)",
+              "have": 2,
+              "need": 1,
+              "met": true
+            },
+            {
+              "key": "sets_retaken",
+              "text": "Làm lại ít nhất 1 bài test (bất kỳ) lần 2",
+              "have": 5,
+              "need": 1,
+              "met": true
+            },
+            {
+              "key": "tags_reviewed",
+              "text": "Ôn ít nhất 3 tag kiến thức",
+              "have": 9,
+              "need": 3,
+              "met": true
+            },
+            {
+              "key": "tags_reviewed_twice",
+              "text": "Ôn ít nhất 1 tag đến lần thứ 2",
+              "have": 2,
+              "need": 1,
+              "met": true
+            }
+          ],
+          "met": 4,
+          "total": 4,
+          "all_met": true
+        },
+        "status": "done",
+        "start": "2026-11-21",
+        "end": "2026-11-27",
+        "days": 7,
+        "day_from": 1,
+        "day_to": 7,
+        "study_days": 7,
+        "buffer_days": 0,
+        "checkpoints": [],
+        "questions": {
+          "done": 220,
+          "expected": 135,
+          "expected_to_date": 135
+        }
+      },
+      {
+        "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+        "code": "P2",
+        "goals": {
+          "goals": [
+            {
+              "key": "heatmap_all_tasks",
+              "text": "Heatmap đủ dữ liệu ở cả 26 task (mỗi task từ 10 câu)",
+              "have": 26,
+              "need": 26,
+              "met": true,
+              "missing": []
+            },
+            {
+              "key": "top_wrong_tags_reviewed",
+              "text": "Ôn 10 tag có nhiều câu sai nhất",
+              "have": 6,
+              "need": 10,
+              "met": false,
+              "missing": [
+                "Conflict Management",
+                "Agile Coaching, Mentoring & Facilitation",
+                "Cost Baseline",
+                "Empowerment & High-Performing Teams"
+              ]
+            }
+          ],
+          "met": 1,
+          "total": 2,
+          "all_met": false
+        },
+        "status": "done",
+        "start": "2026-11-28",
+        "end": "2026-12-04",
+        "days": 7,
+        "day_from": 8,
+        "day_to": 14,
+        "study_days": 6,
+        "buffer_days": 1,
+        "checkpoints": [],
+        "questions": {
+          "done": 0,
+          "expected": 115,
+          "expected_to_date": 115
+        }
+      },
+      {
+        "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+        "code": "P3",
+        "goals": {
+          "goals": [
+            {
+              "key": "questions",
+              "text": "Làm ít nhất 700 câu hỏi lượt đầu (70% mục tiêu 1000 câu)",
+              "have": 655,
+              "need": 700,
+              "met": false
+            }
+          ],
+          "met": 0,
+          "total": 1,
+          "all_met": false
+        },
+        "status": "current",
+        "start": "2026-12-05",
+        "end": "2026-12-18",
+        "days": 14,
+        "day_from": 15,
+        "day_to": 28,
+        "study_days": 13,
+        "buffer_days": 1,
+        "checkpoints": [
+          {
+            "date": "2026-12-12",
+            "checkpoint": "mock"
+          },
+          {
+            "date": "2026-12-16",
+            "checkpoint": "G1"
+          },
+          {
+            "date": "2026-12-17",
+            "checkpoint": "G1"
+          },
+          {
+            "date": "2026-12-18",
+            "checkpoint": "G1"
+          }
+        ],
+        "questions": {
+          "done": 195,
+          "expected": 250,
+          "expected_to_date": 96
+        }
+      },
+      {
+        "phase": "P4 Vá lỗ hổng",
+        "code": "P4",
+        "goals": {
+          "goals": [
+            {
+              "key": "heatmap_tasks_ok",
+              "text": "Ít nhất 10 task heatmap đạt mức chấp nhận được (từ 65%)",
+              "have": 1,
+              "need": 10,
+              "met": false
+            },
+            {
+              "key": "all_tags_learned",
+              "text": "Học qua lần 1 tất cả 45 tag kiến thức",
+              "have": 9,
+              "need": 45,
+              "met": false
+            }
+          ],
+          "met": 0,
+          "total": 2,
+          "all_met": false
+        },
+        "status": "upcoming",
+        "start": "2026-12-19",
+        "end": "2027-01-01",
+        "days": 14,
+        "day_from": 29,
+        "day_to": 42,
+        "study_days": 11,
+        "buffer_days": 3,
+        "checkpoints": [
+          {
+            "date": "2026-12-27",
+            "checkpoint": "mock"
+          }
+        ],
+        "questions": {
+          "done": 0,
+          "expected": 212,
+          "expected_to_date": 0
+        }
+      },
+      {
+        "phase": "P5 Luyện bền và ôn lỗi",
+        "code": "P5",
+        "goals": {
+          "goals": [
+            {
+              "key": "questions",
+              "text": "Đạt 100% mục tiêu câu hỏi (1000 câu lượt đầu)",
+              "have": 655,
+              "need": 1000,
+              "met": false
+            }
+          ],
+          "met": 0,
+          "total": 1,
+          "all_met": false
+        },
+        "status": "upcoming",
+        "start": "2027-01-02",
+        "end": "2027-01-08",
+        "days": 7,
+        "day_from": 43,
+        "day_to": 49,
+        "study_days": 7,
+        "buffer_days": 0,
+        "checkpoints": [
+          {
+            "date": "2027-01-03",
+            "checkpoint": "mock"
+          },
+          {
+            "date": "2027-01-06",
+            "checkpoint": "G2"
+          }
+        ],
+        "questions": {
+          "done": 0,
+          "expected": 135,
+          "expected_to_date": 0
+        }
+      },
+      {
+        "phase": "P6 Giai đoạn cuối",
+        "code": "P6",
+        "goals": {
+          "goals": [],
+          "met": 0,
+          "total": 0,
+          "all_met": null
+        },
+        "status": "upcoming",
+        "start": "2027-01-09",
+        "end": "2027-01-16",
+        "days": 8,
+        "day_from": 50,
+        "day_to": 57,
+        "study_days": 8,
+        "buffer_days": 0,
+        "checkpoints": [
+          {
+            "date": "2027-01-09",
+            "checkpoint": "mock"
+          }
+        ],
+        "questions": {
+          "done": 0,
+          "expected": 154,
+          "expected_to_date": 0
+        }
+      }
+    ],
+    "goal_phase": {
+      "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+      "code": "P2",
+      "met": 1,
+      "total": 2,
+      "missing": [
+        "Ôn 10 tag có nhiều câu sai nhất"
+      ]
+    },
+    "milestones": [
+      {
+        "date": "2026-12-11",
+        "kind": "buffer",
+        "label": "Ngày dự phòng",
+        "days_to": 1
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "mock",
+        "label": "Mock 1",
+        "days_to": 2
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "gate",
+        "label": "G1: cổng Go/No-go, đổi lịch miễn phí đến hết 18/12/2026",
+        "days_to": 6
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "buffer",
+        "label": "Ngày dự phòng",
+        "days_to": 15
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "mock",
+        "label": "Mock 2",
+        "days_to": 17
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "buffer",
+        "label": "Ngày dự phòng",
+        "days_to": 21
+      },
+      {
+        "date": "2027-01-01",
+        "kind": "buffer",
+        "label": "Ngày dự phòng",
+        "days_to": 22
+      },
+      {
+        "date": "2027-01-03",
+        "kind": "mock",
+        "label": "Mock 3",
+        "days_to": 24
+      },
+      {
+        "date": "2027-01-06",
+        "kind": "gate",
+        "label": "G2: cổng Go/No-go, đổi lịch US$70",
+        "days_to": 27
+      },
+      {
+        "date": "2027-01-09",
+        "kind": "mock",
+        "label": "Mock 4",
+        "days_to": 30
+      },
+      {
+        "date": "2027-01-16",
+        "kind": "lock",
+        "label": "Hạn khóa lịch thi",
+        "days_to": 37
+      },
+      {
+        "date": "2027-01-18",
+        "kind": "exam",
+        "label": "Ngày thi",
+        "days_to": 39
+      }
+    ],
+    "todo": {
+      "from": "2026-12-05",
+      "to": "2026-12-11",
+      "days": 7,
+      "week": {
+        "week": 3,
+        "day_from": 15,
+        "day_to": 21,
+        "phases": [
+          "P3 Đạt đủ tài nguyên ôn tập tối thiểu"
+        ]
+      },
+      "items": [
+        {
+          "key": "review:full-test-01:2",
+          "kind": "review",
+          "date": "2026-12-01",
+          "text": "Làm lại đề full-test-01 lượt 2",
+          "minutes": 240,
+          "set_id": "full-test-01",
+          "round": 2,
+          "done": false,
+          "overdue": true,
+          "days_late": 9
+        },
+        {
+          "key": "week:2026-11-28",
+          "kind": "week",
+          "date": "2026-12-04",
+          "week": 2,
+          "start": "2026-11-28",
+          "end": "2026-12-04",
+          "day_from": 8,
+          "day_to": 14,
+          "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+          "text": "Tuần 2 (D8-D14): hoàn thành P2: heatmap đủ dữ liệu ở cả 26 task, ôn xong 10 tag có nhiều câu sai nhất, dọn các lượt làm lại đề quá hạn theo lịch hiện có",
+          "done": false,
+          "overdue": true,
+          "days_late": 6
+        },
+        {
+          "key": "week:2026-12-05",
+          "kind": "week",
+          "date": "2026-12-11",
+          "week": 3,
+          "start": "2026-12-05",
+          "end": "2026-12-11",
+          "day_from": 15,
+          "day_to": 21,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "text": "Tuần 3 (D15-D21): bắt đầu P3: tích lũy câu lượt đầu hướng tới 700 câu (đủ tài nguyên ôn tập tối thiểu); dự phòng 11/12",
+          "done": false,
+          "overdue": false,
+          "days_late": 0
+        }
+      ],
+      "open": 3,
+      "overdue": 2,
+      "done": 0,
+      "tags_overdue": [
+        {
+          "tag_id": "icc",
+          "keyword": "Integrated Change Control",
+          "file": "knowledge/pmp_icc.md",
+          "questions_n": 18,
+          "questions_wrong": 11,
+          "times": 1,
+          "due": "2026-12-05",
+          "overdue_days": 5,
+          "n_reviews": 0,
+          "lapses": 0
+        },
+        {
+          "tag_id": "compliance",
+          "keyword": "Compliance & Compliance Audit",
+          "file": "knowledge/pmp_compliance.md",
+          "questions_n": 28,
+          "questions_wrong": 13,
+          "times": 1,
+          "due": "2026-12-07",
+          "overdue_days": 3,
+          "n_reviews": 0,
+          "lapses": 0
+        },
+        {
+          "tag_id": "retrospective",
+          "keyword": "Sprint Retrospective & Kaizen",
+          "file": "knowledge/pmp_retrospective.md",
+          "questions_n": 25,
+          "questions_wrong": 14,
+          "times": 1,
+          "due": "2026-12-08",
+          "overdue_days": 2,
+          "n_reviews": 0,
+          "lapses": 0
+        },
+        {
+          "tag_id": "stewardship",
+          "keyword": "Stewardship, Governance & PMBOK 7th Principles",
+          "file": "knowledge/pmp_stewardship.md",
+          "questions_n": 14,
+          "questions_wrong": 8,
+          "times": 1,
+          "due": "2026-12-09",
+          "overdue_days": 1,
+          "n_reviews": 0,
+          "lapses": 0
+        },
+        {
+          "tag_id": "project",
+          "keyword": "Project (Dự án)",
+          "file": "knowledge/pmp_project.md",
+          "questions_n": 3,
+          "questions_wrong": 2,
+          "times": 2,
+          "due": "2026-12-09",
+          "overdue_days": 1,
+          "n_reviews": 1,
+          "lapses": 0
+        }
+      ]
+    },
+    "timeline": {
+      "weeks": [
+        {
+          "week": 1,
+          "start": "2026-11-21",
+          "end": "2026-11-27",
+          "day_from": 1,
+          "day_to": 7,
+          "status": "done",
+          "phases": [
+            "P1 Initial - Bắt đầu và thử nghiệm"
+          ],
+          "milestone": "Tuần 1 (D1-D7): hoàn thành P1: bắt đầu ôn, làm bài test full đầu tiên để có số liệu nền, làm lại ít nhất 1 đề, ôn ít nhất 3 tag và 1 tag đến lần 2",
+          "marks": []
+        },
+        {
+          "week": 2,
+          "start": "2026-11-28",
+          "end": "2026-12-04",
+          "day_from": 8,
+          "day_to": 14,
+          "status": "done",
+          "phases": [
+            "P2 Đạt đủ tài liệu ôn tập và heatmap"
+          ],
+          "milestone": "Tuần 2 (D8-D14): hoàn thành P2: heatmap đủ dữ liệu ở cả 26 task, ôn xong 10 tag có nhiều câu sai nhất, dọn các lượt làm lại đề quá hạn theo lịch hiện có",
+          "marks": [
+            {
+              "date": "2026-12-04",
+              "mark": "dự phòng"
+            }
+          ]
+        },
+        {
+          "week": 3,
+          "start": "2026-12-05",
+          "end": "2026-12-11",
+          "day_from": 15,
+          "day_to": 21,
+          "status": "current",
+          "phases": [
+            "P3 Đạt đủ tài nguyên ôn tập tối thiểu"
+          ],
+          "milestone": "Tuần 3 (D15-D21): bắt đầu P3: tích lũy câu lượt đầu hướng tới 700 câu (đủ tài nguyên ôn tập tối thiểu); dự phòng 11/12",
+          "marks": [
+            {
+              "date": "2026-12-11",
+              "mark": "dự phòng"
+            }
+          ]
+        },
+        {
+          "week": 4,
+          "start": "2026-12-12",
+          "end": "2026-12-18",
+          "day_from": 22,
+          "day_to": 28,
+          "status": "upcoming",
+          "phases": [
+            "P3 Đạt đủ tài nguyên ôn tập tối thiểu"
+          ],
+          "milestone": "Tuần 4 (D22-D28): hoàn thành P3: đạt 700 câu lượt đầu; Mock 1 (12/12), chữa lỗi R1-R5; cổng G1 16-18/12, hạn dời lịch miễn phí hết 18/12",
+          "marks": [
+            {
+              "date": "2026-12-12",
+              "mark": "Mock 1"
+            },
+            {
+              "date": "2026-12-16",
+              "mark": "G1"
+            },
+            {
+              "date": "2026-12-17",
+              "mark": "G1"
+            },
+            {
+              "date": "2026-12-18",
+              "mark": "G1"
+            }
+          ]
+        },
+        {
+          "week": 5,
+          "start": "2026-12-19",
+          "end": "2026-12-25",
+          "day_from": 29,
+          "day_to": 35,
+          "status": "upcoming",
+          "phases": [
+            "P4 Vá lỗ hổng"
+          ],
+          "milestone": "Tuần 5 (D29-D35): P4 vá lỗ hổng: nâng ít nhất 10 task heatmap lên mức chấp nhận được; dự phòng 25/12",
+          "marks": [
+            {
+              "date": "2026-12-25",
+              "mark": "dự phòng"
+            }
+          ]
+        },
+        {
+          "week": 6,
+          "start": "2026-12-26",
+          "end": "2027-01-01",
+          "day_from": 36,
+          "day_to": 42,
+          "status": "upcoming",
+          "phases": [
+            "P4 Vá lỗ hổng"
+          ],
+          "milestone": "Tuần 6 (D36-D42): hoàn thành P4: học qua lần 1 toàn bộ 45 tag; Mock 2 (27/12) và chữa lỗi; dự phòng 31/12 và 01/01",
+          "marks": [
+            {
+              "date": "2026-12-27",
+              "mark": "Mock 2"
+            },
+            {
+              "date": "2026-12-31",
+              "mark": "dự phòng"
+            },
+            {
+              "date": "2027-01-01",
+              "mark": "dự phòng"
+            }
+          ]
+        },
+        {
+          "week": 7,
+          "start": "2027-01-02",
+          "end": "2027-01-08",
+          "day_from": 43,
+          "day_to": 49,
+          "status": "upcoming",
+          "phases": [
+            "P5 Luyện bền và ôn lỗi"
+          ],
+          "milestone": "Tuần 7 (D43-D49): hoàn thành P5: đạt 100% mục tiêu câu hỏi (1.000 câu); Mock 3 (03/01); cổng G2 06/01 xét 2 mock gần nhất (dời lịch mất US$70)",
+          "marks": [
+            {
+              "date": "2027-01-03",
+              "mark": "Mock 3"
+            },
+            {
+              "date": "2027-01-06",
+              "mark": "G2"
+            }
+          ]
+        },
+        {
+          "week": 8,
+          "start": "2027-01-09",
+          "end": "2027-01-16",
+          "day_from": 50,
+          "day_to": 57,
+          "status": "upcoming",
+          "phases": [
+            "P6 Giai đoạn cuối"
+          ],
+          "milestone": "Tuần 8 (D50-D57): P6 giai đoạn cuối: Mock 4 cuối (09/01), chỉ ôn lỗi và tag, không học mới; hạn làm lại đề 14/01; hạn khóa lịch thi 16/01",
+          "marks": [
+            {
+              "date": "2027-01-09",
+              "mark": "Mock 4"
+            },
+            {
+              "date": "2027-01-16",
+              "mark": "hạn khóa lịch thi"
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2026-11-21",
+          "day_no": 1,
+          "phase": "P1 Initial - Bắt đầu và thử nghiệm",
+          "week": 1,
+          "milestone": "Tuần 1 (D1-D7): hoàn thành P1: bắt đầu ôn, làm bài test full đầu tiên để có số liệu nền, làm lại ít nhất 1 đề, ôn ít nhất 3 tag và 1 tag đến lần 2",
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-11-22",
+          "day_no": 2,
+          "phase": "P1 Initial - Bắt đầu và thử nghiệm",
+          "week": 1,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-11-23",
+          "day_no": 3,
+          "phase": "P1 Initial - Bắt đầu và thử nghiệm",
+          "week": 1,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-11-24",
+          "day_no": 4,
+          "phase": "P1 Initial - Bắt đầu và thử nghiệm",
+          "week": 1,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-11-25",
+          "day_no": 5,
+          "phase": "P1 Initial - Bắt đầu và thử nghiệm",
+          "week": 1,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-11-26",
+          "day_no": 6,
+          "phase": "P1 Initial - Bắt đầu và thử nghiệm",
+          "week": 1,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-11-27",
+          "day_no": 7,
+          "phase": "P1 Initial - Bắt đầu và thử nghiệm",
+          "week": 1,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-11-28",
+          "day_no": 8,
+          "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+          "week": 2,
+          "milestone": "Tuần 2 (D8-D14): hoàn thành P2: heatmap đủ dữ liệu ở cả 26 task, ôn xong 10 tag có nhiều câu sai nhất, dọn các lượt làm lại đề quá hạn theo lịch hiện có",
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-11-29",
+          "day_no": 9,
+          "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+          "week": 2,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-11-30",
+          "day_no": 10,
+          "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+          "week": 2,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-01",
+          "day_no": 11,
+          "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+          "week": 2,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-02",
+          "day_no": 12,
+          "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+          "week": 2,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-03",
+          "day_no": 13,
+          "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+          "week": 2,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-04",
+          "day_no": 14,
+          "phase": "P2 Đạt đủ tài liệu ôn tập và heatmap",
+          "week": 2,
+          "milestone": null,
+          "marks": [
+            "dự phòng"
+          ],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-05",
+          "day_no": 15,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 3,
+          "milestone": "Tuần 3 (D15-D21): bắt đầu P3: tích lũy câu lượt đầu hướng tới 700 câu (đủ tài nguyên ôn tập tối thiểu); dự phòng 11/12",
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-06",
+          "day_no": 16,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 3,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-07",
+          "day_no": 17,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 3,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-08",
+          "day_no": 18,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 3,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-09",
+          "day_no": 19,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 3,
+          "milestone": null,
+          "marks": [],
+          "status": "past"
+        },
+        {
+          "date": "2026-12-10",
+          "day_no": 20,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 3,
+          "milestone": null,
+          "marks": [],
+          "status": "today"
+        },
+        {
+          "date": "2026-12-11",
+          "day_no": 21,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 3,
+          "milestone": null,
+          "marks": [
+            "dự phòng"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-12",
+          "day_no": 22,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 4,
+          "milestone": "Tuần 4 (D22-D28): hoàn thành P3: đạt 700 câu lượt đầu; Mock 1 (12/12), chữa lỗi R1-R5; cổng G1 16-18/12, hạn dời lịch miễn phí hết 18/12",
+          "marks": [
+            "Mock 1"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-13",
+          "day_no": 23,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 4,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-14",
+          "day_no": 24,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 4,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-15",
+          "day_no": 25,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 4,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-16",
+          "day_no": 26,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 4,
+          "milestone": null,
+          "marks": [
+            "G1"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-17",
+          "day_no": 27,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 4,
+          "milestone": null,
+          "marks": [
+            "G1"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-18",
+          "day_no": 28,
+          "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+          "week": 4,
+          "milestone": null,
+          "marks": [
+            "G1"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-19",
+          "day_no": 29,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 5,
+          "milestone": "Tuần 5 (D29-D35): P4 vá lỗ hổng: nâng ít nhất 10 task heatmap lên mức chấp nhận được; dự phòng 25/12",
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-20",
+          "day_no": 30,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 5,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-21",
+          "day_no": 31,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 5,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-22",
+          "day_no": 32,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 5,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-23",
+          "day_no": 33,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 5,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-24",
+          "day_no": 34,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 5,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-25",
+          "day_no": 35,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 5,
+          "milestone": null,
+          "marks": [
+            "dự phòng"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-26",
+          "day_no": 36,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 6,
+          "milestone": "Tuần 6 (D36-D42): hoàn thành P4: học qua lần 1 toàn bộ 45 tag; Mock 2 (27/12) và chữa lỗi; dự phòng 31/12 và 01/01",
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-27",
+          "day_no": 37,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 6,
+          "milestone": null,
+          "marks": [
+            "Mock 2"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-28",
+          "day_no": 38,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 6,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-29",
+          "day_no": 39,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 6,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-30",
+          "day_no": 40,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 6,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2026-12-31",
+          "day_no": 41,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 6,
+          "milestone": null,
+          "marks": [
+            "dự phòng"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-01",
+          "day_no": 42,
+          "phase": "P4 Vá lỗ hổng",
+          "week": 6,
+          "milestone": null,
+          "marks": [
+            "dự phòng"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-02",
+          "day_no": 43,
+          "phase": "P5 Luyện bền và ôn lỗi",
+          "week": 7,
+          "milestone": "Tuần 7 (D43-D49): hoàn thành P5: đạt 100% mục tiêu câu hỏi (1.000 câu); Mock 3 (03/01); cổng G2 06/01 xét 2 mock gần nhất (dời lịch mất US$70)",
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-03",
+          "day_no": 44,
+          "phase": "P5 Luyện bền và ôn lỗi",
+          "week": 7,
+          "milestone": null,
+          "marks": [
+            "Mock 3"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-04",
+          "day_no": 45,
+          "phase": "P5 Luyện bền và ôn lỗi",
+          "week": 7,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-05",
+          "day_no": 46,
+          "phase": "P5 Luyện bền và ôn lỗi",
+          "week": 7,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-06",
+          "day_no": 47,
+          "phase": "P5 Luyện bền và ôn lỗi",
+          "week": 7,
+          "milestone": null,
+          "marks": [
+            "G2"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-07",
+          "day_no": 48,
+          "phase": "P5 Luyện bền và ôn lỗi",
+          "week": 7,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-08",
+          "day_no": 49,
+          "phase": "P5 Luyện bền và ôn lỗi",
+          "week": 7,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-09",
+          "day_no": 50,
+          "phase": "P6 Giai đoạn cuối",
+          "week": 8,
+          "milestone": "Tuần 8 (D50-D57): P6 giai đoạn cuối: Mock 4 cuối (09/01), chỉ ôn lỗi và tag, không học mới; hạn làm lại đề 14/01; hạn khóa lịch thi 16/01",
+          "marks": [
+            "Mock 4"
+          ],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-10",
+          "day_no": 51,
+          "phase": "P6 Giai đoạn cuối",
+          "week": 8,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-11",
+          "day_no": 52,
+          "phase": "P6 Giai đoạn cuối",
+          "week": 8,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-12",
+          "day_no": 53,
+          "phase": "P6 Giai đoạn cuối",
+          "week": 8,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-13",
+          "day_no": 54,
+          "phase": "P6 Giai đoạn cuối",
+          "week": 8,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-14",
+          "day_no": 55,
+          "phase": "P6 Giai đoạn cuối",
+          "week": 8,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-15",
+          "day_no": 56,
+          "phase": "P6 Giai đoạn cuối",
+          "week": 8,
+          "milestone": null,
+          "marks": [],
+          "status": "future"
+        },
+        {
+          "date": "2027-01-16",
+          "day_no": 57,
+          "phase": "P6 Giai đoạn cuối",
+          "week": 8,
+          "milestone": null,
+          "marks": [
+            "hạn khóa lịch thi"
+          ],
+          "status": "future"
+        }
+      ],
+      "after_plan": {
+        "rest_day": "2027-01-17",
+        "exam_date": "2027-01-18"
+      }
+    },
+    "today": {
+      "date": "2026-12-10",
+      "day_no": 20,
+      "phase": "P3 Đạt đủ tài nguyên ôn tập tối thiểu",
+      "milestone": null,
+      "checkpoint": null,
+      "is_buffer": false
+    },
+    "next_days": [
+      {
+        "date": "2026-12-11",
+        "day_no": 21,
+        "milestone": null,
+        "checkpoint": null,
+        "is_buffer": true
+      },
+      {
+        "date": "2026-12-12",
+        "day_no": 22,
+        "milestone": "Tuần 4 (D22-D28): hoàn thành P3: đạt 700 câu lượt đầu; Mock 1 (12/12), chữa lỗi R1-R5; cổng G1 16-18/12, hạn dời lịch miễn phí hết 18/12",
+        "checkpoint": "mock",
+        "is_buffer": false
+      },
+      {
+        "date": "2026-12-13",
+        "day_no": 23,
+        "milestone": null,
+        "checkpoint": null,
+        "is_buffer": false
+      }
+    ],
+    "reviews_due": {
+      "sets_due": [
+        "full-test-01"
+      ],
+      "sets_overdue": [
+        "full-test-01"
+      ]
+    },
+    "questions": {
+      "done": 655,
+      "goal": 1000,
+      "expected_by_yesterday": 346.2,
+      "pace_ratio": 1.89,
+      "before_study_start": 240
+    },
+    "focus_now": [
+      {
+        "task_code": "PR10",
+        "title": "Manage project closure",
+        "pct": 20.0,
+        "n": 10
+      },
+      {
+        "task_code": "PR6",
+        "title": "Plan and manage finance",
+        "pct": 26.3,
+        "n": 19
+      },
+      {
+        "task_code": "PE7",
+        "title": "Help ensure knowledge transfer",
+        "pct": 27.3,
+        "n": 11
+      }
+    ],
+    "rules_triggered": [
+      "R1",
+      "R2"
+    ],
+    "suggestion": null
+  },
+  "triggered_rules": [
+    {
+      "code": "R1",
+      "title": "Domain yếu",
+      "status": "triggered",
+      "value": {
+        "people": 63.3,
+        "process": 53.3,
+        "be": 63.3
+      },
+      "detail": "People, Process, Business Environment dưới 65% trên 30 câu gần nhất",
+      "action": "Trong 3 ngày tới dành 50% thời gian luyện câu cho domain đó",
+      "domains": [
+        "people",
+        "process",
+        "be"
+      ]
+    },
+    {
+      "code": "R2",
+      "title": "Task yếu",
+      "status": "triggered",
+      "value": {
+        "PE1": 57.1,
+        "PE2": 46.2,
+        "PE4": 43.3,
+        "PE5": 47.6,
+        "PE7": 27.3,
+        "PR1": 56.7,
+        "PR3": 40.9,
+        "PR4": 40.0,
+        "PR5": 45.0,
+        "PR6": 26.3,
+        "PR7": 54.2,
+        "PR9": 53.3,
+        "PR10": 20.0,
+        "BE2": 42.1,
+        "BE3": 41.7,
+        "BE4": 41.4,
+        "BE5": 50.0,
+        "BE6": 36.4,
+        "BE7": 36.4,
+        "BE8": 58.3
+      },
+      "detail": "task dưới 60%: PE1, PE2, PE4, PE5, PE7, PR1, PR3, PR4, PR5, PR6, PR7, PR9, PR10, BE2, BE3, BE4, BE5, BE6, BE7, BE8",
+      "action": "Học lại task + 20 câu chọn lọc; test lại sau 3 ngày",
+      "tasks": [
+        "PE1",
+        "PE2",
+        "PE4",
+        "PE5",
+        "PE7",
+        "PR1",
+        "PR3",
+        "PR4",
+        "PR5",
+        "PR6",
+        "PR7",
+        "PR9",
+        "PR10",
+        "BE2",
+        "BE3",
+        "BE4",
+        "BE5",
+        "BE6",
+        "BE7",
+        "BE8"
+      ]
+    }
+  ],
+  "rule_checks": [
+    {
+      "code": "R1",
+      "status": "triggered",
+      "detail": "People, Process, Business Environment dưới 65% trên 30 câu gần nhất"
+    },
+    {
+      "code": "R2",
+      "status": "triggered",
+      "detail": "task dưới 60%: PE1, PE2, PE4, PE5, PE7, PR1, PR3, PR4, PR5, PR6, PR7, PR9, PR10, BE2, BE3, BE4, BE5, BE6, BE7, BE8"
+    },
+    {
+      "code": "G1",
+      "status": "not_yet",
+      "detail": "cổng mở sau 6 ngày (2026-12-16)"
+    },
+    {
+      "code": "G2",
+      "status": "not_yet",
+      "detail": "cổng mở sau 27 ngày (2027-01-06)"
+    }
+  ],
+  "modules_pending": []
+}
