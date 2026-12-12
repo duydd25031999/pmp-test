@@ -1,10 +1,10 @@
 ## Question 1
 
-Unlike traditional managers, agile leaders
+**Unlike traditional managers**, agile leaders
 
-- A. Enable team members to act
+- A. **Enable team members to act**
 - B. Create working agreements
-- C. Handles uncertainties, risks, and changes
+- C. **Handles uncertainties, risks, and changes**
 - D. Solve problems for the team
 
 ## Question 2
@@ -18,11 +18,11 @@ The project manager is 6 months into a multi-million-dollar project. The latest 
 
 ## Question 3
 
-An agile team member encounters a technical issue while developing one of the user stories she selected for the current sprint. After multiple unsuccessful attempts to resolve the issue, the team member approaches the scrum master for advice. What is the best course of action for the scrum master?
+An agile team member encounters a technical issue while developing one of the user stories she selected for the current sprint. **After multiple unsuccessful attempts** to resolve the issue, the team member approaches the scrum master for advice. What is the **best course of action for the scrum master**?
 
-- A. Request that the rest of the team members swarm on the user story
+- A. Request that the rest of the team members **swarm** on the user story
 - B. Recommend that the team member try other alternative solutions
-- C. Ask the product owner who wrote the user story to resolve the issue
+- C. Ask the **product owner who wrote the user story** to resolve the issue
 - D. Replace the team member with another more experienced one
 
 ## Question 4
@@ -94,17 +94,17 @@ Four vendors have responded to a bid request on your project. Which of the follo
 
 - A. Vendor 3 with a 75% probability of success and profit of $18,000
 - B. Vendor 1 with an 80% probability of success and profit of $20,000
-- C. **Vendor 2 with a 90% probability of success and profit of $19,000**
+- C. Vendor 2 with a 90% probability of success and profit of $19,000
 - D. Vendor 4 with an 85% probability of success and profit of $20,000
 
 ## Question 12
 
-You have been assigned to lead a drug development project for a small pharmaceutical company. The drug development aspect of the project is characterized by a high degree of uncertainty, complexity, and risk. The governmental approval process, on the other hand, is highly structured and well defined. What project management approach would you recommend for this project?
+You have been assigned to lead a drug development project for a small pharmaceutical company. The drug development aspect of the project is characterized by a **high degree of uncertainty, complexity, and risk**. The governmental approval process, on the other hand, is **highly structured and well defined**. What project management approach would you recommend for this project?
 
 - A. Predictive for the drug development phase, and agile for the governmental approval process
-- B. Agile for the drug development phase, and predictive for the governmental approval process
+- B. **Agile for the drug development phase**, and **predictive for the governmental approval process**
 - C. Crystal clear for both the drug development phase and the governmental approval process
-- D. Kanban to maximize WIP for compliance activities related to the governmental approval process
+- D. Kanban to **maximize WIP** for compliance activities related to the governmental approval process
 
 ## Question 13
 
@@ -171,12 +171,12 @@ You are a project manager conducting a meeting with your project team. The goal 
 
 ## Question 20
 
-You are leading a project to replace an aging bridge spanning a river in a heavily populated area. The new bridge would include a pedestrian pathway, that is not a feature of the existing bridge. The bridge is well under construction when residents learn the pathway would allow strangers to enter their neighborhood at all times. The residents demand the elimination of the pathway. What would have been the best course of action to avoid this situation?
+You are leading a project to replace an aging bridge spanning a river in a heavily populated area. The new bridge would include a pedestrian pathway, that is not a feature of the existing bridge. The bridge is well under construction when residents learn the pathway would allow strangers to enter their neighborhood at all times. The residents demand the elimination of the pathway. **What would have been the best course of action to avoid this situation?**
 
 - A. Reroute the pathway entrance during construction to an old railway trail instead of the local street
-- B. Identify the pathway as a possible point of contention with stakeholders early in the project
+- B. Identify the pathway as a possible point of contention with stakeholders **early in the project**
 - C. Nothing could have been done differently because the project was authorized per the project charter
-- D. Engage a public relations company to handle community outreach once local residents voiced their disapproval
+- D. Engage a public relations company to handle community outreach **once local residents voiced their disapproval**
 
 ## Question 21
 
@@ -243,12 +243,12 @@ The project team reports that they have finished creating the **requirements man
 
 ## Question 28
 
-A project manager is drafting a charter for a software development project. In support of this process, the project manager has scheduled a brainstorming meeting to gather relevant information. Which of the following activities is the project manager least likely to conduct?
+A project manager is **drafting a charter** for a software development project. In support of this process, the project manager has scheduled a brainstorming meeting to gather relevant information. Which of the following activities is the project manager **least likely** to conduct?
 
 - A. Arranging for a facilitator to lead the meeting
-- B. Following the communications management plan to determine meeting attendees
+- B. Following the **communications management plan** to determine meeting attendees
 - C. Inviting relevant stakeholders to attend the meeting
-- D. Ensuring that a software engineer joins the meeting
+- D. Ensuring that a **software engineer** joins the meeting
 
 ## Question 29
 
@@ -288,12 +288,12 @@ A scrum master is conducting a daily standup. Each member of the development tea
 
 ## Question 33
 
-A project manager is facilitating a sprint retrospective meeting where the team members discuss customer dissatisfaction from the product increment they delivered during the sprint. The discussion reveals some issues with the remote team members who were primarily using email to communicate with the rest of the team. What was the most likely cause the product increment did not meet customer expectations?
+A project manager is facilitating a sprint retrospective meeting where the team members discuss customer dissatisfaction from the product increment they delivered during the sprint. The discussion reveals some issues with the **remote team members** who were **primarily using email** to communicate with the rest of the team. What was the most likely cause the product increment did not meet customer expectations?
 
-- A. Non colocated team members
+- A. **Non colocated team members**
 - B. Demotivated team members
 - C. Delivering working software in each sprint
-- D. Failure to respond to changes in scope
+- D. **Failure to respond to changes in scope**
 
 ## Question 34
 
@@ -342,11 +342,11 @@ A scrum master is working with stakeholders to **develop the project vision** fo
 
 ## Question 39
 
-You are acquiring the necessary resources for your project. The organization where you are employed is an international company with locations in several countries. With personnel located around the globe, you will be forming your project team as a virtual team, and the team members will be allowed to work from their home offices. What special considerations do you need to take into account while working with your team?
+You are acquiring the necessary resources for your project. The organization where you are employed is an international company with locations in several countries. With personnel located around the globe, you will be forming your project team as a **virtual team**, and the team members will be allowed to work from their home offices. What **special considerations** do you need to take into account while working with your team?
 
-- A. Team members with disabilities or mobility issues
+- A. Team members with **disabilities or mobility issues**
 - B. Project expenses
-- C. Communication planning
+- C. **Communication planning**
 - D. Pre-assigned team members
 
 ## Question 40
@@ -369,12 +369,12 @@ The project team has just completed its fourth sprint. As part of the Control Co
 
 ## Question 42
 
-The latest software released to the customer in the first project phase is full of defects. The customer is angry and demands that the development of the new release, which is planned to be delivered in the second phase, is much more transparent. The customer wants to see the team's results more regularly and without very long development intervals in-between. Which of the following could the project team introduce in the second phase to better comply with the customer's demand? (Choose three)
+The latest software released to the customer in the first project phase is full of defects. The customer is angry and demands that the development of the new release, which is planned to be delivered in the second phase, is much **more transparent**. The customer wants to see the team's results **more regularly** and without very long development intervals in-between. Which of the following could the project team introduce in the second phase to better comply with the customer's demand? **(Choose three)**
 
-- A. Test-driven development practices
-- B. A cadence with regular timeboxes
-- C. Optimization at the level of each individual team member
-- D. Regular and frequent retrospectives
+- A. **Test-driven development** practices
+- B. A **cadence with regular timeboxes**
+- C. **Optimization at the level of each individual team member**
+- D. **Regular and frequent retrospectives**
 
 ## Question 43
 
@@ -522,12 +522,12 @@ You are drafting a stakeholder engagement plan for a software development projec
 
 ## Question 59
 
-To comply with the customer's contract, the project must use a certified agile practitioner to lead and coach the project team. However, the only certified agile practitioner employed by the company was just assigned to another project. The project manager must now hire an independent contractor to serve as the agile coach, which delays the start of project execution. Which of the following may have helped to avoid the delay in executing the project?
+To comply with the customer's contract, the project must use a certified agile practitioner to lead and coach the project team. However, the only certified agile practitioner employed by the company was just assigned to another project. The project manager must now hire an independent contractor to serve as the agile coach, which delays the start of project execution. Which of the following may have helped to **avoid the delay** in executing the project?
 
-- A. Securing the internal agile certified practitioner with a pre-assignment when this requirement was first identified
+- A. Securing the internal agile certified practitioner with a **pre-assignment** when this requirement was first identified
 - B. Assigning a different team member from the company to serve as the agile coach
 - C. Using different verbiage in the resource management plan to remove the requirement for an agile coach
-- D. Documenting the potential unavailability of the agile coach in the project assumption log
+- D. Documenting the potential unavailability of the agile coach in the **project assumption log**
 
 ## Question 60
 
@@ -656,18 +656,18 @@ You are leading a hybrid project with an agile team developing the web applicati
 
 ## Question 69
 
-As you execute the quality management plan for a project to develop a new autopilot feature for a vehicle, you have created the diagram below, which compares the vehicle speed with uncommanded lane departures. What can be said about this diagram?
+As you execute the quality management plan for a project to develop a new autopilot feature for a vehicle, you have created the diagram below, which **compares the vehicle speed with uncommanded lane departures**. What can be said about this diagram?
 
 ![Question](images/image5.jpeg)
 
 - A. Scatter diagram, which shows a weak correlation between the speed and lane departures
-- B. Affinity diagram, which shows a strong correlation between the speed and lane departures
+- B. **Affinity diagram**, which shows a strong correlation between the speed and lane departures
 - C. Affinity diagram, which shows a weak correlation between the speed and lane departures
-- D. Scatter diagram, which shows a strong correlation between the speed and lane departures
+- D. **Scatter diagram**, which shows a **strong correlation** between the speed and lane departures
 
 ## Question 70
 
-A conflict between the project manager and the team has been going for a while. The conflict negatively impacts the team's morale and jeopardizes the project's goals. To address the conflict, the project manager maps the desire to satisfy the parties' concerns on the chart below. Based on the map, the project manager decides to find a collaborative solution. Where did the project manager most likely map the desire to satisfy the team members' concerns vs. the desire to satisfy his/her own concerns?
+A conflict between the project manager and the team has been going for a while. The conflict negatively impacts the team's morale and jeopardizes the project's goals. To address the conflict, the project manager maps the desire to satisfy the parties' concerns on the chart below. Based on the map, the project manager decides to **find a collaborative solution**. Where did the project manager most likely map the desire to satisfy the team members' concerns vs. the desire to satisfy his/her own concerns?
 
 ![Question](images/image6.jpeg)
 
@@ -689,7 +689,7 @@ A project manager is in the process of creating the stakeholder register. He has
 
 ## Question 72
 
-You have been requested to fill in for a project manager who has called in sick. As you get yourself familiar with the project team, you notice that the team members do not collaborate well, and there are a lot of disagreements and conflicts going on. You feel that the overall environment is counterproductive.
+You have been requested to fill in for a project manager who has called in sick. As you get yourself familiar with the project team, you notice that the team members **do not collaborate well**, and there are a lot of **disagreements and conflicts** going on. You feel that the overall environment is **counterproductive**.
 
 ![Question](images/image8.jpeg)
 
@@ -700,14 +700,14 @@ You have been requested to fill in for a project manager who has called in sick.
 
 ## Question 73
 
-The following Gantt chart displays the current schedule status for a construction project. At this point in the project, the first two activities, Select Site and Negotiate Lease, should have been completed along with 50% of the work associated with the third activity, Perform Civil Works. However, only the first two activities have been completed, and no work has been done on the third activity. The method used to determine the earned value is based on percent complete. What is the project's current SPI and what does this mean for the project?
+The following Gantt chart displays the current schedule status for a construction project. At this point in the project, the first two activities, Select Site and Negotiate Lease, should have been completed along with **50% of the work** associated with the third activity, Perform Civil Works. However, only the first two activities have been completed, and **no work has been done on the third activity**. The method used to determine the earned value is based on percent complete. What is the project's **current SPI** and what does this mean for the project?
 
 ![Question](images/image9.jpeg)
 
 - A. The project is on schedule with an SPI of 1.0 due to the fast-tracking of activities
 - B. The project is currently behind schedule with an SPI of 2.0
-- C. The project is currently behind schedule with an SPI of -$10,000
-- D. The project is currently behind schedule with an SPI of 0.5
+- C. The project is currently behind schedule with an **SPI of -$10,000**
+- D. The project is currently behind schedule with an **SPI of 0.5**
 
 ## Question 74
 
@@ -728,11 +728,11 @@ Project stakeholders meet to discuss the threat of a severe staff shortage due t
 
 ## Question 75
 
-A sponsor is worried that the agile project does not progress fast enough since no project status reports are being sent. The sponsor approaches the scrum master with their concerns. The scrum master reassures the sponsor that the project is moving ahead as planned and invites the sponsor to attend a meeting and see the progress with their own eyes. Which of the following meetings did the scrum master most likely invite the sponsor?
+A sponsor is worried that the agile project does not progress fast enough since no project status reports are being sent. The sponsor approaches the scrum master with their concerns. The scrum master reassures the sponsor that the project is moving ahead as planned and invites the sponsor to attend a meeting and **see the progress with their own eyes**. Which of the following meetings did the scrum master most likely invite the sponsor?
 
-- A. Sprint review meeting
+- A. **Sprint review meeting**
 - B. Daily standup meeting
-- C. Sprint planning meeting
+- C. **Sprint planning meeting**
 - D. Sprint retrospective meeting
 
 ## Question 76
@@ -782,11 +782,11 @@ For your latest project, you have finalized the project management plan, which h
 
 ## Question 81
 
-Your project team is about to begin the adjourning stage of team development. How can you best support your team during this process?
+Your project team is about to begin the **adjourning stage** of team development. How can you best support your team during this process?
 
-- A. Conduct a kick-off meeting so the team can learn about the project and their roles and responsibilities
+- A. Conduct a **kick-off meeting** so the team can learn about the project and their roles and responsibilities
 - B. Utilize conflict management skills to ensure the environment does not become counterproductive
-- C. Reward the team with a celebration meeting and ensure that the team members are reassigned
+- C. Reward the team with a **celebration meeting** and ensure that the team members are **reassigned**
 - D. Provide support as needed so the team can continue to function as a well-organized unit
 
 ## Question 82
@@ -800,12 +800,12 @@ To **determine the budget for your project**, you aggregate cost estimates of th
 
 ## Question 83
 
-As part of the Conduct Procurements process, a project manager negotiates with a potential seller to develop a software application. Unlike previous projects that were based on stable requirements, the current project has volatile requirements subject to change on a weekly basis. Therefore, the seller will be required to develop the application using agile methods. Under these circumstances, in what type of contract would be best for both parties to enter?
+As part of the Conduct Procurements process, a project manager negotiates with a potential seller to develop a software application. Unlike previous projects that were based on stable requirements, the current project has **volatile requirements subject to change on a weekly basis**. Therefore, the seller will be required to develop the application using **agile methods**. Under these circumstances, in what type of contract would be best for both parties to enter?
 
 - A. Fixed price, fixed scope
-- B. Fixed-price microdeliverables
+- B. **Fixed-price microdeliverables**
 - C. Not-to-exceed with fixed-fee
-- D. Fixed price with economic adjustments
+- D. Fixed price with **economic adjustments**
 
 ## Question 84
 
@@ -827,12 +827,12 @@ A project manager meets with the team to decide on the technology to be used on 
 
 ## Question 86
 
-An agile project to build a new company website is being implemented using a lean product development approach. The project manager delegates some of the duties to the team lead as well as encourages the team members to make local decisions, including managing their workflow.What is the project manager trying to achieve?
+An agile project to build a new company website is being implemented using a lean product development approach. The project manager **delegates some of the duties** to the team lead as well as encourages the team members to **make local decisions**, including **managing their workflow**. What is the project manager trying to achieve?
 
 - A. Fast failure
 - B. Waste elimination
-- C. Workflow visualization
-- D. Team empowerment
+- C. **Workflow visualization**
+- D. **Team empowerment**
 
 ## Question 87
 
@@ -935,10 +935,10 @@ An organization is transitioning from predictive project management to agile. As
 
 ## Question 98
 
-You are leading an agile software development project. During a sprint review, the customer rejects the deliverables stating that the grade is acceptable but not the quality. Of the following, which might be the best course of action?
+You are leading an agile software development project. During a sprint review, the customer rejects the deliverables stating that the **grade is acceptable but not the quality**. Of the following, which might be the best course of action?
 
-- A. Introduce more rigorous testing during the next sprint to reduce bugs
-- B. Remove some of the features and focus on quality for the next iteration
+- A. Introduce **more rigorous testing** during the next sprint to reduce bugs
+- B. **Remove some of the features** and focus on quality for the next iteration
 - C. Add another developer to increase velocity
 - D. Increase the number of features for the next sprint
 
@@ -989,12 +989,12 @@ To ensure that lessons learned are **captured and documented throughout the proj
 
 ## Question 104
 
-You are leading a project that was supposed to be managed using agile methods. Every week, however, the product owner holds a five-hour backlog refinement meeting with the project team where she presents the project scope broken down to the work package level. After three iterations, the project team's velocity is slower than expected. What is your best course of action?
+You are leading a project that was **supposed to be managed using agile methods**. Every week, however, the product owner holds a **five-hour** backlog refinement meeting with the project team where she presents the project scope broken down to the **work package level**. After three iterations, the project team's **velocity is slower than expected**. What is your best course of action?
 
-- A. Coach the product owner on presenting the overall story concept with one-hour weekly backlog refinement meetings
+- A. Coach the product owner on presenting the **overall story concept** with **one-hour** weekly backlog refinement meetings
 - B. Hold a team-building exercise with the team members and product owner to improve the communication between them
 - C. Advise the product owner to hold two five-hour backlog refinement meetings per week to gain further clarity on the scope
-- D. Ask the product owner to decompose the scope down to the task level and assign the tasks to the team members
+- D. Ask the product owner to decompose the scope down to the **task level and assign the tasks** to the team members
 
 ## Question 105
 
@@ -1034,10 +1034,10 @@ As a project manager, you recently completed a project team performance appraisa
 
 ## Question 109
 
-You are leading two independent teams working on the same project. The nature of the deliverables requires that one team takes a predictive approach, while the other uses Scrum. Due to dependencies between the teams and the variable nature of the outputs from the Scrum team, the predictive team needs to confirm their understanding of the Scrum team's activities with the shortest feedback loop possible. What is your best course of action?
+You are leading two independent teams working on the same project. The nature of the deliverables requires that one team takes a predictive approach, while the other uses Scrum. Due to dependencies between the teams and the variable nature of the outputs from the Scrum team, the predictive team needs to confirm their understanding of the Scrum team's activities with the **shortest feedback loop possible**. What is your best course of action?
 
-- A. Have the predictive team attend the daily scrum meetings
-- B. Include a project retrospective into the project schedule
+- A. Have the predictive team attend the **daily scrum meetings**
+- B. Include a **project retrospective** into the project schedule
 - C. Request that the Scrum team use information radiators
 - D. Incorporate the use of periodic customer feedback loops
 
@@ -1070,11 +1070,11 @@ In their first iteration, an agile team **completed only half of the planned wor
 
 ## Question 113
 
-The deliverables of a two-year-long project have just been accepted. It is four months late, but the customer is pleased to have it. The project manager is glad to be done with the deliverables but is concerned about the cost and schedule overruns. He decides to re-run the initial cost-benefit analysis using the actual project costs. Where should the project manager obtain the initial cost-benefit analysis?
+The deliverables of a two-year-long project have just been accepted. It is four months late, but the customer is pleased to have it. The project manager is glad to be done with the deliverables but is concerned about the cost and schedule overruns. He decides to re-run the initial cost-benefit analysis using the actual project costs. Where should the project manager **obtain the initial cost-benefit analysis**?
 
 - A. The project charter
-- B. The business case
-- C. The benefits management plan
+- B. The **business case**
+- C. The **benefits management plan**
 - D. From the customer
 
 ## Question 114
@@ -1173,12 +1173,12 @@ A project manager is leading an agile research and development project. The proj
 
 ## Question 124
 
-You have been assigned to lead an agile project. The project team is comprised of experienced agile practitioners who have been working together for a long time. In this agile environment, what is the best approach for you to take to manage project integration?
+You have been assigned to lead an agile project. The project team is comprised of **experienced agile practitioners** who have been **working together for a long time**. In this agile environment, what is the best approach for you to take to **manage project integration**?
 
 - A. Seek approval to hire an external project integration management expert
 - B. In agile environments, project integration management is not applicable
-- C. Develop the project management plan that integrates all project activities
-- D. Let the team determine how plans and components should be integrated
+- C. **Develop the project management plan** that integrates all project activities
+- D. **Let the team determine** how plans and components should be integrated
 
 ## Question 125
 
@@ -1209,20 +1209,20 @@ An organization has established a controlling project management office (PMO). T
 
 ## Question 128
 
-You have just been assigned to an upcoming agile project. As part of pre-project work, you review all of the organization's policies and procedures regarding compliance. You realize that only some of them may be applicable to your project. What should you do first?
+You have just been assigned to an upcoming agile project. As part of pre-project work, you review all of the organization's policies and procedures regarding compliance. You realize that **only some of them may be applicable** to your project. **What should you do first?**
 
-- A. Classify the compliance categories to determine the expenditure of project resources
-- B. Incorporate all compliance policies and procedures in the implementation strategy
+- A. **Classify the compliance categories** to determine the expenditure of project resources
+- B. **Incorporate all compliance policies** and procedures in the implementation strategy
 - C. Switch the project management approach from agile to traditional
 - D. Ensure compliance activities are included in the project schedule baseline
 
 ## Question 129
 
-A scrum master is leading an agile project in which the development team has failed to achieve the sprint goal for the past three iterations. During the sprint retrospective, the team decides to implement several changes to improve velocity. How might the scrum master verify any performance improvement?
+A scrum master is leading an agile project in which the development team has failed to achieve the sprint goal for the past three iterations. During the sprint retrospective, the team decides to implement several changes to **improve velocity**. How might the scrum master **verify any performance improvement**?
 
-- A. Review the burnup chart
+- A. Review the **burnup chart**
 - B. Study the Gantt chart
-- C. Create a burndown chart
+- C. **Create a burndown chart**
 - D. Calculate the project's CPI
 
 ## Question 130
@@ -1290,20 +1290,20 @@ A vendor has been contracted by a buyer to develop a new device. The **vendor in
 
 ## Question 137
 
-You are a scrum master leading an agile project team that has been consistently meeting the goals set for each iteration. The product owner is pleased with the team's progress, and the performance measurement baseline shows no deviations. However, you feel that one team member is less productive than the others. What is the most appropriate feedback approach for you to take in this situation?
+You are a scrum master leading an agile project team that has been **consistently meeting the goals** set for each iteration. The product owner is pleased with the team's progress, and the performance measurement baseline **shows no deviations**. However, **you feel** that one team member is less productive than the others. What is the most appropriate feedback approach for you to take in this situation?
 
 - A. Direct the underperforming team member to work extra hours to bridge the gap
-- B. Allow the project team members to address the issue if they deem necessary
-- C. Call out the team member's low productivity at the upcoming iteration retrospective
+- B. **Allow the project team members to address the issue** if they deem necessary
+- C. **Call out the team member's low productivity** at the upcoming iteration retrospective
 - D. From the next iteration onward, assign the team member the easiest user stories
 
 ## Question 138
 
-During a meeting, the product owner restated the product vision, described the target user groups, the business goals, and main features to be delivered by the agile project in its upcoming releases. Then, to visually depict these features, the product owner created the product roadmap. Which of the following best describes the purpose of the meeting?
+During a meeting, the product owner restated the **product vision**, described the target user groups, the business goals, and main features to be delivered by the agile project in its **upcoming releases**. Then, to visually depict these features, the product owner created the **product roadmap**. Which of the following best describes the purpose of the meeting?
 
 - A. Establish a shared release vision among the project stakeholders
-- B. Establish a shared project vision among the project stakeholders
-- C. Create the product backlog for each one of the upcoming releases
+- B. Establish a **shared project vision** among the project stakeholders
+- C. **Create the product backlog** for each one of the upcoming releases
 - D. Determine the project scope, schedule, cost, quality, and resources
 
 ## Question 139
@@ -1371,12 +1371,12 @@ A project manager invited several vendors to a pre-bid conference. After a priva
 
 ## Question 146
 
-While the first phase of a construction project was a success, one of the two lead architects suddenly had to resign from her position due to a conflict of interest within the company. What should the project manager do immediately to manage the team composition?
+While the first phase of a construction project was a success, one of the two lead architects suddenly had to resign from her position due to a conflict of interest within the company. What should the project manager do **immediately** to **manage the team composition**?
 
-- A. Review the change management plan and submit a change request
+- A. Review the **change management plan** and submit a **change request**
 - B. Write a work performance report to generate awareness of the lead architect's departure
 - C. Update the project organizational chart to reflect the team change
-- D. Use float on the critical path to prevent schedule slippage due to this new risk
+- D. Use **float on the critical path** to prevent schedule slippage due to this new risk
 
 ## Question 147
 
@@ -1398,12 +1398,12 @@ As part of the Develop Schedule process, the project manager **creates the proje
 
 ## Question 149
 
-You are leading an agile project to develop a computer game, which will be broken down into four releases. After the first release, the initial online reviews are poor, and the early adopters have provided detailed feedback about what they don't like about the game. You are concerned about the impact of the poor reviews on future releases. What is the best course of action?
+You are leading an agile project to develop a computer game, which will be broken down into four releases. After the first release, the initial online reviews are poor, and the early adopters have provided **detailed feedback** about what they don't like about the game. You are concerned about the **impact of the poor reviews on future releases**. What is the best course of action?
 
 - A. Terminate the project
 - B. Expedite the delivery of the second release
-- C. Hold a release retrospective
-- D. Discuss the issue with the project sponsor
+- C. Hold a **release retrospective**
+- D. Discuss the issue with the **project sponsor**
 
 ## Question 150
 
@@ -1416,10 +1416,10 @@ As a project manager, you are leading a colocated project team that will create 
 
 ## Question 151
 
-You are managing a virtual project team across multiple time zones. As the project progresses, the team members learn to trust one another and adjust their work routines to accommodate the different time zones, work habits, and culture. What stage of team development is being demonstrated in this situation?
+You are managing a virtual project team across multiple time zones. As the project progresses, the team members **learn to trust one another** and **adjust their work routines** to accommodate the different time zones, work habits, and culture. What stage of team development is being demonstrated in this situation?
 
-- A. Forming
-- B. Norming
+- A. **Forming**
+- B. **Norming**
 - C. Storming
 - D. Performing
 
@@ -1570,10 +1570,10 @@ As the project manager, you are in the process of developing a draft of a docume
 
 ## Question 168
 
-Late in a project, a key team member leaves the company. The project manager realizes that he does not have enough team members to meet the hard deadline. At a weekly status meeting, the project manager discusses several options with his project team, including authorizing additional overtime, hiring subcontractors, or bringing in additional resources from another project team within the company. Which resource management technique does the project manager use?
+Late in a project, a key team member leaves the company. The project manager realizes that he does not have enough team members to meet the hard deadline. At a weekly status meeting, the project manager **discusses several options** with his project team, including authorizing additional overtime, hiring subcontractors, or bringing in additional resources from another project team within the company. **Which resource management technique** does the project manager use?
 
-- A. Interpersonal skills
-- B. Alternatives analysis
+- A. **Interpersonal skills**
+- B. **Alternatives analysis**
 - C. Cost-benefit analysis
 - D. Problem solving
 
@@ -1606,12 +1606,12 @@ The first phase of a software development project that was conducted using a pre
 
 ## Question 172
 
-Two project team members have had frequent clashes, which have at times resulted in shouting matches during team meetings. The project manager has intervened, asked them to resolve their differences, and even facilitated a meeting between them, but things have gotten worse. The project manager is concerned that the situation is negatively affecting team cohesion and is placing the successful completion of the project at risk. What should the project manager do next?
+Two project team members have had frequent clashes, which have at times resulted in shouting matches during team meetings. The project manager has intervened, asked them to resolve their differences, and even **facilitated a meeting between them**, but **things have gotten worse**. The project manager is concerned that the situation is negatively affecting team cohesion and is placing the successful completion of the project at risk. What should the project manager do next?
 
 - A. Request that the other project team members intercede as a form of peer pressure
-- B. Use formal procedures including disciplinary actions
+- B. Use **formal procedures including disciplinary actions**
 - C. Facilitate another meeting between the two team members
-- D. Allow the team members to resolve their differences on their own
+- D. Allow the team members to **resolve their differences on their own**
 
 ## Question 173
 
@@ -1651,12 +1651,12 @@ A project team that is experienced in the waterfall project management approach 
 
 ## Question 177
 
-Your company has been contracted by a client for a software development project. The project will use agile methods to deliver product increments. For the client, however, this project will be their first experience with agile. You want to make sure that the client gains the full benefit of early and continuous delivery of software. What is your best course of action?
+Your company has been contracted by a client for a software development project. The project will use agile methods to deliver product increments. For the client, however, this project will be their **first experience with agile**. You want to make sure that the client gains the **full benefit of early and continuous delivery** of software. What is your best course of action?
 
 - A. Instruct the project team to develop all features in a single release
-- B. Gain alignment with the client on the timing of project deliverables
+- B. **Gain alignment** with the client on the **timing of project deliverables**
 - C. Develop a change management plan to address the inevitable changes
-- D. Request the client to take part in product testing to speed up delivery
+- D. Request the client to take part in product testing to **speed up delivery**
 
 ## Question 178
 
@@ -1669,10 +1669,10 @@ It has been decided that the project will be managed using waterfall. However, d
 
 ## Question 179
 
-As your project progresses, a team member suggests a minor modification to one of the project deliverables, saying that the modification will improve the overall performance of the final product. You believe that the modification constitutes a minor change to the project scope, schedule, and budget, and should be approved without going to the change control board. What should you do next?
+As your project progresses, a team member suggests a minor modification to one of the project deliverables, saying that the modification will improve the overall performance of the final product. You believe that the modification constitutes a **minor change** to the project scope, schedule, and budget, and **should be approved without going to the change control board**. **What should you do next?**
 
-- A. Review the change management plan and follow the established process for processing change requests
-- B. Submit the change request to the change control board and abide by their decision
+- A. **Review the change management plan** and follow the established process for processing change requests
+- B. **Submit the change request to the change control board** and abide by their decision
 - C. Meet with the change control board members individually and try to persuade them to approve the change request
 - D. Approve the change request. As the project manager, you should use expert judgment to decide what is best for the project
 

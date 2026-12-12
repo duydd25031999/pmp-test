@@ -8,7 +8,7 @@
 PM mở một cuộc gọi video để các bên cùng bàn cách xếp lại ưu tiên lịch: đó là kỹ thuật xử lý xung đột nào?
 
 ### Loại bẫy
-Lỗi kiến thức (nhầm tên kỹ thuật xử lý xung đột). Gợi ý mã `error`: R3.
+Lỗi kiến thức (nhầm tên kỹ thuật xử lý xung đột).
 
 ### Câu trả lời của tôi: D. Smooth/Accommodate (làm dịu / nhượng bộ)
 - Smooth/Accommodate là **nhấn vào điểm chung và nhường bước để giữ hòa khí**, thường né chứ không giải quyết vấn đề thật.
@@ -28,7 +28,7 @@ Lỗi kiến thức (nhầm tên kỹ thuật xử lý xung đột). Gợi ý m�
 Hai người của hai bên không tự giải quyết được: PM nên dùng **kênh liên lạc nào trước tiên** để làm việc với vendor?
 
 ### Loại bẫy
-Bẫy **chọn kênh giao tiếp nghèo thông tin** (email nghe "chuyên nghiệp"). Gợi ý mã `error`: R3.
+Bẫy **chọn kênh giao tiếp nghèo thông tin** (email nghe "chuyên nghiệp").
 
 ### Câu trả lời của tôi: B. Email
 - Email chậm, dễ hiểu sai giọng điệu và không cho thấy phản ứng của người nghe. Khi đã có bất đồng thì các điểm yếu này càng nặng.
@@ -39,7 +39,7 @@ Bẫy **chọn kênh giao tiếp nghèo thông tin** (email nghe "chuyên nghi�
 
 ## Question 4
 
-> `trap_type`: (R1) Không hiểu các lựa chọn @
+> `trap_type`: (R1) Không hiểu các lựa chọn
 > `key_phrase`: (Answer - C) interpersonal skills
 > `why_best`: management skills
 
@@ -47,7 +47,7 @@ Bẫy **chọn kênh giao tiếp nghèo thông tin** (email nghe "chuyên nghi�
 Danh sách kỹ năng (lãnh đạo, xây dựng đội, tạo động lực, xử lý xung đột, ảnh hưởng, đàm phán) thuộc **nhóm kỹ năng nào** của PM, và đó là vị trí nào?
 
 ### Loại bẫy
-Không hiểu lựa chọn (hai đáp án cùng "Project manager", khác nhau ở chữ "interpersonal" và "management"). Gợi ý mã `error`: R1.
+Không hiểu lựa chọn (hai đáp án cùng "Project manager", khác nhau ở chữ "interpersonal" và "management").
 
 ### Câu trả lời của tôi: D. Project manager and management skills
 - "Management skills" là kỹ năng quản trị chung (lập kế hoạch, tổ chức, giám sát). Danh sách trong đề không có kỹ năng nào thuộc loại này.
@@ -66,7 +66,7 @@ Không hiểu lựa chọn (hai đáp án cùng "Project manager", khác nhau �
 Khách muốn thêm chức năng giữa lúc thực hiện, dù nhỏ và có lợi: PM phải đi **qua quy trình nào**?
 
 ### Loại bẫy
-Bẫy **bỏ qua quy trình** (tự phán "ngoài phạm vi"). Gợi ý mã `error`: R3.
+Bẫy **bỏ qua quy trình** (tự phán "ngoài phạm vi").
 
 ### Câu trả lời của tôi: A. Ghi nhận cơ hội nhưng kết luận là ngoài phạm vi
 - PM không tự quyết "ngoài phạm vi" rồi bỏ qua. Đề còn nói chức năng này **tăng cơ hội lợi nhuận**, nên cần được đánh giá chứ không phải gạt đi.
@@ -77,15 +77,15 @@ Bẫy **bỏ qua quy trình** (tự phán "ngoài phạm vi"). Gợi ý mã `err
 
 ## Question 14
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
-> `key_phrase`: (Answer - A) time or quality issue
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
+> `key_phrase`: (Answer - A) **Investigate** to determine
 > `why_best`: time boxing or spikes
 
 ### Câu hỏi thực chất là gì?
 Team nói "làm lại nhiều vì quá nhiều việc": trước khi chọn giải pháp, PM cần biết **rework này do thiếu thời gian hay do chất lượng**.
 
 ### Loại bẫy
-Bẫy **nhảy vào giải pháp trước khi hiểu vấn đề** (time boxing, spike nghe rất agile). Gợi ý mã `error`: R5.
+Bẫy **nhảy vào giải pháp trước khi hiểu vấn đề** (time boxing, spike nghe rất agile).
 
 ### Câu trả lời của tôi: B. Yêu cầu team dùng time boxing hoặc spike
 - Time boxing giới hạn thời gian cho một việc. Spike là nghiên cứu ngắn để giải quyết sự không chắc chắn kỹ thuật. Cả hai đều không phải thuốc chữa rework.
@@ -105,7 +105,7 @@ Bẫy **nhảy vào giải pháp trước khi hiểu vấn đề** (time boxing,
 Stakeholder không hài lòng với cách thông báo thay đổi: bước kế tiếp là **mở lại các kế hoạch giao tiếp và gắn kết** để xem mình làm đúng chưa.
 
 ### Loại bẫy
-Bẫy **nhảy sang hành động khi chưa kiểm tra kế hoạch** (đi hỏi sponsor). Gợi ý mã `error`: R2.
+Bẫy **nhảy sang hành động khi chưa kiểm tra kế hoạch** (đi hỏi sponsor).
 
 ### Câu trả lời của tôi: B. Họp với sponsor để hiểu kỳ vọng của stakeholder
 - Nhu cầu thông tin của từng stakeholder đã được ghi trong stakeholder register và engagement plan, không phải thứ chỉ sponsor biết. Hỏi sponsor là đi đường vòng.
@@ -116,15 +116,15 @@ Bẫy **nhảy sang hành động khi chưa kiểm tra kế hoạch** (đi hỏi
 
 ## Question 22
 
-> `trap_type`: (R2) Không hiểu câu hỏi @
-> `key_phrase`: (Question) limited time to gain approval
+> `trap_type`: (R4) Bị lừa bởi từ khóa trong câu hỏi
+> `key_phrase`: (Question) located all over the world
 > `why_best`: review the plan individually
 
 ### Câu hỏi thực chất là gì?
 Kế hoạch dài, stakeholder khắp thế giới, thời gian ít: cách nào **chốt đồng thuận nhanh nhất**?
 
 ### Loại bẫy
-Bẫy **làm tuần tự, từng người một** (chậm và rời rạc). Gợi ý mã `error`: R2.
+Bẫy **làm tuần tự, từng người một** (chậm và rời rạc).
 
 ### Câu trả lời của tôi: D. Mỗi stakeholder tự đọc, ghi ý kiến, rồi PM cập nhật tài liệu
 - Mỗi người góp ý riêng nên các ý kiến có thể mâu thuẫn, không ai thấy ý người khác. PM phải sửa và gửi lại nhiều vòng, nên với hạn chót ngắn đây là cách chậm nhất.
@@ -164,7 +164,7 @@ Bẫy **cứ theo kế hoạch cũ** (kế hoạch viết cho một sponsor).
 Đã thử sắp xếp lại task mà không hiệu quả, nay phải leo thang: cần xem **kế hoạch nào nói ai phải được báo và gắn kết ra sao**.
 
 ### Loại bẫy
-Bẫy **nhầm kế hoạch** (risk plan nói về rủi ro chưa xảy ra). Gợi ý mã `error`: R3.
+Bẫy **nhầm kế hoạch** (risk plan nói về rủi ro chưa xảy ra).
 
 ### Câu trả lời của tôi: A và E
 - E (Communications management plan) đúng: kế hoạch này ghi kênh, người nhận và cách leo thang.
@@ -185,7 +185,7 @@ Bẫy **nhầm kế hoạch** (risk plan nói về rủi ro chưa xảy ra). G�
 Một nhóm stakeholder từ chối vì thiếu một yêu cầu chức năng, nhóm kia chấp thuận: PM cần **làm rõ yêu cầu đó với chính nhóm từ chối**.
 
 ### Loại bẫy
-Bẫy **đẩy quyết định lên cấp trên** khi vấn đề còn chưa rõ. Gợi ý mã `error`: R2.
+Bẫy **đẩy quyết định lên cấp trên** khi vấn đề còn chưa rõ.
 
 ### Câu trả lời của tôi: D. Xem RACI, nếu chưa rõ thì nhờ một executive quyết định
 - PM chưa biết yêu cầu bị thiếu có thuộc scope đã duyệt hay không. Nhờ executive quyết khi chưa làm rõ là đi tắt.
@@ -204,7 +204,7 @@ Bẫy **đẩy quyết định lên cấp trên** khi vấn đề còn chưa rõ
 Blog nội bộ không chính thức bị dùng không phù hợp: trước khi hành động, PM cần **xem nội dung thật và đối chiếu với kế hoạch giao tiếp**.
 
 ### Loại bẫy
-Bẫy **phản ứng quá tay** (đóng ngay vì "không nằm trong plan"). Gợi ý mã `error`: R2.
+Bẫy **phản ứng quá tay** (đóng ngay vì "không nằm trong plan").
 
 ### Câu trả lời của tôi: C. Đóng blog vì nó không thuộc communications management plan
 - Blog được lập để tăng giao tiếp và tinh thần, đó là nhu cầu thật của team. Đóng ngay khi chưa đánh giá là bỏ nhu cầu đó.
@@ -215,15 +215,15 @@ Bẫy **phản ứng quá tay** (đóng ngay vì "không nằm trong plan"). G�
 
 ## Question 32
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
-> `key_phrase`: (Answer - D) urgent change process to the team charter
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
+> `key_phrase`: (Answer - D) ad-hoc retrospective
 > `why_best`: frequency of backlog refinement
 
 ### Câu hỏi thực chất là gì?
 Thay đổi khẩn nói miệng ở daily meeting rồi không ai ghi lại: cần **sửa quy trình** để lần sau không bị bỏ sót.
 
 ### Loại bẫy
-Bẫy **dùng sai công cụ** (refinement không phải kênh nhận thay đổi khẩn). Gợi ý mã `error`: R5.
+Bẫy **dùng sai công cụ** (refinement không phải kênh nhận thay đổi khẩn).
 
 ### Câu trả lời của tôi: B. Tăng tần suất backlog refinement và ghi chú thay đổi vào retrospective
 - Refinement để làm rõ và ước lượng backlog, không để ghi nhận thay đổi khẩn. Họp thêm không tạo ra quy trình ghi lại.
@@ -235,15 +235,15 @@ Bẫy **dùng sai công cụ** (refinement không phải kênh nhận thay đổ
 
 ## Question 33
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
-> `key_phrase`: (Answer - A) issue log updates
+> `trap_type`: (R4) Bị lừa bởi từ khóa trong câu hỏi
+> `key_phrase`: (Question) However the **defective release was deployed by the predictive track**
 > `why_best`: retrospectives are shared
 
 ### Câu hỏi thực chất là gì?
 Track agile đã phát hiện lỗi nhưng track predictive vẫn phát hành bản lỗi: thiếu **kênh báo vấn đề kịp thời** giữa hai track.
 
 ### Loại bẫy
-Bẫy **công cụ đến muộn** (retrospective họp sau khi mọi việc đã xảy ra). Gợi ý mã `error`: R5.
+Bẫy **công cụ đến muộn** (retrospective họp sau khi mọi việc đã xảy ra).
 
 ### Câu trả lời của tôi: C. Chia sẻ retrospective cho team predictive
 - Retrospective diễn ra **sau** iteration, nên không kịp ngăn việc deploy bản lỗi. Nó giúp học bài học, không chặn sự cố đang diễn ra.
@@ -262,7 +262,7 @@ Bẫy **công cụ đến muộn** (retrospective họp sau khi mọi việc đ�
 PM tự chở thiết bị nặng và chịu thêm chi phí để tránh làm hỏng con đường: đó là **loại đối phó rủi ro nào**?
 
 ### Loại bẫy
-Lỗi kiến thức (nhầm các chiến lược đối phó rủi ro tiêu cực). Gợi ý mã `error`: R3.
+Lỗi kiến thức (nhầm các chiến lược đối phó rủi ro tiêu cực).
 
 ### Câu trả lời của tôi: D. Accept (chấp nhận)
 - Accept là không chủ động làm gì để giảm rủi ro (chỉ chuẩn bị dự phòng). Ở đây PM bỏ ra tiền và công để **giảm** nguy cơ.
@@ -281,7 +281,7 @@ Lỗi kiến thức (nhầm các chiến lược đối phó rủi ro tiêu cự
 Cần tra **danh sách các rủi ro đã nhận diện** để xem ba rủi ro này đã có chưa trước khi báo là rủi ro mới.
 
 ### Loại bẫy
-Bẫy **nhầm "kế hoạch" với "sổ đăng ký"** (risk management plan và risk register). Gợi ý mã `error`: R3.
+Bẫy **nhầm "kế hoạch" với "sổ đăng ký"** (risk management plan và risk register).
 
 ### Câu trả lời của tôi: A. Risk management plan
 - Risk management plan mô tả **cách làm** (vai trò, phương pháp, thang xác suất và tác động, ngưỡng). Nó không chứa từng rủi ro cụ thể.
@@ -292,15 +292,15 @@ Bẫy **nhầm "kế hoạch" với "sổ đăng ký"** (risk management plan v�
 
 ## Question 41
 
-> `trap_type`: (R2) Không hiểu câu hỏi @
-> `key_phrase`: (Question) do first
-> `why_best`: meeting with the functional manager
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
+> `key_phrase`: (Answer - D) identification of project risks
+> `why_best`: potential impact of unplanned risks
 
 ### Câu hỏi thực chất là gì?
 PM lo có "sự kiện không lường trước": việc **đầu tiên** là nhận diện rồi đánh giá rủi ro.
 
 ### Loại bẫy
-Bẫy **nhảy sang hành động** khi chưa có rủi ro cụ thể nào. Gợi ý mã `error`: R2.
+Bẫy **nhảy sang hành động** khi chưa có rủi ro cụ thể nào.
 
 ### Câu trả lời của tôi: A. Họp với functional manager về tác động của rủi ro không lường trước
 - Chưa nhận diện và đánh giá rủi ro nào nên chưa có gì cụ thể để bàn với functional manager.
@@ -319,7 +319,7 @@ Bẫy **nhảy sang hành động** khi chưa có rủi ro cụ thể nào. Gợ
 Đội phân tán bốn múi giờ là yêu cầu của sponsor nhưng đầy thách thức: **ghi vào mục nào của project charter?**
 
 ### Loại bẫy
-Bẫy **dùng tài liệu chưa tồn tại** (resource management plan chưa có ở giai đoạn charter). Gợi ý mã `error`: R3.
+Bẫy **dùng tài liệu chưa tồn tại** (resource management plan chưa có ở giai đoạn charter).
 
 ### Câu trả lời của tôi: C. Là một phần của resource management plan
 - Câu hỏi hỏi **trong project charter**. Resource management plan do PM lập **sau** khi có charter, nên không phải mục của charter.
@@ -330,15 +330,15 @@ Bẫy **dùng tài liệu chưa tồn tại** (resource management plan chưa c�
 
 ## Question 52
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
-> `key_phrase`: (Answer - A) Log
+> `trap_type`: (R4) Bị lừa bởi từ khóa trong câu hỏi
+> `key_phrase`: (Question) may NOT be available
 > `why_best`: contingency reserve
 
 ### Câu hỏi thực chất là gì?
 Khoản trợ cấp **có thể** không còn: đây là một **rủi ro mới**, cần ghi nhận trước tiên.
 
 ### Loại bẫy
-Bẫy **dùng dự phòng quá sớm** (contingency reserve nghe như "có sẵn tiền bù"). Gợi ý mã `error`: R5.
+Bẫy **dùng dự phòng quá sớm** (contingency reserve nghe như "có sẵn tiền bù").
 
 ### Câu trả lời của tôi: D. Bù thiếu hụt bằng contingency reserve
 - Contingency reserve dành cho rủi ro **đã nhận diện và có trong risk register**, và chỉ dùng khi rủi ro xảy ra. Rủi ro này chưa được ghi, chưa phân tích, và cũng chưa xảy ra.
@@ -349,15 +349,15 @@ Bẫy **dùng dự phòng quá sớm** (contingency reserve nghe như "có sẵn
 
 ## Question 53
 
-> `trap_type`: (R4) Bị lừa bởi từ khóa trong câu hỏi @
+> `trap_type`: (R2) Không hiểu câu hỏi
 > `key_phrase`: (Question) requisitions a project team
-> `why_best`: requirements
+> `why_best`: project sponsor requisitions ... full 24-hour day
 
 ### Câu hỏi thực chất là gì?
 Chạy ba ca, làm đêm trong điều kiện nguy hiểm, kéo theo thêm tiền tăng ca, an ninh, bảo hiểm: các **hệ quả bất định** này ghi vào mục nào của charter?
 
 ### Loại bẫy
-Bẫy **chi tiết gây nhiễu** (đề kể như yêu cầu của sponsor nên dễ chọn "requirements"). Gợi ý mã `error`: R4.
+Bẫy **chi tiết gây nhiễu** (đề kể như yêu cầu của sponsor nên dễ chọn "requirements").
 
 ### Câu trả lời của tôi: A. High-level requirements
 - Yêu cầu của sponsor là chạy 24 giờ. Phần đề hỏi là những **hệ quả** kèm theo (an toàn, chi phí, bảo hiểm), vốn không phải yêu cầu.
@@ -376,7 +376,7 @@ Bẫy **chi tiết gây nhiễu** (đề kể như yêu cầu của sponsor nên
 Đổi nhà cung cấp là một **biện pháp đối phó rủi ro** nhưng lại sinh vấn đề chất lượng: lần sau phải **kiểm tra biện pháp đó thật sự hiệu quả**.
 
 ### Loại bẫy
-Lỗi kiến thức (Monitor Risks gồm đánh giá hiệu quả biện pháp đã làm). Gợi ý mã `error`: R3.
+Lỗi kiến thức (Monitor Risks gồm đánh giá hiệu quả biện pháp đã làm).
 
 ### Câu trả lời của tôi: C. Đánh giá rủi ro mới và cập nhật ma trận xác suất, tác động
 - Việc này xử lý rủi ro **mới**, không giúp tránh lặp lại lỗi. Nó cũng chỉ là phản ứng sau khi sự cố đã xảy ra.
@@ -395,7 +395,7 @@ Lỗi kiến thức (Monitor Risks gồm đánh giá hiệu quả biện pháp �
 Ma trận đã chỉ ra một stakeholder có ảnh hưởng đang kháng cự: bước kế tiếp là **lập stakeholder engagement plan** để chuyển họ sang ủng hộ.
 
 ### Loại bẫy
-Bẫy **họp tập thể thay cho kế hoạch** (nhảy bước). Gợi ý mã `error`: R2.
+Bẫy **họp tập thể thay cho kế hoạch** (nhảy bước).
 
 ### Câu trả lời của tôi: C. Họp với tất cả stakeholder để đạt đồng thuận về mục tiêu dự án
 - Họp tất cả tốn công mà không nhắm vào người đang kháng cự, và bỏ qua bước lập kế hoạch.
@@ -406,7 +406,7 @@ Bẫy **họp tập thể thay cho kế hoạch** (nhảy bước). Gợi ý mã
 
 ## Question 57
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
 > `key_phrase`: (Answer - A) servant
 > `why_best`: political
 
@@ -416,7 +416,7 @@ Bẫy **họp tập thể thay cho kế hoạch** (nhảy bước). Gợi ý mã
 Hai cách để **khuyến khích stakeholder tham gia và cộng tác**: lãnh đạo phục vụ và kỹ thuật điều phối.
 
 ### Loại bẫy
-Bẫy **từ khóa trong lựa chọn** ("political awareness" nghe liên quan stakeholder). Gợi ý mã `error`: R5.
+Bẫy **từ khóa trong lựa chọn** ("political awareness" nghe liên quan stakeholder).
 
 ### Câu trả lời của tôi: B và C
 - B (facilitation) đúng.
@@ -430,7 +430,7 @@ Bẫy **từ khóa trong lựa chọn** ("political awareness" nghe liên quan s
 ## Question 58
 
 > `trap_type`: (R1) Không hiểu các lựa chọn
-> `key_phrase`: (Answer - C) How should the project manager engage this new stakeholder
+> `key_phrase`: (Question) How should the project manager engage this new stakeholder
 > `why_best`: **Examine the project charter** with the new stakeholder
 
 ### Câu hỏi thực chất là gì?
@@ -456,7 +456,7 @@ Bẫy **nhờ người khác làm thay** (né trách nhiệm gắn kết).
 Scope khó xác định vì các pha phụ thuộc nhau chặt: dùng **cách tiếp cận lặp (iterative)** để làm rõ scope dần qua từng vòng.
 
 ### Loại bẫy
-Bẫy **dùng cách làm predictive** cho vấn đề không chắc chắn. Gợi ý mã `error`: R3.
+Bẫy **dùng cách làm predictive** cho vấn đề không chắc chắn.
 
 ### Câu trả lời của tôi: B. Xem plan, thêm thời gian dự phòng trong lịch rồi sửa lại scope
 - Thêm thời gian rồi sửa scope vẫn giả định scope có thể chốt trước. Vấn đề thật là **scope chưa rõ**, không phải thiếu thời gian.
@@ -468,7 +468,7 @@ Bẫy **dùng cách làm predictive** cho vấn đề không chắc chắn. Gợ
 ## Question 64
 
 > `trap_type`: (R1) Không hiểu các lựa chọn
-> `key_phrase`: (Answer C) End-user feedback
+> `key_phrase`: (Answer - C) End-user feedback
 > `why_best`: Product SME
 
 > **Lưu ý:** LMS ghi "Correct" (1.00) cho lựa chọn của anh, nhưng đáp án in trên trang là **C, D**. File này viết theo đáp án in trên trang.
@@ -477,7 +477,7 @@ Bẫy **dùng cách làm predictive** cho vấn đề không chắc chắn. Gợ
 PO quá nhiều cuộc họp: PM giảm tần suất những cuộc **không thuộc nhịp làm việc cốt lõi** của PO.
 
 ### Loại bẫy
-Lỗi kiến thức (nhịp họp cốt lõi của agile). Gợi ý mã `error`: R3.
+Lỗi kiến thức (nhịp họp cốt lõi của agile).
 
 ### Câu trả lời của tôi: D và E
 - D (Team performance reviews) trùng đáp án.
@@ -499,7 +499,7 @@ Lỗi kiến thức (nhịp họp cốt lõi của agile). Gợi ý mã `error`:
 Task nằm trên critical path trễ, CPI 1,3 (còn dư tiền): kéo tiến độ về bằng **nén lịch (crashing, fast tracking)** thì hệ quả là gì?
 
 ### Loại bẫy
-Lỗi kiến thức (hệ quả của nén tiến độ). Gợi ý mã `error`: R3.
+Lỗi kiến thức (hệ quả của nén tiến độ).
 
 ### Câu trả lời của tôi: A, B và D
 - A (làm song song) và B (rủi ro tăng) đúng.
@@ -519,7 +519,7 @@ Lỗi kiến thức (hệ quả của nén tiến độ). Gợi ý mã `error`: 
 Tính SPI và CPI: lấy **EV chia cho PV** và **EV chia cho AC**.
 
 ### Loại bẫy
-Lỗi tính toán (SPI chia ngược). Gợi ý mã `error`: R3.
+Lỗi tính toán (SPI chia ngược).
 
 ### Câu trả lời của tôi: B. SPI 1,38 và CPI 1,2
 - 1,38 là 90 ÷ 65, tức PV chia EV. Chia ngược nên ra "đang vượt tiến độ", trong khi dự án thực sự **chậm**.
@@ -539,7 +539,7 @@ Lỗi tính toán (SPI chia ngược). Gợi ý mã `error`: R3.
 CPI 0,80 và xu hướng đang xấu đi: **ngân sách hiện tại không còn khả thi**, cần tái lập cost baseline qua change request.
 
 ### Loại bẫy
-Bẫy **tự dùng quỹ dự phòng** (management reserve không phải tiền để bù hiệu suất kém). Gợi ý mã `error`: R3.
+Bẫy **tự dùng quỹ dự phòng** (management reserve không phải tiền để bù hiệu suất kém).
 
 ### Câu trả lời của tôi: B. Dùng management reserve
 - Management reserve chỉ dùng cho công việc **ngoài phạm vi, không lường trước** và phải được duyệt thay đổi baseline. Nó không dùng để che một xu hướng hiệu suất kém kéo dài.
@@ -577,7 +577,7 @@ Bẫy **ép buộc thay vì thương lượng**.
 Ước lượng ba điểm theo kỹ thuật **Triangular**: lấy **trung bình đơn giản** của ba số.
 
 ### Loại bẫy
-Lỗi tính toán (nhầm Triangular với PERT). Gợi ý mã `error`: R3.
+Lỗi tính toán (nhầm Triangular với PERT).
 
 ### Câu trả lời của tôi: C. 28 ngày
 - 28 không khớp với công thức Triangular (ra 31) lẫn PERT (ra 30). Nên viết ra ba giá trị rồi áp đúng công thức mà đề chỉ định.
@@ -597,7 +597,7 @@ Lỗi tính toán (nhầm Triangular với PERT). Gợi ý mã `error`: R3.
 Hai người một máy, ước lượng bằng bộ bài, cố làm test fail trước: **đó là các thực hành của phương pháp nào?**
 
 ### Loại bẫy
-Lỗi kiến thức (nhận diện thực hành của XP). Gợi ý mã `error`: R3.
+Lỗi kiến thức (nhận diện thực hành của XP).
 
 ### Câu trả lời của tôi: D. Servant leader cho team quá nhiều tự do
 - Đó là cách giải thích về **phong cách quản lý**, không giải thích được các thực hành kỹ thuật cụ thể và có chủ đích đó.
@@ -608,7 +608,7 @@ Lỗi kiến thức (nhận diện thực hành của XP). Gợi ý mã `error`:
 
 ## Question 81
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
 > `key_phrase`: (Answer - D) Track readiness status
 > `why_best`: Set deadlines
 
@@ -618,7 +618,7 @@ Lỗi kiến thức (nhận diện thực hành của XP). Gợi ý mã `error`:
 Agile **không timebox**, việc không thể xếp lịch trước: chia việc theo **luồng (kiểu Kanban)**, giới hạn việc đang làm và theo dõi độ sẵn sàng.
 
 ### Loại bẫy
-Bẫy **từ khóa trong lựa chọn** ("deadlines" nghe quen với quản lý hiệu quả). Gợi ý mã `error`: R5.
+Bẫy **từ khóa trong lựa chọn** ("deadlines" nghe quen với quản lý hiệu quả).
 
 ### Câu trả lời của tôi: B, C và E
 - B (task board) và C (to-do pool giới hạn WIP) đúng.
@@ -630,7 +630,7 @@ Bẫy **từ khóa trong lựa chọn** ("deadlines" nghe quen với quản lý 
 
 ## Question 85
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
 > `key_phrase`: (Answer - D) update the product backlog
 > `why_best`: update the Definition of Done
 
@@ -638,7 +638,7 @@ Bẫy **từ khóa trong lựa chọn** ("deadlines" nghe quen với quản lý 
 Phần cứng không hỗ trợ hệ điều hành mục tiêu nên công việc của team agile thay đổi: **cập nhật product backlog** cùng PO và team.
 
 ### Loại bẫy
-Bẫy **từ khóa trong lựa chọn** (Definition of Done và Ready nghe đúng agile). Gợi ý mã `error`: R5.
+Bẫy **từ khóa trong lựa chọn** (Definition of Done và Ready nghe đúng agile).
 
 ### Câu trả lời của tôi: C. Báo team ở daily meeting và cập nhật Definition of Done và Definition of Ready
 - DoD và DoR là tiêu chuẩn "xong" và "sẵn sàng" của story. Chúng không đổi chỉ vì nền tảng đổi, và cũng không phải nơi ghi công việc mới.
@@ -658,7 +658,7 @@ Bẫy **từ khóa trong lựa chọn** (Definition of Done và Ready nghe đún
 Cần biết quy trình sản xuất có còn **trong tầm kiểm soát** hay đã lệch, để quyết định có chỉnh dây chuyền không.
 
 ### Loại bẫy
-Lỗi kiến thức (chọn công cụ chất lượng). Gợi ý mã `error`: R3.
+Lỗi kiến thức (chọn công cụ chất lượng).
 
 ### Câu trả lời của tôi: C. Affinity diagram
 - Affinity diagram nhóm các ý tưởng hoặc dữ liệu định tính. Nó không đo biến động của quy trình.
@@ -677,7 +677,7 @@ Lỗi kiến thức (chọn công cụ chất lượng). Gợi ý mã `error`: R
 Chọn ngẫu nhiên 100 trong 1.000 sản phẩm để kiểm tra: đó là **lấy mẫu thống kê**.
 
 ### Loại bẫy
-Bẫy **nhầm quality assurance với quality control**. Gợi ý mã `error`: R1.
+Bẫy **nhầm quality assurance với quality control**.
 
 ### Câu trả lời của tôi: B. Quality assurance
 - Quality assurance kiểm tra **quy trình** có được tuân thủ và cải tiến không. Ở đây team kiểm tra **sản phẩm** theo mẫu.
@@ -696,7 +696,7 @@ Bẫy **nhầm quality assurance với quality control**. Gợi ý mã `error`: 
 Một thành viên quen sponsor: PM dùng **ảnh hưởng cá nhân chính đáng** của họ để tăng lợi ích dự án.
 
 ### Loại bẫy
-Bẫy **vượt giới hạn đạo đức** (đòi biết mọi điều về sponsor). Gợi ý mã `error`: R3.
+Bẫy **vượt giới hạn đạo đức** (đòi biết mọi điều về sponsor).
 
 ### Câu trả lời của tôi: B. Bảo thành viên C kể cho cả team mọi điều họ biết về sponsor
 - Đòi chia sẻ "mọi điều" về một người là xâm phạm riêng tư, không thuộc tinh thần chuyên nghiệp và không phải cách dùng ảnh hưởng.
@@ -707,7 +707,7 @@ Bẫy **vượt giới hạn đạo đức** (đòi biết mọi điều về sp
 
 ## Question 93
 
-> `trap_type`: (R4) Bị lừa bởi từ khóa trong câu hỏi @
+> `trap_type`: (R3) Không nắm rõ kiến thức của Tag
 > `key_phrase`: (Question) now the team has begun to communicate more effectively
 > `why_best`: Storming
 
@@ -715,7 +715,7 @@ Bẫy **vượt giới hạn đạo đức** (đòi biết mọi điều về sp
 Từ thời kỳ bất đồng, nay team **bắt đầu giao tiếp tốt hơn và lập quy trình chung**: đang ở giai đoạn nào của Tuckman?
 
 ### Loại bẫy
-Bẫy **chi tiết gây nhiễu** (đọc phần đầu về bất đồng, bỏ sót "now"). Gợi ý mã `error`: R4.
+Bẫy **chi tiết gây nhiễu** (đọc phần đầu về bất đồng, bỏ sót "now").
 
 ### Câu trả lời của tôi: C. Storming
 - Storming là lúc **bất đồng và thiếu tôn trọng** (đoạn đầu của đề). Nhưng đề viết "**now** the team has begun to communicate more effectively", tức giai đoạn đó đã qua.
@@ -734,7 +734,7 @@ Bẫy **chi tiết gây nhiễu** (đọc phần đầu về bất đồng, bỏ
 Lãnh đạo của team hiệu suất cao **nuôi dưỡng** kỹ năng, kiến thức và giữ cho thành viên **có động lực**.
 
 ### Loại bẫy
-Lỗi kiến thức (đặc điểm của lãnh đạo trao quyền). Gợi ý mã `error`: R3.
+Lỗi kiến thức (đặc điểm của lãnh đạo trao quyền).
 
 ### Câu trả lời của tôi: A. identify, aware
 - "Identify" chỉ là nhận diện, chưa phát triển. "Aware" (nhận thức) không phải thứ cần giữ cho team suốt dự án.
@@ -745,7 +745,7 @@ Lỗi kiến thức (đặc điểm của lãnh đạo trao quyền). Gợi ý m
 
 ## Question 95
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
 > `key_phrase`: (Answer - A) facilitation
 > `why_best`: meeting management
 
@@ -753,7 +753,7 @@ Lỗi kiến thức (đặc điểm của lãnh đạo trao quyền). Gợi ý m
 Cần lấy **ý kiến nhất quán** từ stakeholder để nhận diện giả định và ràng buộc: dùng **kỹ thuật điều phối (facilitation)**.
 
 ### Loại bẫy
-Bẫy **từ khóa trong lựa chọn** ("meeting management" nghe giống facilitation). Gợi ý mã `error`: R5.
+Bẫy **từ khóa trong lựa chọn** ("meeting management" nghe giống facilitation).
 
 ### Câu trả lời của tôi: C. Nghiên cứu kỹ thuật quản lý cuộc họp hiệu quả
 - Quản lý cuộc họp là lo agenda và thời gian. Facilitation là **điều phối để lấy ý kiến** từ mọi người. Hai việc này khác nhau, và "nghiên cứu" cũng chỉ là tự tìm hiểu lý thuyết.
@@ -772,7 +772,7 @@ Bẫy **từ khóa trong lựa chọn** ("meeting management" nghe giống facil
 Tìm **lãng phí và nút nghẽn trong quy trình** của các team: công cụ phân tích dòng giá trị là **value stream map**.
 
 ### Loại bẫy
-Lỗi kiến thức (nhầm công cụ đo với công cụ phân tích). Gợi ý mã `error`: R3.
+Lỗi kiến thức (nhầm công cụ đo với công cụ phân tích).
 
 ### Câu trả lời của tôi: D. Velocity chart
 - Velocity chart cho biết **lượng việc** team hoàn thành mỗi iteration, không chỉ ra khâu nào lãng phí hay nghẽn.
@@ -783,7 +783,7 @@ Lỗi kiến thức (nhầm công cụ đo với công cụ phân tích). Gợi 
 
 ## Question 97
 
-> `trap_type`: (R2) Không hiểu câu hỏi @
+> `trap_type`: (R3) Không nắm rõ kiến thức của Tag
 > `key_phrase`: (Question) What method will you use
 > `why_best`: PV
 
@@ -791,7 +791,7 @@ Lỗi kiến thức (nhầm công cụ đo với công cụ phân tích). Gợi 
 Đề hỏi **phương pháp** so sánh thực tế với kế hoạch trên baseline lịch và chi phí.
 
 ### Loại bẫy
-Bẫy **nhầm chỉ số với phương pháp**. Gợi ý mã `error`: R2.
+Bẫy **nhầm chỉ số với phương pháp**.
 
 ### Câu trả lời của tôi: D. PV
 - PV chỉ là **một con số** (giá trị công việc kế hoạch). Câu hỏi hỏi cả **phương pháp** để so sánh.
@@ -802,7 +802,7 @@ Bẫy **nhầm chỉ số với phương pháp**. Gợi ý mã `error`: R2.
 
 ## Question 98
 
-> `trap_type`: (R4) Bị lừa bởi từ khóa trong câu hỏi @
+> `trap_type`: (R3) Không nắm rõ kiến thức của Tag
 > `key_phrase`: (Question) you expected to complete $15,000 worth of work
 > `why_best`: EV
 
@@ -810,7 +810,7 @@ Bẫy **nhầm chỉ số với phương pháp**. Gợi ý mã `error`: R2.
 "Theo baseline, **dự kiến** hoàn thành 15.000 đô công việc đến tuần 8" là thuật ngữ nào?
 
 ### Loại bẫy
-Bẫy **từ khóa trong câu hỏi** ("expected": kế hoạch, không phải thực tế). Gợi ý mã `error`: R4.
+Bẫy **từ khóa trong câu hỏi** ("expected": kế hoạch, không phải thực tế).
 
 ### Câu trả lời của tôi: C. EV
 - EV là giá trị công việc **thực sự đã hoàn thành** (quy ra ngân sách). Đề nói giá trị **dự kiến** theo baseline.
@@ -821,7 +821,7 @@ Bẫy **từ khóa trong câu hỏi** ("expected": kế hoạch, không phải t
 
 ## Question 100
 
-> `trap_type`: (R2) Không hiểu câu hỏi @
+> `trap_type`: (R2) Không hiểu câu hỏi
 > `key_phrase`: (Question) deliberately selected and sequenced to meet higher-level objectives
 > `why_best`: early training and ongoing mentoring
 
@@ -829,7 +829,7 @@ Bẫy **từ khóa trong câu hỏi** ("expected": kế hoạch, không phải t
 Báo cáo "không đúng tiến độ" làm PM bất ngờ dù việc đã được chọn theo mục tiêu: để lần sau không lặp lại, hãy **cho team tự tổ chức và có buy-in** với mục tiêu.
 
 ### Loại bẫy
-Bẫy **dùng giải pháp huấn luyện** cho vấn đề gắn kết (đề không nói team thiếu kiến thức agile). Gợi ý mã `error`: R2.
+Bẫy **dùng giải pháp huấn luyện** cho vấn đề gắn kết (đề không nói team thiếu kiến thức agile).
 
 ### Câu trả lời của tôi: B. Huấn luyện sớm và kèm cặp liên tục về cách tiếp cận agile
 - Đề không nói team thiếu kiến thức agile, nên huấn luyện không giải quyết được nguyên nhân. Vấn đề là sự hiểu và đồng thuận về mục tiêu.
@@ -840,7 +840,7 @@ Bẫy **dùng giải pháp huấn luyện** cho vấn đề gắn kết (đề k
 
 ## Question 101
 
-> `trap_type`: (R2) Không hiểu câu hỏi @
+> `trap_type`: (R2) Không hiểu câu hỏi
 > `key_phrase`: (Question) NOT in the correct role within the project team
 > `why_best`: targeted training
 
@@ -848,7 +848,7 @@ Bẫy **dùng giải pháp huấn luyện** cho vấn đề gắn kết (đề k
 Một thành viên thấy mình **không đúng vai**: trước hết nói chuyện để **tìm chỗ họ đóng góp được theo thế mạnh**.
 
 ### Loại bẫy
-Bẫy **nhảy sang giải pháp** (đào tạo) khi chưa nói chuyện. Gợi ý mã `error`: R2.
+Bẫy **nhảy sang giải pháp** (đào tạo) khi chưa nói chuyện.
 
 ### Câu trả lời của tôi: A. Cho thành viên A đi đào tạo kỹ năng cần cho vai trò hiện tại
 - Chính họ nói **không đúng vai**. Điều này chưa chắc do thiếu kỹ năng, nên đào tạo là quyết định khi chưa nghe họ.
@@ -867,7 +867,7 @@ Bẫy **nhảy sang giải pháp** (đào tạo) khi chưa nói chuyện. Gợi 
 Quyết định về cách làm kỹ thuật thuộc về team: **trao quyền** để họ tự quyết và tự xác nhận với stakeholder.
 
 ### Loại bẫy
-Bẫy **PM quyết thay team** rồi chỉ thông báo. Gợi ý mã `error`: R3.
+Bẫy **PM quyết thay team** rồi chỉ thông báo.
 
 ### Câu trả lời của tôi: A. Bàn ưu và nhược với stakeholder, chọn cách tốt nhất cho team rồi thông báo
 - PM chọn thay team rồi báo lại là kiểu **chỉ huy từ trên xuống**, trái nguyên tắc trao quyền.
@@ -886,7 +886,7 @@ Bẫy **PM quyết thay team** rồi chỉ thông báo. Gợi ý mã `error`: R3
 Muốn **làm tốt hơn lần sau**: lập danh sách kỹ năng cần có ngay từ đầu rồi tổ chức team theo kỹ năng.
 
 ### Loại bẫy
-Bẫy **phản ứng muộn** (thêm đào tạo khi thiếu đã lộ ra). Gợi ý mã `error`: R3.
+Bẫy **phản ứng muộn** (thêm đào tạo khi thiếu đã lộ ra).
 
 ### Câu trả lời của tôi: C. Hỏi sponsor để thêm đào tạo khi thiếu kỹ năng lộ ra
 - Chờ thiếu kỹ năng lộ ra mới xử lý là **phản ứng muộn**, và hậu quả (trễ prototype) đã xảy ra.
@@ -905,7 +905,7 @@ Bẫy **phản ứng muộn** (thêm đào tạo khi thiếu đã lộ ra). Gợ
 Dạng "**NOT**": việc nào **không còn** nằm trong các bước tiếp theo vì đã làm rồi?
 
 ### Loại bẫy
-Hiểu nhầm đề (bỏ sót "NOT"). Gợi ý mã `error`: R4.
+Hiểu nhầm đề (bỏ sót "NOT").
 
 ### Câu trả lời của tôi: A. Đào tạo team mới
 - Đào tạo team mới **là** một bước hợp lý tiếp theo, tức là "có" trong các bước. Chọn A là chọn việc **nên làm**, ngược với "NOT".
@@ -924,7 +924,7 @@ Hiểu nhầm đề (bỏ sót "NOT"). Gợi ý mã `error`: R4.
 Thành viên mới thiếu hiểu biết nền, năng suất giảm: **chủ động bù khoảng trống**, không chờ họ hỏi.
 
 ### Loại bẫy
-Bẫy **thụ động** (trấn an, chờ họ tự hỏi). Gợi ý mã `error`: R2.
+Bẫy **thụ động** (trấn an, chờ họ tự hỏi).
 
 ### Câu trả lời của tôi: A. Trấn an thành viên mới là cứ thoải mái nhờ giúp đỡ
 - Đề đã nói năng suất giảm, nên chờ họ hỏi là thụ động.
@@ -943,7 +943,7 @@ Bẫy **thụ động** (trấn an, chờ họ tự hỏi). Gợi ý mã `error`
 Lịch **không dời được**, sponsor sẵn sàng thêm ngân sách, team không có người làm được: **thêm nguồn lực có kỹ năng**.
 
 ### Loại bẫy
-Bẫy **không dùng các ràng buộc đề đã cho**. Gợi ý mã `error`: R2.
+Bẫy **không dùng các ràng buộc đề đã cho**.
 
 ### Câu trả lời của tôi: B. Thách thức yêu cầu và nghiên cứu khách hàng xem tính năng có đáng không
 - PO đã nêu lý do cạnh tranh rõ ràng. Nghiên cứu thêm tốn thời gian trong khi lịch không dời được.
@@ -1000,7 +1000,7 @@ Bẫy **thụ động** (bảo họ hỏi khi không hiểu).
 Có tin đồn người mới là "người yếu nhất": **đánh giá bằng dữ liệu** về kỹ năng thật của họ, đừng phản ứng theo tin đồn.
 
 ### Loại bẫy
-Bẫy **đi xử lý tin đồn** (không có dữ kiện). Gợi ý mã `error`: R2.
+Bẫy **đi xử lý tin đồn** (không có dữ kiện).
 
 ### Câu trả lời của tôi: D. Nói chuyện với functional manager của người mới về tin đồn
 - Đưa một tin đồn lên functional manager khi chưa có dữ kiện dễ gây thêm xung đột.
@@ -1019,7 +1019,7 @@ Bẫy **đi xử lý tin đồn** (không có dữ kiện). Gợi ý mã `error`
 Team thiếu chuyên môn và hợp tác kém khi chuyển sang agile: **bổ sung nguồn lực chéo chức năng** và giải thích giá trị.
 
 ### Loại bẫy
-Bẫy **từ khóa trong lựa chọn** (Kanban thay Gantt nghe đúng "chuyển sang agile"). Gợi ý mã `error`: R5.
+Bẫy **từ khóa trong lựa chọn** (Kanban thay Gantt nghe đúng "chuyển sang agile").
 
 ### Câu trả lời của tôi: D. Dùng Kanban board thay cho Gantt để thấy rõ các phụ thuộc
 - Đổi công cụ không bù được **thiếu chuyên môn**. Đổi cách quản lý giữa chừng cũng có thể gây xáo trộn.
@@ -1040,7 +1040,7 @@ Bẫy **từ khóa trong lựa chọn** (Kanban thay Gantt nghe đúng "chuyển
 Người mới thiếu kỹ năng và đang rất lo, nhóm trở nên gượng gạo: **hỗ trợ họ hòa nhập** thay vì đánh giá hay thay người.
 
 ### Loại bẫy
-Bẫy **đánh giá thay vì hỗ trợ**. Gợi ý mã `error`: R3.
+Bẫy **đánh giá thay vì hỗ trợ**.
 
 ### Câu trả lời của tôi: B và E
 - E (nói chuyện với người mới để tìm cách họ đóng góp) đúng.
@@ -1053,7 +1053,7 @@ Bẫy **đánh giá thay vì hỗ trợ**. Gợi ý mã `error`: R3.
 
 ## Question 122
 
-> `trap_type`: (R2) Không hiểu câu hỏi @
+> `trap_type`: (R3) Không nắm rõ kiến thức của Tag
 > `key_phrase`: (Question) depending on timely completion of Task 1
 > `why_best`: in the next retrospective
 
@@ -1061,7 +1061,7 @@ Bẫy **đánh giá thay vì hỗ trợ**. Gợi ý mã `error`: R3.
 Một task của iteration tới không thể xong và team khác đang chờ nó: PM cùng **product owner ưu tiên lại iteration backlog** để không ảnh hưởng đội khác.
 
 ### Loại bẫy
-Bẫy **thụ động** (cổ vũ rồi đợi retrospective). Gợi ý mã `error`: R2.
+Bẫy **thụ động** (cổ vũ rồi đợi retrospective).
 
 ### Câu trả lời của tôi: A. Động viên team cố gắng và ghi nhận thách thức vào retrospective kế tiếp
 - Vấn đề đang xảy ra và ảnh hưởng đội khác, không thể chờ đến retrospective.
@@ -1080,7 +1080,7 @@ Bẫy **thụ động** (cổ vũ rồi đợi retrospective). Gợi ý mã `err
 Hỏi "**first thing**": trước khi leo thang, PM dùng quan hệ sẵn có để **thử tự tìm nguồn lực**.
 
 ### Loại bẫy
-Bẫy **leo thang quá sớm**. Gợi ý mã `error`: R2.
+Bẫy **leo thang quá sớm**.
 
 ### Câu trả lời của tôi: C. Leo thang ngay cho người ra quyết định
 - Leo thang là bước sau khi đã thử xử lý ở cấp mình. PM đang có quan hệ trực tiếp với manager của nguồn lực kỹ thuật.
@@ -1099,7 +1099,7 @@ Bẫy **leo thang quá sớm**. Gợi ý mã `error`: R2.
 Dashboard hỏng là **một vấn đề (issue) đã xảy ra**, không phải rủi ro: sửa luôn.
 
 ### Loại bẫy
-Bẫy **nhầm issue với risk**. Gợi ý mã `error`: R3.
+Bẫy **nhầm issue với risk**.
 
 ### Câu trả lời của tôi: B. Ghi thành một rủi ro mới của dự án và đề xuất giải pháp
 - Rủi ro là sự kiện **có thể** xảy ra. Dashboard hỏng là **đã xảy ra**, tức là issue cần xử lý.
@@ -1118,7 +1118,7 @@ Bẫy **nhầm issue với risk**. Gợi ý mã `error`: R3.
 Một thành viên **biến mất** và việc trên critical path bị trễ: bảo vệ tiến độ bằng nguồn lực tạm, đồng thời tự liên hệ trực tiếp.
 
 ### Loại bẫy
-Bẫy **đẩy cho người khác** (functional manager). Gợi ý mã `error`: R2.
+Bẫy **đẩy cho người khác** (functional manager).
 
 ### Câu trả lời của tôi: C. Nói với functional manager và để họ quản lý thành viên đó
 - Vấn đề nằm trên critical path nên cần hành động ngay. Giao cho functional manager là đẩy trách nhiệm.
@@ -1137,7 +1137,7 @@ Bẫy **đẩy cho người khác** (functional manager). Gợi ý mã `error`: 
 Xung đột kéo dài với vendor đã leo lên PM: **gặp trực tiếp trước tiên** (giống Q2).
 
 ### Loại bẫy
-Bẫy **chọn kênh nghèo thông tin**. Gợi ý mã `error`: R3.
+Bẫy **chọn kênh nghèo thông tin**.
 
 ### Câu trả lời của tôi: C. Gửi email cho vendor để bàn vấn đề
 - Email dễ hiểu sai giọng điệu và chậm. Với xung đột đã kéo dài, phản hồi nhanh quan trọng hơn dấu vết văn bản.
@@ -1148,7 +1148,7 @@ Bẫy **chọn kênh nghèo thông tin**. Gợi ý mã `error`: R3.
 
 ## Question 127
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
 > `key_phrase`: (Answer - B) work harder to complete on time
 > `why_best`: Increase the iteration length
 
@@ -1158,7 +1158,7 @@ Bẫy **chọn kênh nghèo thông tin**. Gợi ý mã `error`: R3.
 Team ở nước B có nguy cơ trễ task mà team nước A chờ: LMS coi cách xử lý đúng là **yêu cầu team B đẩy nhanh để không làm trễ team khác**.
 
 ### Loại bẫy
-Bẫy **chiều theo cách làm quen thuộc** (cố gắng hết sức, tăng nguồn lực). Gợi ý mã `error`: R5.
+Bẫy **chiều theo cách làm quen thuộc** (cố gắng hết sức, tăng nguồn lực).
 
 ### Câu trả lời của tôi: C và D
 - C (cố hết sức và họp retrospective sau iteration) là thụ động: vấn đề cần xử lý **trong** iteration, không đợi sau.
@@ -1180,7 +1180,7 @@ Bẫy **chiều theo cách làm quen thuộc** (cố gắng hết sức, tăng n
 Test department manager chống đối vì sợ bị cắt giảm: giải quyết **nỗi lo thật** bằng đối thoại và số liệu, không né hay "gói" lại charter.
 
 ### Loại bẫy
-Bẫy **làm dịu bề ngoài** (đổi cách viết charter cho đỡ đe dọa). Gợi ý mã `error`: R5.
+Bẫy **làm dịu bề ngoài** (đổi cách viết charter cho đỡ đe dọa).
 
 ### Câu trả lời của tôi: C và D
 - C (họp bàn kỳ vọng chung) đúng.
@@ -1217,7 +1217,7 @@ Bẫy **bỏ sót điều kiện "face-to-face"**.
 ## Question 135
 
 > `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
-> `key_phrase`: (Answer - D) product owner to explain his point of viewƯ
+> `key_phrase`: (Answer - D) product owner to explain his point of view
 > `why_best`: quality assurance team to identify
 
 ### Câu hỏi thực chất là gì?
@@ -1243,7 +1243,7 @@ Bẫy **chữa bằng tài liệu và kiểm tra** (QA so với thiết kế cũ
 Stakeholder không chấp nhận một tính năng: việc đầu tiên là **hiểu vì sao họ lo ngại**.
 
 ### Loại bẫy
-Bẫy **nhảy sang phân tích hậu quả** trước khi nghe nguyên nhân. Gợi ý mã `error`: R2.
+Bẫy **nhảy sang phân tích hậu quả** trước khi nghe nguyên nhân.
 
 ### Câu trả lời của tôi: A. Xác định tác động của xung đột bằng cách liệt kê ưu và nhược
 - Liệt kê ưu và nhược khi chưa biết họ lo gì nghĩa là phân tích dựa trên suy đoán.
@@ -1283,7 +1283,7 @@ Bẫy **hành động khi chưa đủ thông tin**.
 Kỹ thuật nào dùng để **đánh giá kỹ năng** của một người sắp vào team?
 
 ### Loại bẫy
-Bẫy **nhầm công cụ phân vai với công cụ đánh giá** (RACI). Gợi ý mã `error`: R3.
+Bẫy **nhầm công cụ phân vai với công cụ đánh giá** (RACI).
 
 ### Câu trả lời của tôi: C và D
 - C (ability tests) đúng.
@@ -1305,7 +1305,7 @@ Bẫy **nhầm công cụ phân vai với công cụ đánh giá** (RACI). Gợi
 Team charter ghi **cách team làm việc cùng nhau** (giá trị, quy tắc, xử lý xung đột), không phải mục tiêu dự án.
 
 ### Loại bẫy
-Bẫy **nhầm team charter với project charter**. Gợi ý mã `error`: R1.
+Bẫy **nhầm team charter với project charter**.
 
 ### Câu trả lời của tôi: A và D
 - D (conflict resolution) đúng.
@@ -1317,7 +1317,7 @@ Bẫy **nhầm team charter với project charter**. Gợi ý mã `error`: R1.
 
 ## Question 149
 
-> `trap_type`: (R4) Bị lừa bởi từ khóa trong câu hỏi @
+> `trap_type`: (R3) Không nắm rõ kiến thức của Tag
 > `key_phrase`: (Question) not a reason that PMI publishes a Code of Ethics
 > `why_best`: compliance
 
@@ -1327,7 +1327,7 @@ Bẫy **nhầm team charter với project charter**. Gợi ý mã `error`: R1.
 Dạng "**not**": chọn hai điều **không phải** lý do PMI ban hành Code of Ethics.
 
 ### Loại bẫy
-Hiểu nhầm đề (bỏ sót "not"). Gợi ý mã `error`: R4.
+Hiểu nhầm đề (bỏ sót "not").
 
 ### Câu trả lời của tôi: A và B
 - A (đảm bảo tuân thủ luật và quy định) và B (tạo cam kết về sự trung thực và chính trực) đều **là** lý do thật của Code. Anh đã chọn hai điều đúng trong khi đề hỏi hai điều **không đúng**.
@@ -1348,7 +1348,7 @@ Hiểu nhầm đề (bỏ sót "not"). Gợi ý mã `error`: R4.
 Project charter chỉ ghi nội dung **cấp cao**: mục tiêu đo được và danh sách stakeholder chính.
 
 ### Loại bẫy
-Lỗi kiến thức (charter chỉ ở mức cao). Gợi ý mã `error`: R3.
+Lỗi kiến thức (charter chỉ ở mức cao).
 
 ### Câu trả lời của tôi: A và D
 - D (key stakeholders list) đúng.
@@ -1360,7 +1360,7 @@ Lỗi kiến thức (charter chỉ ở mức cao). Gợi ý mã `error`: R3.
 
 ## Question 153
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
+> `trap_type`: (R3) Không nắm rõ kiến thức của Tag
 > `key_phrase`: (Answer - C) Incentives
 > `why_best`: backlog
 
@@ -1370,7 +1370,7 @@ Lỗi kiến thức (charter chỉ ở mức cao). Gợi ý mã `error`: R3.
 **Thỏa thuận (agreement)** ghi các điều khoản **thương mại giữa hai bên**: giá, thanh toán, thưởng và phạt.
 
 ### Loại bẫy
-Bẫy **từ khóa trong lựa chọn** ("product backlog" nghe liên quan đến công việc). Gợi ý mã `error`: R5.
+Bẫy **từ khóa trong lựa chọn** ("product backlog" nghe liên quan đến công việc).
 
 ### Câu trả lời của tôi: A và B
 - B (pricing and payment terms) đúng.
@@ -1382,7 +1382,7 @@ Bẫy **từ khóa trong lựa chọn** ("product backlog" nghe liên quan đế
 
 ## Question 157
 
-> `trap_type`: (R1) Không hiểu các lựa chọn @
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
 > `key_phrase`: (Answer - B) agree to work goals
 > `why_best`: stipulate roles and responsibilities
 
@@ -1392,7 +1392,7 @@ Bẫy **từ khóa trong lựa chọn** ("product backlog" nghe liên quan đế
 **Self-organization** là team **tự đặt mục tiêu, tự chọn việc** (kéo việc về), không do PM chỉ định.
 
 ### Loại bẫy
-Không hiểu lựa chọn (D mô tả **ngược lại**). Gợi ý mã `error`: R1.
+Không hiểu lựa chọn (D mô tả **ngược lại**).
 
 ### Câu trả lời của tôi: C và D
 - C (pull-based) đúng.
@@ -1414,7 +1414,7 @@ Không hiểu lựa chọn (D mô tả **ngược lại**). Gợi ý mã `error`
 Mục tiêu của retrospective: **nhìn lại cách làm việc và tìm cải tiến**.
 
 ### Loại bẫy
-Bẫy **hai ý đều hợp lý** (A gần với thực tế retrospective). Gợi ý mã `error`: R3.
+Bẫy **hai ý đều hợp lý** (A gần với thực tế retrospective).
 
 ### Câu trả lời của tôi: A và D
 - D (generate insights) đúng.
@@ -1427,15 +1427,15 @@ Bẫy **hai ý đều hợp lý** (A gần với thực tế retrospective). G�
 
 ## Question 161
 
-> `trap_type`: (R4) Bị lừa bởi từ khóa trong câu hỏi @
-> `key_phrase`: (Question) should not be considered as part of training cost estimates
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
+> `key_phrase`: (Answer - D) salaries
 > `why_best`: Logistics
 
 ### Câu hỏi thực chất là gì?
 Dạng "**should not**": khoản nào **không** thuộc ước tính chi phí đào tạo?
 
 ### Loại bẫy
-Hiểu nhầm đề (bỏ sót "not"). Gợi ý mã `error`: R4.
+Hiểu nhầm đề (bỏ sót "not").
 
 ### Câu trả lời của tôi: C. Chi phí hậu cần và địa điểm
 - Chi phí địa điểm và hậu cần là **chi phí trực tiếp** của khóa đào tạo, nên **có** trong ước tính. Chọn C là chọn khoản nên tính, ngược với "should not".
@@ -1454,7 +1454,7 @@ Hiểu nhầm đề (bỏ sót "not"). Gợi ý mã `error`: R4.
 Chưa biết nhiều và **chưa có thời gian tìm hiểu**: kỹ thuật phù hợp là **tạm rút lui hoặc trì hoãn (withdraw/avoid)**.
 
 ### Loại bẫy
-Lỗi kiến thức (nhầm kỹ thuật xử lý xung đột). Gợi ý mã `error`: R3.
+Lỗi kiến thức (nhầm kỹ thuật xử lý xung đột).
 
 ### Câu trả lời của tôi: A. Force/direct (ép buộc)
 - Ép quyết ngay khi **thiếu thông tin** dễ dẫn tới quyết định sai và làm hỏng quan hệ.
@@ -1473,7 +1473,7 @@ Lỗi kiến thức (nhầm kỹ thuật xử lý xung đột). Gợi ý mã `er
 Về xung đột trong dự án: **nó là điều không thể tránh** vì nhiều bên, nhiều mục tiêu khác nhau.
 
 ### Loại bẫy
-Bẫy **câu cực đoan** ("only when it disrupts"). Gợi ý mã `error`: R5.
+Bẫy **câu cực đoan** ("only when it disrupts").
 
 ### Câu trả lời của tôi: A. Chỉ xử lý xung đột khi nó gây rối dự án
 - Chờ đến lúc gây rối thì đã muộn. PM nên **phát hiện và xử lý sớm**. Chữ "only" làm ý này sai.
@@ -1484,15 +1484,15 @@ Bẫy **câu cực đoan** ("only when it disrupts"). Gợi ý mã `error`: R5.
 
 ## Question 173
 
-> `trap_type`: (R2) Không hiểu câu hỏi @
-> `key_phrase`: (Question) most reflects the approach of servant leadership
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
+> `key_phrase`: (Answer - B) team needs
 > `why_best`: micromanaging
 
 ### Câu hỏi thực chất là gì?
 Servant leadership là **phục vụ và hỗ trợ** team, không điều khiển.
 
 ### Loại bẫy
-Hiểu nhầm đề (chọn đáp án đi ngược lại tinh thần). Gợi ý mã `error`: R2.
+Hiểu nhầm đề (chọn đáp án đi ngược lại tinh thần).
 
 ### Câu trả lời của tôi: D. Lãnh đạo bằng cách kiểm soát chi tiết (micromanage)
 - Micromanage là kiểm soát, **ngược hẳn** với phục vụ.
@@ -1503,7 +1503,7 @@ Hiểu nhầm đề (chọn đáp án đi ngược lại tinh thần). Gợi ý 
 
 ## Question 175
 
-> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn @
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
 > `key_phrase`: (Answer - D) Most fitting
 > `why_best`: Servant
 
@@ -1511,7 +1511,7 @@ Hiểu nhầm đề (chọn đáp án đi ngược lại tinh thần). Gợi ý 
 Không có phong cách lãnh đạo "tốt nhất" cho mọi tình huống: chọn **phong cách phù hợp nhất với team**.
 
 ### Loại bẫy
-Bẫy **đáp án quen thuộc** (servant leadership được ưa chuộng trong agile). Gợi ý mã `error`: R5.
+Bẫy **đáp án quen thuộc** (servant leadership được ưa chuộng trong agile).
 
 ### Câu trả lời của tôi: C. Servant
 - Servant leadership thường được ưu tiên trong agile, nhưng đề hỏi phong cách **tốt nhất** một cách tuyệt đối. Không phong cách nào tốt nhất cho mọi team.
@@ -1530,7 +1530,7 @@ Bẫy **đáp án quen thuộc** (servant leadership được ưa chuộng trong
 PO không có mặt để quyết định, nên team bị chặn: đó là một **impediment**.
 
 ### Loại bẫy
-Lỗi kiến thức (thuật ngữ). Gợi ý mã `error`: R3.
+Lỗi kiến thức (thuật ngữ).
 
 ### Câu trả lời của tôi: C. Backlog refinement
 - Backlog refinement là hoạt động **làm rõ và ước lượng** các mục backlog, không phải tên gọi của việc thiếu người ra quyết định.

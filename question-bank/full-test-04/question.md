@@ -376,7 +376,7 @@ Prior to preparing a **monthly project status report**, a project team brings **
 
 Although the sponsor and project team say that the **new project** has an **adequate budget and realistic schedule**, the project manager **worries that unplanned events could threaten** the project’s success. What should the project manager **do first**?
 
-- A. Schedule a **meeting with the functional manager** to address the potential impact of unplanned risks
+- A. Schedule a **meeting with the functional manager** to address the **potential impact of unplanned risks**
 - B. Ask the project sponsor for additional funding to cover project planning
 - C. Execute the project as planned and handle any risks as they arise
 - D. Engage in the **identification of project risks, then assess those risks**
@@ -919,7 +919,7 @@ Your office building is undergoing minor renovations. The entire project is sche
 
 ## Question 100
 
-The project manager receives a progress report showing that the **agile project is NOT on track**. Since all work was **deliberately selected and sequenced to meet higher-level objectives**, the project manager is**surprised by the report**.In the future, how can the project manager **prevent this type of miscommunication**?
+The project manager receives a progress report showing that the **agile project is NOT on track**. Since all work was **deliberately selected and sequenced to meet higher-level objectives**, the project manager is **surprised by the report**. In the future, how can the project manager **prevent this type of miscommunication**?
 
 - A. Ensure that there is a contingency reserve to cover these issues
 - B. Provide early **training and ongoing mentoring about the agile approach** for the project team

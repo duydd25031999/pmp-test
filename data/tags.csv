@@ -37,10 +37,10 @@ predictive-adaptive,Predictive vs. Adaptive Delivery,knowledge/pmp_predictive-ad
 project_management_plan,Project Management Plan,knowledge/pmp_project_management_plan.md,,Project Management Plan
 management-reserve,Management Reserve,knowledge/pmp_management-reserve.md,,Management Reserve
 coaching,"Agile Coaching, Mentoring & Facilitation",knowledge/pmp_coaching.md,,"Agile Coaching, Mentoring & Facilitation (Huấn luyện & Hợp tác);Agile Coaching, Mentoring & Facilitation"
-conflict-management,Conflict Management,knowledge/pmp_conflict-management.md,,Conflict Management (Quản lý xung đột);Conflict Management
+conflict-management,Conflict Management,knowledge/pmp_conflict-management.md,Conflict,Conflict Management (Quản lý xung đột);Conflict Management
 servant-leadership,Servant Leadership,knowledge/pmp_servant-leadership.md,,Servant Leadership (Lãnh đạo Phục vụ);Servant Leadership
 agile-quality,Agile Quality & Engineering Practices,knowledge/pmp_agile-quality.md,,Agile Quality & Engineering Practices
 project_charter,Project Charter,knowledge/pmp_project_charter.md,,Project Charter (Tuyên ngôn dự án);Project Charter
 wbs,WBS,knowledge/pmp_wbs.md,,WBS (Cấu trúc phân chia công việc);WBS
-resource,Resource Allocation,knowledge/pmp_resource.md,,Resource Allocation (Phân bổ nguồn lực);Resource Allocation
+resource,Resource Allocation,knowledge/pmp_resource.md,Resource,Resource Allocation (Phân bổ nguồn lực);Resource Allocation
 pmo,Project Management Office,knowledge/pmp_pmo.md,PMO,Project Management Office
