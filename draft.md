@@ -35,14 +35,12 @@
 | 9 | Integrated Change Control | 11/18 | ✅ Học 1 lần, ⚠️ quá hạn ôn 4 ngày |
 | 10 | Quality Assurance vs. Quality Control | 10/21 | ❌ Chưa học |
 
------
+-------
 
-Tạo 1 đề thi thử gồm:
-- 5 câu hỏi tình huống liên quan tới Khung đánh giá xung đột Thomas-Kilmann (TKI). Mỗi câu hỏi gôm 5 đáp án - 5 giải pháp ứng với 5 kiểu xử lý, tuy nhiên chi chọn 1 giải pháp phù hợp nhất. 5 câu hỏi phải là 5 câu chuyện khác nhau
-- 5 câu hỏi tình huống về vai trò Facilitator của PM trong Conflict Management:
-	1. Conflict giữa các Stakeholder với nhau (Xung đột giữa các "Sếp")
-	2. Conflict giữa Key Stakeholder (Sponsor/Khách hàng) và Delivery Team (Đội thực thi)
-	3. Conflict giữa các thành viên trong Delivery Team (Nội bộ nhóm)
-	4. Conflict giữa PM / Team dự án và Functional Manager (Trưởng phòng chức năng)
-	5. PM phải hành động khác Facilitator tại thời điểm của tình huống
-Thứ tự các câu trong đề phải random
+Tạo prompt 500 từ tiếng Anh cho NotebookLM để generate audio cho Tag @knowledge\pmp_empowerment.md
+- Có 2 người trong cuộc hội thoại
+- 1 người đóng vai giảng viên, 1 người đóng vai sinh viên năm nhất
+
+Tạo 1 file markdown clone y nguyên đề, đáp án, bold, lời giải thích, metadata cho các câu sai của tag "Cost Baseline" từ đề "full-test-01", "full-test-04". Sắp xếp theo thứ tự:
+1. Số lượng sai lại
+2. Thời điểm attempt

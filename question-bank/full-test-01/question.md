@@ -18,9 +18,9 @@ The project manager is 6 months into a multi-million-dollar project. The latest 
 
 ## Question 3
 
-An agile team member encounters a technical issue while developing one of the user stories she selected for the current sprint. **After multiple unsuccessful attempts** to resolve the issue, the team member approaches the scrum master for advice. What is the **best course of action for the scrum master**?
+An agile team member encounters a **technical issue while developing** one of the **user stories she selected** for the current sprint. **After multiple unsuccessful attempts** to resolve the issue, the team member approaches the scrum master for advice. What is the **best course of action for the scrum master**?
 
-- A. Request that the rest of the team members **swarm** on the user story
+- A. Request that the **rest of the team members** **swarm** on the user story
 - B. Recommend that the team member try other alternative solutions
 - C. Ask the **product owner who wrote the user story** to resolve the issue
 - D. Replace the team member with another more experienced one
@@ -153,7 +153,7 @@ A project manager is developing the communications management plan. She has **de
 
 ## Question 18
 
-A member of an agile project team gathered data about the project and discovered an opportunity for improvement. The team member thinks that a **change to the process used by the team** to develop the product of the project would improve team performance. The team member approaches the **scrum master** for advice on the best way to implement the change. What advice can the scrum master give to the team member?
+A **member** of an agile project team gathered data about the project and **discovered an opportunity for improvement**. The team member thinks that a **change** to the **process used by the team** to develop the product of the project would improve team performance. The team member approaches the **scrum master** for **advice** on the **best way to implement the change**. What advice can the scrum master give to the team member?
 
 - A. Send an email to the functional manager to report the findings and ask for permission to make the change
 - B. **Submit a change request, wait for the approval of the change control board**, and implement the change
@@ -818,7 +818,7 @@ Your enterprise **software integration** project has just begun execution when y
 
 ## Question 85
 
-A project manager meets with the team to decide on the technology to be used on their upcoming agile project. At the end of the meeting, the project manager **obtains consensus from the team on the choice of technology**. Which of the following agile practices do the project manager and the team demonstrate in this situation?
+A project manager meets with the **team** to **decide** on the **technology to be used on their upcoming agile project**. At the end of the meeting, the project manager **obtains consensus from the team on the choice of technology**. Which of the following agile practices do the project manager and the team demonstrate in this situation?
 
 - A. Cross-functional training
 - B. **Participatory decision making**
@@ -1290,7 +1290,7 @@ A vendor has been contracted by a buyer to develop a new device. The **vendor in
 
 ## Question 137
 
-You are a scrum master leading an agile project team that has been **consistently meeting the goals** set for each iteration. The product owner is pleased with the team's progress, and the performance measurement baseline **shows no deviations**. However, **you feel** that one team member is less productive than the others. What is the most appropriate feedback approach for you to take in this situation?
+You are a scrum master leading an agile project team that has been **consistently meeting the goals** set for each iteration. The product owner is pleased with the team's progress, and the performance measurement **baseline shows no deviations**. However, **you feel** that one team member is less productive than the others. What is the most appropriate feedback approach for you to take in this situation?
 
 - A. Direct the underperforming team member to work extra hours to bridge the gap
 - B. **Allow the project team members to address the issue** if they deem necessary

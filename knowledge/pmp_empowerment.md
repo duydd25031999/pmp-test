@@ -1,4 +1,4 @@
-# **Empowerment & High-Performing Teams (Trao quyền & Đội ngũ hiệu suất cao):** Trao quyền tự chủ (Autonomy), Tự tổ chức (Self-organizing), Liên chức năng (Cross-functional), Generalizing Specialists (T-Shaped Skills).
+# **Empowerment & High-Performing Teams (Trao quyền & Đội ngũ hiệu suất cao):** Trao quyền tự chủ (Autonomy), Tự tổ chức (Self-organizing), Liên chức năng (Cross-functional), Generalizing Specialists (T-Shaped Skills), Ra quyết định có sự tham gia (Participatory Decision Making).
 
 ## **Main Knowledge**
 
@@ -99,6 +99,63 @@ Trao quyền gồm ba phần đi cùng nhau:
 - Thiếu **thực hành** thì trao quyền dẫn đến lỗi.
 - Thiếu **phản hồi** thì lỗi lặp lại mà không ai nhận ra.
 
+### 8. Participatory Decision Making (Ra quyết định có sự tham gia)
+
+- Là cách ra một quyết định trong đó **những người chịu ảnh hưởng** (team, đôi khi cả stakeholder hoặc chuyên gia) **cùng góp ý và cùng chọn**, thay vì PM hay sếp quyết một mình.
+- PM đóng vai **facilitator**: nói rõ cần quyết điều gì, bảo đảm ai cũng được nói, giúp nhóm đi tới kết quả.
+- **Được:** nhiều góc nhìn, mọi người cam kết với kết quả (*buy-in*), người nói to hoặc người nhiều kinh nghiệm khó lấn át cả nhóm.
+- **Mất:** tốn thời gian hơn quyết một mình.
+
+#### 8.1. Bốn bước
+
+1. **Nói rõ câu hỏi và cách chốt** trước khi bàn (đồng thuận, đa số, hay người có thẩm quyền quyết sau khi nghe).
+2. **Mở rộng ý kiến:** ai cũng đưa phương án (ví dụ brainstorming).
+3. **Thảo luận và thu hẹp** còn vài phương án.
+4. **Chốt** (thường bằng một kiểu bỏ phiếu) và ghi lại quyết định.
+
+#### 8.2. Kỹ thuật hay gặp
+
+| Kỹ thuật | Cách làm | Hợp khi |
+|---|---|---|
+| **Fist of Five** | Cùng lúc giơ 0–5 ngón; người giơ ít ngón được nói lý do | Đo mức ủng hộ một phương án |
+| **Thumbs up / sideways / down** (Roman voting) | Giơ ngón cái lên, ngang hoặc xuống | Quyết nhanh chuyện có hay không |
+| **Dot voting** | Mỗi người có vài chấm, dán vào phương án mình thích | Xếp ưu tiên khi có nhiều phương án |
+| **Planning Poker** | Lật bài cùng lúc, lệch nhau thì bàn tiếp | Ước lượng story point |
+
+#### 8.3. Các cách chốt
+
+| Cách chốt | Nghĩa là |
+|---|---|
+| **Unanimity** (nhất trí) | Tất cả cùng đồng ý |
+| **Consensus** (đồng thuận) | Mọi người **chấp nhận và sẽ ủng hộ**, dù không phải ai cũng thích nhất phương án đó |
+| **Majority** (quá bán) | Hơn 50% đồng ý |
+| **Plurality** (tương đối) | Phương án nhiều phiếu nhất thắng, dù chưa tới 50% |
+| **Autocratic** (độc đoán) | Một người quyết thay cả nhóm |
+
+#### 8.4. Khi không nên dùng
+
+- **Khẩn cấp** về an toàn, bảo mật, pháp lý: hành động ngay theo thẩm quyền (xem [Conflict Management](./pmp_conflict-management.md), kiểu Force/Direct).
+- Việc **đã có người quyết** hoặc đã được duyệt (ví dụ quyết định của sponsor hay change control board): không đem ra cho team bỏ phiếu lại.
+
+> **Ví dụ:** team app đặt món căng-tin phân vân giữa hai framework. Nam mở buổi họp, nói trước "mình chốt bằng đồng thuận", để từng người nêu ưu nhược, rồi cả nhóm giơ fist of five. Phúc giơ 1 ngón vì chưa ai biết viết test cho framework đó, cả nhóm bàn thêm rồi mới chốt.
+
+### 9. So sánh Participatory Decision Making và Self-organization
+
+| Tiêu chí | **Participatory Decision Making** | **Self-organization** |
+|---|---|---|
+| Là gì | Một **cách ra quyết định** | Một **cách vận hành** của cả team |
+| Thời điểm | Một quyết định cụ thể (một buổi họp, một lần bỏ phiếu) | Liên tục, hằng ngày |
+| Vai trò PM | Thường **chủ trì, facilitate** | **Lùi lại**, gỡ vướng; không phân việc |
+| Ai chốt | Theo cách đã thống nhất: cả nhóm, hoặc người có thẩm quyền sau khi nghe | **Team tự quyết** trong guardrails |
+| Phạm vi | Bất kỳ quyết định nào cần ý kiến của người bị ảnh hưởng | Cách làm việc: ai làm gì, làm thế nào, khi nào |
+| Ai tham gia | Team, có thể thêm stakeholder bên ngoài | Delivery team |
+| Môi trường | Predictive, agile, hybrid đều dùng | Chủ yếu agile và hybrid |
+| Từ khóa trong đề | *meets with the team to decide*, *obtains consensus*, *everyone's input*, *fist of five* | *pull work*, *choose their own tasks*, *manage their own workflow*, *without direction from the PM* |
+
+- **Quan hệ:** self-organization là **quyền** tự quyết; participatory decision making là **một cách dùng quyền** đó. Team tự tổ chức thường ra quyết định theo kiểu có sự tham gia.
+- **Không kéo theo nhau:** PM dự án predictive vẫn có thể họp lấy đồng thuận về một phương án, nhưng việc hằng ngày vẫn do PM phân công. Đó là participatory, không phải self-organizing.
+- **Mẹo phân biệt:** đề đang tả **một lần cùng quyết** hay **cách team tự chạy công việc**?
+
 ## **Bài học từ đề thi**
 
 > **LMS Business Q71:** *PM từ công ty lớn, ổn định chuyển sang startup nơi bất định và thay đổi là chuyện thường. Một số cách làm truyền thống của PM bị team phản đối; PM sẵn sàng điều chỉnh.*
@@ -116,13 +173,27 @@ Trao quyền gồm ba phần đi cùng nhau:
 - Cẩn thận với đáp án **chỉ xác nhận đã tham dự**, **chỉ thêm tài liệu**, hoặc **chỉ tăng chi phí đào tạo**.
 - **Lưu ý:** nếu đề nói vấn đề là *chưa biết team cần học gì*, thì **đánh giá nhu cầu đào tạo** mới là bước phù hợp hơn.
 
+> **full-test-01 Q85:** *PM họp với team để quyết định công nghệ cho dự án agile và cuối buổi có được sự đồng thuận của team. Đây là thực hành agile nào?*
+
+- **Đáp án đúng:** *Participatory decision making.*
+- **Sai:**
+  - *"Self-organization"*: team chọn công nghệ đúng là việc thuộc quyền của team, nhưng đề hỏi **PM và team đang thể hiện điều gì** trong buổi họp đó: cùng bàn và lấy đồng thuận.
+  - *"Collaboration"*: quá chung chung.
+  - *"Cross-functional training"*: là đào tạo chéo, không liên quan.
+- **Từ khóa:** *meets with the team to decide* + *obtains consensus* → **participatory decision making**.
+
+> **full-test-01 Q37:** *Một senior developer được nể trọng lấn át buổi iteration planning, có nguy cơ team nhận quá nhiều việc.*
+
+- **Đáp án đúng:** *Đề nghị team bỏ phiếu **fist of five**.* Mọi người thể hiện ý kiến cùng lúc, nên một người khó kéo cả nhóm theo mình.
+- **Sai:** *"Không can thiệp vì team tự quyết iteration plan"*: team tự tổ chức không có nghĩa là PM/coach bỏ mặc khi có người lấn át.
+
 ## **Additional**
 
 ### **Điều kiện phụ thuộc**
 
 > [Servant Leadership](./pmp_servant-leadership.md), [Management vs. Leadership](./pmp_leadership.md), [Team Formation & Team Charter](./pmp_team-charter.md)
 
-Xem thêm: [Agile Coaching](./pmp_coaching.md), [Sprint Retrospective & Kaizen](./pmp_retrospective.md) (vòng phản hồi), [Uncertainty & Agile Risk](./pmp_uncertainty.md) (vì sao môi trường bất định cần trao quyền).
+Xem thêm: [Agile Coaching](./pmp_coaching.md), [Sprint Retrospective & Kaizen](./pmp_retrospective.md) (vòng phản hồi), [Uncertainty & Agile Risk](./pmp_uncertainty.md) (vì sao môi trường bất định cần trao quyền), [Agile Estimation](./pmp_agile-estimation.md) (Planning Poker, Fist of Five).
 
 ### **Ví dụ: team 5 sinh viên làm app đặt món căng-tin**
 
@@ -142,3 +213,5 @@ Xem thêm: [Agile Coaching](./pmp_coaching.md), [Sprint Retrospective & Kaizen](
 3. Vì sao nhân sự chữ T giúp team giảm nút thắt cổ chai?
 4. Vì sao trao quyền cho người chưa được kiểm chứng năng lực có thể làm tăng rủi ro?
 5. Trong môi trường nhiều bất định, vì sao trao quyền lại quan trọng hơn so với môi trường ổn định?
+6. Participatory decision making khác self-organization ở thời điểm, vai trò PM và người chốt như thế nào?
+7. Consensus khác unanimity và majority ở điểm nào?

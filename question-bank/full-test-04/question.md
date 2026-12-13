@@ -919,7 +919,7 @@ Your office building is undergoing minor renovations. The entire project is sche
 
 ## Question 100
 
-The project manager receives a progress report showing that the **agile project is NOT on track**. Since all work was **deliberately selected and sequenced to meet higher-level objectives**, the project manager is **surprised by the report**. In the future, how can the project manager **prevent this type of miscommunication**?
+The project manager receives a **progress report** showing that the **agile project is NOT on track**. Since **all work** was **deliberately selected and sequenced to meet higher-level objectives**, the project manager is **surprised by the report**. In the future, how can the project manager **prevent this type of miscommunication**?
 
 - A. Ensure that there is a contingency reserve to cover these issues
 - B. Provide early **training and ongoing mentoring about the agile approach** for the project team
