@@ -1,6 +1,6 @@
 # Dashboard ôn thi PMP
 
-12/12/2026 · còn 37 ngày đến kỳ thi 18/01/2027
+13/12/2026 · còn 36 ngày đến kỳ thi 18/01/2027
 
 ## Readiness Index
 
@@ -12,12 +12,12 @@ _Điểm hiện tại trên ngưỡng đèn xanh 75%._
 
 Trên 151 câu lượt đầu gần nhất.
 
-▲ +15,2 điểm so với 7 ngày trước
+▲ +4 điểm so với 7 ngày trước
 
 | Còn đến kỳ thi | Câu lượt đầu |
 | --- | --- |
-| **37 ngày** | **665/1000** |
-| 18/01/2027 · D22/57 · P3 Đạt đủ tài nguyên ôn tập tối thiểu | 66,5% |
+| **36 ngày** | **665/1000** |
+| 18/01/2027 · D23/57 · P3 Đạt đủ tài nguyên ôn tập tối thiểu | 66,5% |
 
 ## Các bài test trong question-bank
 
@@ -25,12 +25,12 @@ _Số câu đúng/tổng ở lần làm gần nhất. Sắp theo ngày dự đ�
 
 | Bài test | Số câu đúng/tổng số câu | Ngày làm gần nhất | Ngày dự định làm tiếp theo |
 | --- | --- | --- | --- |
+| Full Test 04 | 139/180 | 13/12/2026 | 27/12/2026 |
 | Full Test 01 | 107/180 | 12/12/2026 | 26/12/2026 |
 | Mock Conflict Management (10 câu) | 8/10 | 11/12/2026 | 18/12/2026 |
 | Mini PE1 + BE8 (15 câu khó) | 10/15 | 09/12/2026 | 17/12/2026 |
 | Domain People | 60/80 | 28/11/2026 | 16/12/2026 |
 | Domain Business | 64/80 | 01/12/2026 | 15/12/2026 |
-| Full Test 04 | 102/180 | 06/12/2026 | 14/12/2026 |
 | Domain Process | 58/80 | 29/11/2026 | 13/12/2026 |
 | Mini-Cute 01 | 9/10 | 30/11/2026 | đã đủ lượt |
 | Mock Test 01 | 25/30 | 30/11/2026 | đã đủ lượt |
@@ -45,10 +45,10 @@ _Chưa có gợi ý cho hôm nay. Tác vụ định kỳ Daily PMP sẽ viết l
 
 _Việc của tuần hiện tại: Tuần 4, từ 12/12 T7 đến 18/12 T6 (từ thứ 7 tuần trước đến thứ 6 tuần này; các việc quá hạn ở mục "Quá hạn" bên dưới). Xong việc nào thì đổi `[ ]` thành `[x]` ở dòng đó (hoặc bấm vào ô nếu trình soạn thảo cho phép), rồi chạy lại `python pmp.py dashboard`: dấu tích được lưu vào data/todo.csv. Đề đã làm lại và ghi bằng `import-lms` hay `review` tự được tích._
 
-Tuần này còn **7** việc chưa xong; đã xong 0.
+Tuần này còn **6** việc chưa xong; đã xong 1.
 
 - [ ] 13/12 CN · Làm lại đề domain-process lượt 3 · khoảng 120 phút <!--todo:review:domain-process:3-->
-- [ ] 14/12 T2 · Làm lại đề full-test-04 lượt 2 · khoảng 225 phút <!--todo:review:full-test-04:2-->
+- [x] 14/12 T2 · Làm lại đề full-test-04 lượt 2 · khoảng 225 phút <!--todo:review:full-test-04:2-->
 - [ ] 15/12 T3 · Làm lại đề domain-business lượt 3 · khoảng 120 phút <!--todo:review:domain-business:3-->
 - [ ] 16/12 T4 · Làm lại đề domain-people lượt 3 · khoảng 120 phút <!--todo:review:domain-people:3-->
 - [ ] 17/12 T5 · Làm lại đề mini-pe1-be8-01 lượt 2 · khoảng 20 phút <!--todo:review:mini-pe1-be8-01:2-->
@@ -63,17 +63,17 @@ Quá hạn **2** mục tiêu tuần, **0** lần làm lại đề, **6** tag.
 
 **Mục tiêu các tuần trước chưa đạt**
 
-- [ ] ⚠️ trễ 8 ngày · Tuần 2 (D8–D14, 28/11–04/12): hoàn thành P2: heatmap đủ dữ liệu ở cả 26 task, ôn xong 10 tag có nhiều câu sai nhất, dọn các lượt làm lại đề quá hạn theo lịch hiện có <!--todo:week:2026-11-28-->
-- [ ] ⚠️ trễ 1 ngày · Tuần 3 (D15–D21, 05/12–11/12): bắt đầu P3: tích lũy câu lượt đầu hướng tới 700 câu (đủ tài nguyên ôn tập tối thiểu); dự phòng 11/12 <!--todo:week:2026-12-05-->
+- [ ] ⚠️ trễ 9 ngày · Tuần 2 (D8–D14, 28/11–04/12): hoàn thành P2: heatmap đủ dữ liệu ở cả 26 task, ôn xong 10 tag có nhiều câu sai nhất, dọn các lượt làm lại đề quá hạn theo lịch hiện có <!--todo:week:2026-11-28-->
+- [ ] ⚠️ trễ 2 ngày · Tuần 3 (D15–D21, 05/12–11/12): bắt đầu P3: tích lũy câu lượt đầu hướng tới 700 câu (đủ tài nguyên ôn tập tối thiểu); dự phòng 11/12 <!--todo:week:2026-12-05-->
 
 **Ôn tag quá hạn**
 
-- ⚠️ trễ 5 ngày · Compliance & Compliance Audit (lần 2, hạn 07/12)
-- ⚠️ trễ 4 ngày · Sprint Retrospective & Kaizen (lần 2, hạn 08/12)
-- ⚠️ trễ 3 ngày · Project (Dự án) (lần 3, hạn 09/12)
-- ⚠️ trễ 3 ngày · Stewardship, Governance & PMBOK 7th Principles (lần 2, hạn 09/12)
-- ⚠️ trễ 2 ngày · Procurement Strategy & Contract Types (lần 2, hạn 10/12)
-- ⚠️ trễ 1 ngày · Benefits Management Plan & Realization (lần 2, hạn 11/12)
+- ⚠️ trễ 6 ngày · Compliance & Compliance Audit (lần 2, hạn 07/12)
+- ⚠️ trễ 5 ngày · Sprint Retrospective & Kaizen (lần 2, hạn 08/12)
+- ⚠️ trễ 4 ngày · Stewardship, Governance & PMBOK 7th Principles (lần 2, hạn 09/12)
+- ⚠️ trễ 3 ngày · Procurement Strategy & Contract Types (lần 2, hạn 10/12)
+- ⚠️ trễ 2 ngày · Benefits Management Plan & Realization (lần 2, hạn 11/12)
+- ⚠️ trễ 1 ngày · Resource Allocation (lần 2, hạn 12/12)
 
 _Tag quá hạn không có ô tích: ôn bằng python pmp.py tags quiz (kết quả ghi vào tag_reviews.csv)._
 
@@ -91,7 +91,7 @@ _Cột "Câu lượt đầu" là số câu làm lần đầu trong giai đoạn 
 | --- | --- | ---: | --- | --- |
 | P1 Initial - Bắt đầu và thử nghiệm | 21/11–27/11 (D1–D7) | 7 | 220 / 135 | 🟢 đã qua |
 | P2 Đạt đủ tài liệu ôn tập và heatmap | 28/11–04/12 (D8–D14) | 6 | 0 / 115 | 🟢 đã qua |
-| P3 Đạt đủ tài nguyên ôn tập tối thiểu | 05/12–18/12 (D15–D28) | 13 | 205 / 250 (nên đạt đến hôm qua: 115) | 🟡 đang chạy |
+| P3 Đạt đủ tài nguyên ôn tập tối thiểu | 05/12–18/12 (D15–D28) | 13 | 205 / 250 (nên đạt đến hôm qua: 135) | 🟡 đang chạy |
 | P4 Vá lỗ hổng | 19/12–01/01 (D29–D42) | 11 | – / 212 | ℹ️ sắp tới |
 | P5 Luyện bền và ôn lỗi | 02/01–08/01 (D43–D49) | 7 | – / 135 | ℹ️ sắp tới |
 | P6 Giai đoạn cuối | 09/01–16/01 (D50–D57) | 8 | – / 154 | ℹ️ sắp tới |
@@ -107,14 +107,14 @@ Theo tiêu chí, anh đang ở **P2 Đạt đủ tài liệu ôn tập và heatm
 | Giai đoạn | Tiêu chí | Hiện có / Cần | Trạng thái |
 | --- | --- | ---: | --- |
 | P1 Initial - Bắt đầu và thử nghiệm | Làm ít nhất 1 bài test full (180 câu) | 2 / 1 | 🟢 đạt |
-| P1 Initial - Bắt đầu và thử nghiệm | Làm lại ít nhất 1 bài test (bất kỳ) lần 2 | 6 / 1 | 🟢 đạt |
-| P1 Initial - Bắt đầu và thử nghiệm | Ôn ít nhất 3 tag kiến thức | 12 / 3 | 🟢 đạt |
+| P1 Initial - Bắt đầu và thử nghiệm | Làm lại ít nhất 1 bài test (bất kỳ) lần 2 | 7 / 1 | 🟢 đạt |
+| P1 Initial - Bắt đầu và thử nghiệm | Ôn ít nhất 3 tag kiến thức | 13 / 3 | 🟢 đạt |
 | P1 Initial - Bắt đầu và thử nghiệm | Ôn ít nhất 1 tag đến lần thứ 2 | 3 / 1 | 🟢 đạt |
 | P2 Đạt đủ tài liệu ôn tập và heatmap | Heatmap đủ dữ liệu ở cả 26 task (mỗi task từ 10 câu) | 26 / 26 | 🟢 đạt |
 | P2 Đạt đủ tài liệu ôn tập và heatmap | Ôn 10 tag có nhiều câu sai nhất · thiếu: Agile Coaching, Mentoring & Facilitation | 9 / 10 | 🟡 chưa đạt |
 | P3 Đạt đủ tài nguyên ôn tập tối thiểu | Làm ít nhất 700 câu hỏi lượt đầu (70% mục tiêu 1000 câu) | 665 / 700 | 🟡 chưa đạt |
 | P4 Vá lỗ hổng | Ít nhất 10 task heatmap đạt mức chấp nhận được (từ 65%) | 1 / 10 | 🟡 chưa đạt |
-| P4 Vá lỗ hổng | Học qua lần 1 tất cả 45 tag kiến thức | 12 / 45 | 🟡 chưa đạt |
+| P4 Vá lỗ hổng | Học qua lần 1 tất cả 45 tag kiến thức | 13 / 45 | 🟡 chưa đạt |
 | P5 Luyện bền và ôn lỗi | Đạt 100% mục tiêu câu hỏi (1000 câu lượt đầu) | 665 / 1000 | 🟡 chưa đạt |
 | P6 Giai đoạn cuối | Không đặt tiêu chí số (giai đoạn cuối: Mock cuối, ôn lỗi và tag, tinh chỉnh) | – | ℹ️ theo lịch |
 
@@ -124,15 +124,14 @@ _Mock, cổng Go/No-go, hạn khóa lịch, ngày dự phòng và ngày thi._
 
 | Ngày | Còn | Mốc |
 | --- | ---: | --- |
-| 12/12/2026 | 0 ngày | Mock 1 |
-| 16/12/2026 | 4 ngày | G1: cổng Go/No-go, đổi lịch miễn phí đến hết 18/12/2026 |
-| 25/12/2026 | 13 ngày | Ngày dự phòng còn 3: 25/12, 31/12, 01/01 |
-| 27/12/2026 | 15 ngày | Mock 2 |
-| 03/01/2027 | 22 ngày | Mock 3 |
-| 06/01/2027 | 25 ngày | G2: cổng Go/No-go, đổi lịch US$70 |
-| 09/01/2027 | 28 ngày | Mock 4 |
-| 16/01/2027 | 35 ngày | Hạn khóa lịch thi |
-| 18/01/2027 | 37 ngày | Ngày thi |
+| 16/12/2026 | 3 ngày | G1: cổng Go/No-go, đổi lịch miễn phí đến hết 18/12/2026 |
+| 25/12/2026 | 12 ngày | Ngày dự phòng còn 3: 25/12, 31/12, 01/01 |
+| 27/12/2026 | 14 ngày | Mock 2 |
+| 03/01/2027 | 21 ngày | Mock 3 |
+| 06/01/2027 | 24 ngày | G2: cổng Go/No-go, đổi lịch US$70 |
+| 09/01/2027 | 27 ngày | Mock 4 |
+| 16/01/2027 | 34 ngày | Hạn khóa lịch thi |
+| 18/01/2027 | 36 ngày | Ngày thi |
 
 ### Timeline toàn bộ kế hoạch
 
@@ -159,13 +158,13 @@ _Các bài test đã làm trong ngày; tổng phút là tổng số phút của 
 
 | Ngày | Tổng phút | Các bài test đã làm |
 | --- | ---: | --- |
-| 06/12/2026 | 225 | Full Test 04: 225 phút |
 | 07/12/2026 | – |  |
 | 08/12/2026 | – |  |
 | 09/12/2026 | 20 | Mini PE1 + BE8 (15 câu khó): 20 phút |
 | 10/12/2026 | – |  |
 | 11/12/2026 | 13 | Mock Conflict Management (10 câu): 13 phút |
 | 12/12/2026 | 240 | Full Test 01: 240 phút |
+| 13/12/2026 | 225 | Full Test 04: 225 phút |
 
 **Tổng 7 ngày: 498 phút.**
 
@@ -229,7 +228,7 @@ _Trên mọi câu làm lần đầu (tổng số câu bằng số câu trong que
 
 ## Thống kê lỗi sai
 
-_Phân loại 350 trong 472 lượt sai. Lượt sai lần đầu đã ghi nguyên nhân: 325/325 (100%)._
+_Phân loại 350 trong 513 lượt sai. Lượt sai lần đầu đã ghi nguyên nhân: 325/325 (100%)._
 
 ### Theo nguyên nhân (trap_type)
 
@@ -299,11 +298,11 @@ _Chỉ 3 lượt: lượt 2 cách lượt 1 ít nhất 7 ngày, lượt 3 cách 
 | --- | ---: | --- | --- |
 | domain-business | 80 | L1 46% → L2 80% | ℹ️ lượt 3 hạn 15/12 |
 | domain-people | 80 | L1 56% → L2 75% | ℹ️ lượt 3 hạn 16/12 |
-| domain-process | 80 | L1 49% → L2 72% | ℹ️ lượt 3 hạn 13/12 |
+| domain-process | 80 | L1 49% → L2 72% | 🟡 đến hạn hôm nay |
 | mini-cute-01 | 10 | L1 70% → L2 90% → L3 90% | ℹ️ đã đủ lượt |
 | mock-test-01 | 30 | L1 57% → L2 70% → L3 83% | ℹ️ đã đủ lượt |
 | full-test-01 | 180 | L1 42% → L2 59% | ℹ️ lượt 3 hạn 26/12 |
-| full-test-04 | 180 | L1 57% | ℹ️ lượt 2 hạn 14/12 |
+| full-test-04 | 180 | L1 57% → L2 77% | ℹ️ lượt 3 hạn 27/12 |
 | mini-pe1-be8-01 | 15 | L1 67% | ℹ️ lượt 2 hạn 17/12 |
 | conflict-mock | 10 | L1 80% | ℹ️ lượt 2 hạn 18/12 |
 
@@ -313,10 +312,10 @@ _Dựa trên hai lượt gần nhất của mỗi câu._
 
 | Nhóm | Số câu |
 | --- | ---: |
-| Vững (đúng mọi lượt) | 145 |
-| Đã học (sai rồi đúng) | 178 |
-| Quên lại (đúng rồi sai) | 72 |
-| Sai dai dẳng | 65 |
+| Vững (đúng mọi lượt) | 228 |
+| Đã học (sai rồi đúng) | 234 |
+| Quên lại (đúng rồi sai) | 91 |
+| Sai dai dẳng | 87 |
 
 ## Ôn kiến thức (tag)
 
@@ -324,8 +323,8 @@ _Chỉ 3 lần: lần 2 cách lần 1 ít nhất 7 ngày, lần 3 cách lần 2 
 
 | Đã học | Đến hạn ôn hôm nay | Đã ôn 7 ngày qua |
 | --- | --- | --- |
-| **12/45** | ⚠️ **7** | **0** |
-| 33 tag chưa học | 6 quá hạn | lần tự nhớ lại |
+| **13/45** | ⚠️ **7** | **0** |
+| 32 tag chưa học | 6 quá hạn | lần tự nhớ lại |
 
 ### Ôn hôm nay
 
@@ -333,13 +332,13 @@ _Quá hạn lâu nhất trước, hòa thì tag hay sai hơn trước; tối đa
 
 | # | Tag | Trạng thái | Ôn lần | Sai/câu | File |
 | ---: | --- | --- | ---: | ---: | --- |
-| 1 | Compliance & Compliance Audit | 🟡 quá hạn 5 ngày | 2 | 13/28 | knowledge/pmp_compliance.md |
-| 2 | Sprint Retrospective & Kaizen | 🟡 quá hạn 4 ngày | 2 | 14/25 | knowledge/pmp_retrospective.md |
-| 3 | Stewardship, Governance & PMBOK 7th Principles | 🟡 quá hạn 3 ngày | 2 | 8/14 | knowledge/pmp_stewardship.md |
-| 4 | Project (Dự án) | 🟡 quá hạn 3 ngày | 3 | 2/3 | knowledge/pmp_project.md |
-| 5 | Procurement Strategy & Contract Types | 🟡 quá hạn 2 ngày | 2 | 12/21 | knowledge/pmp_contract.md |
-| 6 | Benefits Management Plan & Realization | 🟡 quá hạn 1 ngày | 2 | 7/12 | knowledge/pmp_benefits-management.md |
-| 7 | Resource Allocation | 🟡 đến hạn hôm nay | 2 | 21/34 | knowledge/pmp_resource.md |
+| 1 | Compliance & Compliance Audit | 🟡 quá hạn 6 ngày | 2 | 13/28 | knowledge/pmp_compliance.md |
+| 2 | Sprint Retrospective & Kaizen | 🟡 quá hạn 5 ngày | 2 | 14/25 | knowledge/pmp_retrospective.md |
+| 3 | Stewardship, Governance & PMBOK 7th Principles | 🟡 quá hạn 4 ngày | 2 | 8/14 | knowledge/pmp_stewardship.md |
+| 4 | Procurement Strategy & Contract Types | 🟡 quá hạn 3 ngày | 2 | 12/21 | knowledge/pmp_contract.md |
+| 5 | Benefits Management Plan & Realization | 🟡 quá hạn 2 ngày | 2 | 7/12 | knowledge/pmp_benefits-management.md |
+| 6 | Resource Allocation | 🟡 quá hạn 1 ngày | 2 | 21/34 | knowledge/pmp_resource.md |
+| 7 | Conflict Management | 🟡 đến hạn hôm nay | 2 | 15/38 | knowledge/pmp_conflict-management.md |
 
 ### Chưa học: nên học trước
 
@@ -348,17 +347,17 @@ _Xếp theo số câu sai lượt đầu của tag. Học xong thì chạy pytho
 | Tag | Sai/câu | File |
 | --- | ---: | --- |
 | Agile Coaching, Mentoring & Facilitation | 11/25 | knowledge/pmp_coaching.md |
-| Quality Assurance vs. Quality Control | 10/21 | knowledge/pmp_qa_qc.md |
 | Predictive vs. Adaptive Delivery | 9/13 | knowledge/pmp_predictive-adaptive.md |
 | Product Backlog & Scrum Artifacts | 9/31 | knowledge/pmp_scrum-artifact.md |
 | Team Formation & Team Charter | 9/30 | knowledge/pmp_team-charter.md |
+| Baseline | 8/12 | knowledge/pmp_baseline.md |
 
 ---
 
-_Tạo lúc 2026-12-12 23:56:31 từ dữ liệu trong data/; chỉ lượt làm đầu (first_attempt = 1) vào RI và heatmap. Mọi ngưỡng ở config.json là ngưỡng kinh nghiệm, không phải điểm đỗ._
+_Tạo lúc 2026-12-13 22:49:25 từ dữ liệu trong data/; chỉ lượt làm đầu (first_attempt = 1) vào RI và heatmap. Mọi ngưỡng ở config.json là ngưỡng kinh nghiệm, không phải điểm đỗ._
 
 **Số dòng từng bảng dữ liệu**
 
 | attempts | questions | sets | review_sessions | review_schedule | tags | tag_reviews |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1165 | 665 | 9 | 17 | 16 | 45 | 15 |
+| 1345 | 665 | 9 | 18 | 17 | 45 | 17 |

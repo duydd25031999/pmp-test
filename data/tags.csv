@@ -12,7 +12,7 @@ stewardship,"Stewardship, Governance & PMBOK 7th Principles",knowledge/pmp_stewa
 agile-metrics,Agile Metrics,knowledge/pmp_agile-metrics.md,Agile Metrics,Agile Metrics
 project-tailoring,Agile Suitability & Project Tailoring,knowledge/pmp_project-tailoring.md,Project Tailoring,Agile Suitability & Project Tailoring
 business_value,Business Value & Project Selection Metrics,knowledge/pmp_business_value.md,Business Value,Business Value & Project Selection Metrics
-empowerment,Empowerment & High-Performing Teams,knowledge/pmp_empowerment.md,Empowerment,Empowerment & High-Performing Teams;Empowerment & High-Performing Teams (Trao quyền & Đội ngũ hiệu suất cao)
+empowerment,Empowerment & High-Performing Teams,knowledge/pmp_empowerment.md,Empower,Empowerment & High-Performing Teams;Empowerment & High-Performing Teams (Trao quyền & Đội ngũ hiệu suất cao)
 contract,Procurement Strategy & Contract Types,knowledge/pmp_contract.md,Contract,Procurement Strategy & Contract Types;Procurement Strategy & Contract Types (Mua sắm & Hợp đồng)
 scrum-artifact,Product Backlog & Scrum Artifacts,knowledge/pmp_scrum-artifact.md,Product Backlog,Product Backlog & Scrum Artifacts
 qualitative-risk,Qualitative Risk Analysis,knowledge/pmp_qualitative-risk.md,Qualitative Risk,Qualitative Risk Analysis
@@ -24,8 +24,8 @@ wpd,Work Performance Data,knowledge/pmp_wpd.md,,Work Performance Data
 benefits-management,Benefits Management Plan & Realization,knowledge/pmp_benefits-management.md,Benefit Management,Benefits Management Plan & Realization
 iterative-incremental,Iterative & Incremental Delivery,knowledge/pmp_iterative-incremental.md,,Iterative & Incremental Delivery
 qa_qc,Quality Assurance vs. Quality Control,knowledge/pmp_qa_qc.md,,QA & QC (Đảm bảo & Kiểm soát chất lượng);Quality Assurance vs. Quality Control
-project,Project (Dự án),knowledge/pmp_project.md,,Project (Dự án)
-cost-baseline,Cost Baseline,knowledge/pmp_cost-baseline.md,,Cost Baseline
+project,Project (Dự án),knowledge/pmp_project.md,Project,Project (Dự án)
+cost-baseline,Cost Baseline,knowledge/pmp_cost-baseline.md,Cost Baseline,Cost Baseline
 baseline,Baseline,knowledge/pmp_baseline.md,,Baseline
 contingency-reserve,Contingency Reserve,knowledge/pmp_contingency-reserve.md,,Contingency Reserve
 workflow,Kanban Method & Workflow Visualization,knowledge/pmp_workflow.md,,Kanban Method & Workflow Visualization

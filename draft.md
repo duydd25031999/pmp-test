@@ -37,10 +37,15 @@
 
 -------
 
-Tạo prompt 500 từ tiếng Anh cho NotebookLM để generate audio cho Tag @knowledge\pmp_empowerment.md
+Tạo prompt 500 từ tiếng Anh cho NotebookLM để generate audio cho Tag @knowledge\pmp_qa_qc.md
 - Có 2 người trong cuộc hội thoại
 - 1 người đóng vai giảng viên, 1 người đóng vai sinh viên năm nhất
 
-Tạo 1 file markdown clone y nguyên đề, đáp án, bold, lời giải thích, metadata cho các câu sai của tag "Cost Baseline" từ đề "full-test-01", "full-test-04". Sắp xếp theo thứ tự:
+Tạo 1 file markdown clone y nguyên đề, đáp án, bold, lời giải thích, metadata cho các câu sai của tag "QA & QC" từ đề "full-test-01", "full-test-04". Sắp xếp theo thứ tự:
 1. Số lượng sai lại
 2. Thời điểm attempt
+
+Bổ sung kiến thức cho @knowledge\pmp_qa_qc.md
+- Plan-do-check-act process
+- defects per million opportunities (DPMO)
+-  Three Sigma & Six Sigma

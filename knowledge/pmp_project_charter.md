@@ -138,6 +138,63 @@ Sau khi kết thúc quy trình, phải có tay 2 tài liệu pháp lý cốt lõ
     - Working Online video sessions delivered Customer fitness tracking delivered
     - $3.000.000 in expected yearly revenue.
 
+### Project Scope Statement (Bản mô tả phạm vi dự án)
+
+> Charter trả lời: *"Dự án có được phép tồn tại không, ai cầm quyền?"*. Scope Statement trả lời: *"Chính xác thì ta làm ra cái gì, nghiệm thu thế nào, và KHÔNG làm gì?"*
+
+#### 1. Ra đời sau Charter – "Bản vẽ thi công sau Giấy khai sinh"
+- **Bản chất chuẩn PMP:** Project Scope Statement là đầu ra của quy trình **Define Scope** thuộc nhóm **Planning**. Nó mô tả **chi tiết** phạm vi dự án và sản phẩm, và được làm rõ dần (*progressively elaborated*) khi có thêm thông tin.
+- Charter là "Giấy khai sinh" ký ở phase Khởi tạo, chỉ ghi mức vĩ mô. Scope Statement là "Bản vẽ thi công": chỉ viết được **sau khi Charter đã ký**, lấy Charter và tài liệu yêu cầu làm đầu vào.
+- **Thứ tự cần thuộc:** Develop Project Charter → Plan Scope Management (ra *scope management plan*, *requirements management plan*) → Collect Requirements (ra *requirements documentation*, *requirements traceability matrix*) → **Define Scope (ra Scope Statement)** → Create WBS.
+- **Ai soạn, ai duyệt:** **PM cùng team** soạn (có ý kiến chuyên gia và stakeholder), Sponsor không tự viết như với Charter. Scope Statement + WBS + WBS Dictionary được phê duyệt thành **Scope Baseline** (xem [Baseline](./pmp_baseline.md)). Từ đó muốn đổi phạm vi phải qua Change Request và [Perform ICC](./pmp_icc.md).
+
+#### 2. Bốn nội dung chính (PMBOK 6) – "Làm gì, giao gì, nghiệm thu ra sao, không làm gì"
+
+Tiếp ví dụ đêm văn nghệ 20/10 ở trên: Charter mới ghi "ngân sách 20 triệu, ngày diễn 20/10". Scope Statement viết cụ thể:
+
+| Thành phần | Nghĩa là gì | Ví dụ đêm văn nghệ 20/10 |
+| --- | --- | --- |
+| **Product scope description** (Mô tả phạm vi sản phẩm) | Sản phẩm, dịch vụ hay kết quả mà dự án tạo ra, mô tả chi tiết | Đêm văn nghệ 2 giờ, 12 tiết mục, 500 khán giả tại hội trường A |
+| **Deliverables** (Sản phẩm bàn giao) | Mọi thứ phải giao, kể cả tài liệu phụ trợ | Sân khấu dựng xong, hệ thống âm thanh ánh sáng, kịch bản chương trình, báo cáo tổng kết |
+| **Acceptance criteria** (Tiêu chí nghiệm thu) | Điều kiện deliverable phải đạt để được chấp nhận | Sân khấu dựng xong trước 17h ngày 19/10; hàng ghế cuối nghe rõ âm thanh; kịch bản được Thầy Bí thư duyệt trước 10/10 |
+| **Project exclusions** (Loại trừ) | Những gì **không** thuộc phạm vi, ghi rõ để tránh tranh cãi | Không gồm in thiệp mời, quà tặng, pháo hoa |
+
+- **Giả định và ràng buộc:** PMBOK 6 ghi trong **Assumption Log** (đầu ra của Charter ở trên, được cập nhật thêm khi Define Scope), Scope Statement có thể dẫn chiếu tới. Sách theo PMBOK 5 vẫn liệt kê chúng ngay trong Scope Statement, nên đề có thể coi chúng là một phần của Scope Statement.
+- Phần **exclusions** là "lá chắn" chống [Scope Creep](./pmp_scope-creep.md): yêu cầu thêm việc nằm trong danh sách loại trừ thì phải đi qua Change Request.
+
+#### 3. Charter khác Scope Statement ở đâu?
+
+| Tiêu chí | Project Charter | Project Scope Statement |
+| --- | --- | --- |
+| Quy trình, nhóm | Develop Project Charter · **Initiating** | Define Scope · **Planning** |
+| Ai ban hành | **Sponsor** (người ngoài dự án) ký | **PM và team** soạn; duyệt cùng Scope Baseline |
+| Mức chi tiết | Vĩ mô (high-level) | Chi tiết, làm rõ dần |
+| Mục đích | Cho dự án chính thức tồn tại, trao quyền cho PM | Thống nhất chính xác phạm vi: làm gì, nghiệm thu thế nào, không làm gì |
+| Nội dung | Mục đích dự án; mục tiêu đo được và **tiêu chí thành công**; yêu cầu và mô tả mức cao; rủi ro tổng thể; milestone tóm tắt; ngân sách duyệt trước; stakeholder chính; yêu cầu phê duyệt; **tiêu chí kết thúc dự án**; tên và quyền hạn của PM, Sponsor | Mô tả phạm vi sản phẩm; deliverables; **acceptance criteria**; exclusions |
+| "Tiêu chí" là gì | **Success criteria**: cả dự án có *thành công* không (ví dụ Harmony: $3.000.000 doanh thu mỗi năm) | **Acceptance criteria**: từng *deliverable* có được *nghiệm thu* không |
+
+**Ví dụ Harmony Web App (minh họa):** Charter ở trên chỉ ghi *Key requirement* "Online Payments" và tiêu chí "Working sales and booking calendar delivered". Scope Statement sẽ viết cụ thể:
+- *Deliverable:* module thanh toán online trên website.
+- *Acceptance criteria:* thanh toán được bằng thẻ Visa/Mastercard; khách nhận email xác nhận ngay sau khi trả tiền; qua kiểm thử chấp nhận (UAT) với Senior User.
+- *Exclusions:* không gồm trả góp, không gồm ứng dụng di động.
+
+#### 4. Đọc đề: khi nào đáp án là Scope Statement?
+
+| Tín hiệu trong đề | Chọn | Đừng nhầm với |
+| --- | --- | --- |
+| Muốn hiểu **acceptance criteria** của **deliverables** | **Scope Statement** | *Requirements management plan* (chỉ nói **cách quản lý** yêu cầu); *acceptance criteria register* (không có trong PMBOK); *project charter* (chỉ có success criteria mức cao). Xem full-test-01-Q35 |
+| Việc gì **không** thuộc phạm vi, tranh cãi "cái này có phải làm không" | **Scope Statement** (exclusions) trong Scope Baseline | *Requirements documentation* (liệt kê yêu cầu, không có danh sách loại trừ) |
+| Văn bản **đã ký**, từ quy trình **khởi tạo**, do **người ngoài dự án** soạn, giúp dự án bắt đầu | **Project Charter** | Scope Statement (đầu ra của Planning, do PM và team soạn). Xem full-test-01-Q158 |
+| Team đã xong requirements management plan, requirements documentation, RTM và sắp làm WBS: "đã quên gì?" | **Tạo Scope Statement** | *Validate Scope*: nghiệm thu deliverable đã làm ra, thuộc Monitoring & Controlling. Xem full-test-01-Q27 |
+| Scope Statement xong, mọi người muốn nhảy ngay vào lập lịch | **Làm WBS trước** (WBS là nền để xác định activity, xem [WBS](./pmp_wbs.md)) | Lập lịch trước rồi suy ra WBS. Xem domain-process-Q62, domain-process-Q70 |
+
+#### 5. Trong Agile
+- Agile không viết Scope Statement chi tiết ngay từ đầu, vì phạm vi được làm rõ dần qua từng iteration. Các thứ đóng vai trò tương đương:
+    - **Product Vision**: phạm vi mức cao, gần với Charter.
+    - **Product Backlog** do Product Owner sắp xếp: phạm vi chi tiết dần (xem [Scrum Artifacts](./pmp_scrum-artifact.md)).
+    - **Acceptance criteria** gắn với **từng user story**, cộng **Definition of Done** chung cho mọi hạng mục (xem [Agile Quality](./pmp_agile-quality.md)).
+    - Nghiệm thu diễn ra ở **Sprint Review** (Product Owner và khách hàng xem increment), tương ứng với Validate Scope bên predictive.
+
 ### Close Project or Phase
 
 - We can start by checking our Project Charter which has the:

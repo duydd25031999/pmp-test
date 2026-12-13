@@ -11,7 +11,8 @@ mini-cute-01,3,2026-12-06,7,done,mini-cute-01-r3,điểm đạt ngưỡng nên g
 mock-test-01,3,2026-11-29,3,done,mock-test-01-r3,điểm ở giữa nên lặp lại khoảng cách; làm trễ 1 ngày
 domain-process,3,2026-12-13,14,pending,,cách lượt 2 ít nhất 14 ngày; xếp lại theo quy tắc 3 lượt ngày 2026-12-08
 domain-business,3,2026-12-15,14,pending,,cách lượt 2 ít nhất 14 ngày; xếp lại theo quy tắc 3 lượt ngày 2026-12-08
-full-test-04,2,2026-12-14,7,pending,,cách lượt 1 ít nhất 7 ngày; xếp lại theo quy tắc 3 lượt ngày 2026-12-08; dời 1 ngày để đủ thời gian và không trùng đề khác; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại
+full-test-04,2,2026-12-14,7,done,full-test-04-r2,cách lượt 1 ít nhất 7 ngày; xếp lại theo quy tắc 3 lượt ngày 2026-12-08; dời 1 ngày để đủ thời gian và không trùng đề khác; điểm lượt 1 dưới 60%: nên xem lại kiến thức trước khi làm lại; làm sớm 1 ngày
 mini-pe1-be8-01,2,2026-12-17,7,pending,,cách lượt 1 ít nhất 7 ngày; dời 1 ngày để đủ thời gian và không trùng đề khác
 conflict-mock,2,2026-12-18,7,pending,,cách lượt 1 ít nhất 7 ngày
 full-test-01,3,2026-12-26,14,pending,,cách lượt 2 ít nhất 14 ngày
+full-test-04,3,2026-12-27,14,pending,,cách lượt 2 ít nhất 14 ngày

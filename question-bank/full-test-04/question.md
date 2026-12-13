@@ -36,11 +36,11 @@ A company was hiring for certain positions. For one position, they were asking f
 
 ## Question 5
 
-A stakeholder is conversing with you regarding a potential change to a specification. Which best exemplifies active listening by you?
+A stakeholder is conversing with you regarding a potential change to a specification. Which best exemplifies **active listening** by you?
 
-- A. Asking relevant follow up questions
+- A. **Asking relevant follow up questions**
 - B. Staring intently into their eyes
-- C. Paying close attention to the behaviors of the other stakeholders
+- C. Paying close attention to the **behaviors of the other stakeholders**
 - D. Correcting the stakeholder as soon as you can
 
 ## Question 6
@@ -144,12 +144,12 @@ A travel company wants to create smartphone applications for their users. Compet
 
 ## Question 17
 
-An efficient agile team in a large corporation generated ideas and added innovative features to the backlog. After the additional features are tested and complete, the portfolio owner rejects all of them. What is the most likely reason this situation happened?
+An efficient agile team in a large corporation generated ideas and added innovative features to the backlog. After the additional features are tested and complete, the portfolio owner **rejects all of them**. What is the **most likely reason** this situation happened?
 
 - A. The team did NOT make use of the normal quality control processes
-- B. The product owner did NOT sufficiently align the ideas with the portfolio product owner
+- B. The product owner **did NOT sufficiently align the ideas with the portfolio product owner**
 - C. The portfolio owner refuses to pay for the team's unplanned work
-- D. The team would be entitled to intellectual property rights on the features
+- D. The team would be entitled to **intellectual property rights** on the features
 
 ## Question 18
 
@@ -189,7 +189,7 @@ A project is delayed because the **deliverables are NOT of acceptable quality**.
 
 ## Question 22
 
-The **initial draft of a project management plan** is completed. The project manager plans to show the draft to **stakeholders for approval**. The project manager has **limited time to gain approval**, the project management **plan is lengthy**, and stakeholders are **located all over the world**. The project manager needs to ensure that the **review of the plan is completed on time**. Which action should the project manager take?
+The **initial draft of a project management plan** is completed. The project manager plans to show the draft to **stakeholders for approval**. The project manager has **limited time to gain approval**, the **project management plan is lengthy**, and stakeholders are **located all over the world**. The project manager needs to ensure that the **review of the plan is completed on time**. Which action should the project manager take?
 
 - A. **Send the plan for the stakeholders to review** and then **meet with all of them** to discuss it
 - B. Ask select stakeholders to review particular sections of the plan based on their areas of expertise
@@ -255,8 +255,10 @@ Project A is developing a **customer service prototype** for a company’s marke
 ## Question 29
 
 After a project delay, the project manager determines that a change is needed to the product deliverables in order to ensure quality. The project manager takes the following steps:
-
-1. Issues a formal change request. 2. Communicates the change to all stakeholders. 3. Receives feedback that the communications approach did NOT meet stakeholders' expectations. What should the project manager do next?
+1. Issues a formal change request. 
+2. Communicates the change to all stakeholders. 
+3. Receives feedback that the communications approach did NOT meet stakeholders' expectations. 
+What should the project manager do next?
 
 - A. Review the communications management and stakeholder engagement plans to see if the processes were followed. An update to one or both plans might be warranted
 - B. Hold a meeting with the project sponsor to better understand stakeholders' expectations
@@ -274,12 +276,12 @@ An **informal and unofficial blog** was set up to **enhance communication and mo
 
 ## Question 31
 
-As a result of multiple regulatory changes, a governmental agency is added as a key stakeholder in a complex project. The project manager wants to develop an understanding of this new stakeholder and identify any new high-level risks that may result from the change. What should the project manager do?
+As a result of multiple regulatory changes, a governmental agency is added as a key stakeholder in a complex project. The project manager wants to **develop an understanding of this new stakeholder** and **identify any new high-level risks** that may result from the change. What should the project manager do?
 
-- A. Check with the project sponsor to discuss how this new regulation and stakeholders might change the scope and budget for the project
+- A. **Check with the project sponsor** to discuss how this new regulation and stakeholders might change the scope and budget for the project
 - B. Appoint an existing team member to lead compliance strategy and liaise with this new stakeholder
 - C. Consult the change management plan to understand the next step in accepting this change
-- D. Review the stakeholder engagement plan and verify the strategy for this change before meeting with the new stakeholder
+- D. **Review the stakeholder engagement plan** and verify the strategy for this change **before meeting with the new stakeholder**
 
 ## Question 32
 
@@ -310,7 +312,7 @@ A project is at the planning stage. The project manager realizes that producing 
 
 ## Question 35
 
-A seasoned project manager is leading a software project commissioned to update an existing tool used by the business to manage their inventory and stockrooms. The business is anxious to get parts of the new system and itsnew user interface (UI) in the hands of their inventory staff at facilities worldwide. They are frustrated that after a couple of months there is no sign of progress.Your development team is worried because they don't think the business understands the behind the scenes backend work required. Additionally, the development team is delayed because the design team is taking a long timeresearching and making their prototypes and images perfect.What can a project manager do to bridge the gap between business and development? (Choose three.)
+A seasoned project manager is leading a software project commissioned to update an existing tool used by the business to manage their inventory and stockrooms. The business is anxious to get parts of the new system and itsnew user interface (UI) in the hands of their inventory staff at facilities worldwide. They are frustrated that after a couple of months there is no sign of progress.Your development team is worried because they don't think the business understands the behind the scenes backend work required. Additionally, the development team is delayed because the design team is taking a long time researching and making their prototypes and images perfect. What can a project manager do to bridge the gap between business and development? (Choose three.)
 
 - A. Communicate to the business the work and effort needed from the development team and their progress
 - B. Communicate to the development team the needs and desires of the business
@@ -401,12 +403,12 @@ The project sponsor requires a project **team composed of resources** that live 
 
 ## Question 44
 
-Due to resource challenges, a contractor is late with a critical project deliverable, even though the work is nearly complete. The project must be delivered on time because the next projects depend on on-time completion of this one. There is a 22% buffer in the project budget for cost overruns, but only three (3) weeks left in the schedule. How can the project manager resolve this issue?
+Due to resource challenges, a contractor is late with a critical project deliverable, even though **the work is nearly complete**. The project must be delivered on time because the next projects depend on on-time completion of this one. There is a **22% buffer** in the project budget for cost overruns, but **only three (3) weeks left** in the schedule. How can the project manager resolve this issue?
 
 - A. Hire a new vendor to replace the current vendor
-- B. Use the buffer to look into alternative vendors that can assist with project deliverables and make use of the buffer
+- B. **Use the buffer to look into alternative vendors** that can assist with project deliverables and make use of the buffer
 - C. Escalate this issue to the project sponsor immediately
-- D. Discuss with the vendor regarding the contractual implications of this slippage and negotiate for on-time completion
+- D. Discuss with the vendor regarding the **contractual implications** of this slippage and **negotiate for on-time completion**
 
 ## Question 45
 
@@ -537,7 +539,11 @@ In which two ways can the project manager **encourage the stakeholder** to **par
 
 ## Question 58
 
-A project has the following characteristics:- A **functional manager is also a project stakeholder**.- The functional manager has **time constraints and delegates project responsibilities** to someone else on the functional team. This person becomes a new stakeholder.- The **new stakeholder is NOT attending meetings**. How should the project manager **engage this new stakeholder**?
+A project has the following characteristics:
+- A **functional manager is also a project stakeholder**.
+- The functional manager has **time constraints and delegates project responsibilities** to someone else on the functional team. This person becomes a new stakeholder.
+- The **new stakeholder is NOT attending meetings**. 
+How should the project manager **engage this new stakeholder**?
 
 - A. Ask the new stakeholder to pair with a more experienced stakeholder to learn responsibilities
 - B. Request that the **functional manager brief this new stakeholder** and ask that they send them to all relevant meetings
@@ -555,7 +561,7 @@ A project manager is working with three (3) key stakeholders. Each has a differe
 
 ## Question 60
 
-A small group of users complains during aproject’s user acceptance stage, stating thattheir expectations are NOT met.Which action could help avoid this issue onfuture projects?
+A small group of users complains during a project’s user acceptance stage, stating that their expectations are NOT met. Which action could help avoid this issue on future projects?
 
 - A. Make use of conflict management techniques
 - B. Send more frequent updates to stakeholders.
@@ -564,7 +570,7 @@ A small group of users complains during aproject’s user acceptance stage, stat
 
 ## Question 61
 
-A global organization sponsors a project that involves six (6) different companies. When the project is partially complete, theproject manager learns that one stakeholder is ill and needs to decrease their level of involvement.What should the project manager do?
+A global organization sponsors a project that involves six (6) different companies. When the project is partially complete, the project manager learns that one stakeholder is ill and needs to decrease their level of involvement. What should the project manager do?
 
 - A. Update the stakeholder register and then the stakeholder engagement plan
 - B. Revise the project charter with the new stakeholder information
@@ -573,7 +579,7 @@ A global organization sponsors a project that involves six (6) different compani
 
 ## Question 62
 
-A project manager is creating an agenda and presentation materials for a kick-off meeting that will involve stakeholdersacross the globe.How can the project manager facilitate and optimize stakeholder engagement?
+A project manager is creating an agenda and presentation materials for a kick-off meeting that will involve stakeholders across the globe. How can the project manager facilitate and optimize stakeholder engagement?
 
 - A. Survey stakeholders' preferred meeting dates and times to accommodate the teams in different time zones
 - B. Review the kick-off meeting agenda and materials for overall clarity and concision
@@ -582,7 +588,7 @@ A project manager is creating an agenda and presentation materials for a kick-of
 
 ## Question 63
 
-A company is **struggling to define the scope** of a new project that has **multiple phases** with a **high level of dependency** between the phases.How should the project manager **approach this challenge**?
+A company is **struggling to define the scope** of a new project that has **multiple phases** with a **high level of dependency** between the phases. How should the project manager **approach this challenge**?
 
 - A. Move forward with the project but keep a daily check on the schedule to prioritize the dependency issues
 - B. Review the project management plan to ensure that it provides **extra time within the schedule**, then revise the scope of work
@@ -601,7 +607,7 @@ A product owner in an agile project **complains of too many meetings** in their 
 
 ## Question 65
 
-A deliverable on the project's **critical path is behind schedule**. The **cost performance index (CPI) is 1.3**. The project manager is able to **put the project back on schedule**.Which **three results** are the most likely for this project? (Choose THREE.)
+A deliverable on the project's **critical path is behind schedule**. The **cost performance index (CPI) is 1.3**. The project manager is able to **put the project back on schedule**. Which **three results** are the most likely for this project? (Choose THREE.)
 
 - A. Activities will be **performed in parallel**
 - B. Associated **risks will increase**
@@ -629,7 +635,7 @@ A project is **7 months into execution**. The project manager determines that th
 
 ## Question 68
 
-A project team is small, and the team members have known each other for a long time. The team's project is in the execution stage. Recently, a team member told the new project manager that another team member has been complaining about how the project is being managed.How should this new project manager respond?
+A project team is small, and the team members have known each other for a long time. The team's project is in the execution stage. Recently, a team member told the new project manager that another team member has been complaining about how the project is being managed. How should this new project manager respond?
 
 - A. Hold a team morale-building event to improve team culture
 - B. Schedule a team meeting to discuss the current team charter and ground rules, especially around communication and teamwork expectations
@@ -638,12 +644,17 @@ A project team is small, and the team members have known each other for a long t
 
 ## Question 69
 
-A project has the following characteristics:- US$3 million budget- Planned value of US$630,000- Actual cost of US$650,000- Earned value of US$540,000Which statement is true about the current status of the project?
+A project has the following characteristics:
+- US$3 million budget
+- **Planned value of US$630,000**
+- **Actual cost of US$650,000**
+- **Earned value of US$540,000**
+Which statement is true about the current status of the project?
 
 - A. The project is ahead of schedule and under budget
-- B. The project is behind schedule and under budget
+- B. The project is **behind schedule and under budget**
 - C. The project is ahead of schedule and over budget
-- D. The project is behind schedule and over budget
+- D. The project is **behind schedule and over budget**
 
 ## Question 70
 
@@ -656,7 +667,7 @@ The project manager learns that **one team member** needs to **complete a critic
 
 ## Question 71
 
-A project that should have been 70% complete by now is only 55% complete. The total project budget is US$210,000, and the actual cost spent to date is US$162,000.What is the scheduled performance index (SPI) and cost performance index (CPI) of this project?
+A project that should have been 70% complete by now is only 55% complete. The total project budget is US$210,000, and the actual cost spent to date is US$162,000. What is the scheduled performance index (SPI) and cost performance index (CPI) of this project?
 
 - A. The SPI is 0.99, and the CPI is 0.96
 - B. The SPI is 0.79, and the CPI is 0.71
@@ -674,7 +685,7 @@ A project that should have been 90% complete by now is only 84% complete. The to
 
 ## Question 73
 
-Over the past six months, the cost per story in agile project A has risen by more than 250% due to a faulty platform which is no longer supported. The project will exceed the budget increment threshold at the next iteration.Who should decide if the project should be cancelled?
+Over the past six months, the cost per story in agile project A has risen by more than 250% due to a faulty platform which is no longer supported. The project will exceed the budget increment threshold at the next iteration. Who should decide if the project should be cancelled?
 
 - A. The procurement manager
 - B. The head of business control
@@ -683,7 +694,7 @@ Over the past six months, the cost per story in agile project A has risen by mor
 
 ## Question 74
 
-A company is planning to utilize a new product that leverages innovative technologies and processes. The project manager has verified that the component work packages have been defined, and constraints for each component have been identified.Which estimating technique should the project manager use to obtain a precise cost estimate of the project?
+A company is planning to utilize a new product that leverages innovative technologies and processes. The project manager has verified that the component work packages have been defined, and constraints for each component have been identified. Which estimating technique should the project manager use to obtain a precise cost estimate of the project?
 
 - A. Three-point
 - B. Parametric
@@ -710,25 +721,25 @@ A project manager is **uncertain about the duration** of a new project and consu
 
 ## Question 77
 
-A project manager is uncertain about the duration of a new product development project and consults several groups of subject matter experts (SMEs). The first group advises that development can be finished in 14 days. The second group identifies some risks that could make the duration up to 32 days. The third group proposes a new development method that can shorten the time to 8 days. What is the estimated development duration for the new product using the Beta estimation technique?
+A project manager is uncertain about the duration of a new product development project and consults several groups of subject matter experts (SMEs). The first group advises that development can be **finished in 14 days**. The second group identifies some risks that could make the duration **up to 32 days**. The third group proposes a new development method that can **shorten the time to 8 days**. What is the estimated development duration for the new product using the **Beta estimation technique**?
 
 - A. 12 days
 - B. 14 days
-- C. 16 days
-- D. 20 days
+- C. **16 days**
+- D. **20 days**
 
 ## Question 78
 
-A trend of stories is INCOMPLETE, and this becomes apparent at the end of iterations. Several team members worked on these stories and NO blockers were identified. How can the agile team resolve the situation?
+A trend of stories is **INCOMPLETE**, and this becomes apparent at the end of iterations. Several team members worked on these stories and **NO blockers were identified**. How can the agile team resolve the situation?
 
 - A. Use the next iteration for a team spike to determine feasibility of completing the stories
-- B. Put the stories back into the product backlog and wait for a less intensive iteration to work on them
+- B. Put the stories back into the product backlog and **wait for a less intensive iteration** to work on them
 - C. Put the stories in the blocked column and work with the product owner to remove impediments
-- D. Work with the product owner to further break down the stories in the backlog and update the Definition of Ready
+- D. Work with the product owner to **further break down the stories** in the backlog and update the **Definition of Ready**
 
 ## Question 79
 
-A project manager is working on multiple projects. One project has new team members and is in early stages. The other projects are in various states of execution for the next few weeks.How can the project manager develop the new project team over the next few weeks?
+A project manager is working on multiple projects. One project has new team members and is in early stages. The other projects are in various states of execution for the next few weeks. How can the project manager develop the new project team over the next few weeks?
 
 - A. Suggest that the team engage in multiple team-building events to normalize the team
 - B. Help team members create a set of agreed rules for working, or social contract, that encourages team cohesion
@@ -765,7 +776,7 @@ Six months into a strategic agile project, company executives are closely monito
 
 ## Question 83
 
-A start-up has grown quickly, and there are now four (4) agile teams working on interrelated products. All teams have begun to experience impediments and gaps related to work in other teams.How should the project manager address this problem?
+A start-up has grown quickly, and there are now four (4) agile teams working on interrelated products. All teams have begun to experience impediments and gaps related to work in other teams. How should the project manager address this problem?
 
 - A. Implement a Scrum of Scrums layer
 - B. Merge into two large teams to reduce issues
@@ -774,7 +785,7 @@ A start-up has grown quickly, and there are now four (4) agile teams working on 
 
 ## Question 84
 
-A hybrid project combines IT integration and software development tasks. The predictive and agile teams seem to be working in silos, resulting in misaligned deliverable scheduling.Which two measures would most effectively enable the teams to better synchronize their deliveries? (Choose TWO.)
+A hybrid project combines IT integration and software development tasks. The predictive and agile teams seem to be working in silos, resulting in misaligned deliverable scheduling. Which two measures would most effectively enable the teams to better synchronize their deliveries? (Choose TWO.)
 
 - A. Break down IT work packages into more granular tasks to align to the software releases
 - B. Define common milestones and an overall dependency network to be used by both teams
@@ -802,7 +813,11 @@ A skincare company reports **growing customer complaints** about an **underweigh
 
 ## Question 87
 
-A project has the following characteristics:- A quality management plan is in place.- The quality management plan states that project deliverables must be reviewed, at a minimum, 1.5 weeks before the deadline.- Four (4) deliverables have missed this quality requirement.Which step should the project manager take?
+A project has the following characteristics:
+- A quality management plan is in place.
+- The quality management plan states that project deliverables must be reviewed, at a minimum, 1.5 weeks before the deadline.
+- Four (4) deliverables have missed this quality requirement.
+Which step should the project manager take?
 
 - A. Modify the quality management plan to conform to project practices
 - B. Use a cause-and-effect diagram for root cause analysis
@@ -811,7 +826,7 @@ A project has the following characteristics:- A quality management plan is in pl
 
 ## Question 88
 
-A project is in the **execution stage**. Based on the originally approved blueprint, **1,000 products were developed**. The project team **randomly chooses 100 products** to **evaluate against the quality plan**.What is the project team undertaking?
+A project is in the **execution stage**. Based on the originally approved blueprint, **1,000 products were developed**. The project team **randomly chooses 100 products** to **evaluate against the quality plan**. What is the project team undertaking?
 
 - A. Control procurement
 - B. **Quality assurance**
@@ -820,7 +835,7 @@ A project is in the **execution stage**. Based on the originally approved bluepr
 
 ## Question 89
 
-The project is overseen by a senior project manager. A new project manager joins the project, and the sponsor asks the new project manager to develop the quality management plan.How should the new project manager proceed?
+The project is overseen by a senior project manager. A new project manager joins the project, and the sponsor asks the new project manager to develop the quality management plan. How should the new project manager proceed?
 
 - A. Schedule a meeting with the customer to collect requirements and obtain benchmarking samples
 - B. Postpone the development of the quality management plan until quality metrics and quality checklists are created
@@ -838,7 +853,7 @@ A new project team is setting early priorities, and they plan to **gain the cust
 
 ## Question 91
 
-The project is overseen by a senior project manager. When a new project manager is added to the project, the sponsor asks the new project manager to develop the quality management plan.How should the new project manager proceed?
+The project is overseen by a senior project manager. When a new project manager is added to the project, the sponsor asks the new project manager to develop the quality management plan. How should the new project manager proceed?
 
 - A. Postpone the development of the quality management plan by submitting a change request. Only proceed when quality metrics and quality checklists have been created
 - B. Schedule a meeting with the sponsor to obtain benchmarking samples and cost-benefit analyses
@@ -874,7 +889,7 @@ A Project Manager **joins a project as a replacement** on a project team. During
 
 ## Question 95
 
-A project manager is having difficulty obtaining **consistent input from stakeholders** and needs their input to identify **assumptions and constraints**.How can the project manager **improve stakeholder engagement**?
+A project manager is having difficulty obtaining **consistent input from stakeholders** and needs their input to identify **assumptions and constraints**. How can the project manager **improve stakeholder engagement**?
 
 - A. Make use of **effective facilitation techniques**
 - B. Institute checklist policies
@@ -883,7 +898,7 @@ A project manager is having difficulty obtaining **consistent input from stakeho
 
 ## Question 96
 
-A motorcycle company is rolling out a **brand new all electric motorcycle**. Your project is to get all the employees at the motorcycle dealerships to be **ready to display and sell the new vehicles**. Since there is a lot to learn and prepare for, the project must **deliver regularly** over a **9 to 12 month period**.First, to ensure the various teams involved in the project are **not wasting any time or encountering any unnecessary bottlenecks or wasteful efforts**, what would be helpful to **identify potential issues in their processes**?
+A motorcycle company is rolling out a **brand new all electric motorcycle**. Your project is to get all the employees at the motorcycle dealerships to be **ready to display and sell the new vehicles**. Since there is a lot to learn and prepare for, the project must **deliver regularly** over a **9 to 12 month period**. First, to ensure the various teams involved in the project are **not wasting any time or encountering any unnecessary bottlenecks or wasteful efforts**, what would be helpful to **identify potential issues in their processes**?
 
 - A. A **value stream map**
 - B. A Kanban board
@@ -901,7 +916,7 @@ Your office building is undergoing minor renovations. The entire project is sche
 
 ## Question 98
 
-Your office building is undergoing minor renovations. The entire project is scheduled to **last 16 weeks** at a **total cost of $25,000**. It is **eight weeks into the project** and your manager asks you **whether the project is on schedule**. Youplan to use various analysis techniques to determine the status.According to your baselines, **you expected to complete $15,000 worth of work** **by the end of the eighth week**. What is the **term for this information**?
+Your office building is undergoing minor renovations. The entire project is scheduled to **last 16 weeks** at a **total cost of $25,000**. It is **eight weeks into the project** and your manager asks you **whether the project is on schedule**. You plan to use various analysis techniques to determine the status. According to your baselines, **you expected to complete $15,000 worth of work** **by the end of the eighth week**. What is the **term for this information**?
 
 - A. **PV**
 - B. AC
@@ -910,12 +925,12 @@ Your office building is undergoing minor renovations. The entire project is sche
 
 ## Question 99
 
-Your office building is undergoing minor renovations. The entire project is scheduled to last 16 weeks at a total cost of $25,000. It is eight weeks into the project and your manager asks you whether the project is on schedule. Youplan to use various analysis techniques to determine the status.Given the PV, EV, and SV values that you know, what actions should you take at this point? (Choose two.)You've completed 48% of the work so far. EV = $12,000 = (0.48 x 25,000); PV = $15,000. SV= EV – PV = 12,000 – 15,000 = - $3000
+Your office building is undergoing minor renovations. The entire project is scheduled to last 16 weeks at a total cost of $25,000. It is eight weeks into the project and your manager asks you whether the project is on schedule. You plan to use various analysis techniques to determine the status. Given the PV, EV, and SV values that you know, what actions should you take at this point? **(Choose two.)** You've completed 48% of the work so far. EV = $12,000 = (0.48 x 25,000); PV = $15,000. SV= EV – PV = 12,000 – 15,000 = - $3000
 
-- A. Bring it to the attention of project stakeholders
-- B. Use it to decide whether a corrective action is needed.(threshold)
+- A. **Bring it to the attention of project stakeholders**
+- B. Use it to **decide whether a corrective action is needed**.(threshold)
 - C. Bring it to the attention of the CCB (Change Control Board) with some possible solutions
-- D. Investigate the root cause of the variance
+- D. **Investigate the root cause** of the variance
 
 ## Question 100
 
@@ -946,7 +961,7 @@ A customer requests a **change in the technical approach** for a **product in de
 
 ## Question 103
 
-A project manager receives complaints from a project sponsor because of a **delay in developing a prototype**. The project manager consults the **resource management plan** and responds that the delay was due to a **lack of knowledge in a specific skill** that was needed by the **cross-functional project team**.How can the project manager **perform this task better** in the future?
+A project manager receives complaints from a project sponsor because of a **delay in developing a prototype**. The project manager consults the **resource management plan** and responds that the delay was due to a **lack of knowledge in a specific skill** that was needed by the **cross-functional project team**. How can the project manager **perform this task better** in the future?
 
 - A. **List required skills** for the project and **organize the project team based on those skills**
 - B. Empower team members to problem solve where skills may be lacking, using the skills they do have
@@ -955,12 +970,12 @@ A project manager receives complaints from a project sponsor because of a **dela
 
 ## Question 104
 
-A project manager joins a project team, replacing a manager who left. During initial meetings, the project manager realized that the team members have differing opinions about how to address technical decisions. Team members did NOT respect each other's ideas, and the environment was becoming counterproductive. However, now with thenew manager's leadership, the team has begun to communicate more effectively and develop some processes and procedures for working together.In what phase of development is the team now?
+A project manager joins a project team, replacing a manager who left. During initial meetings, the project manager realized that the team members have differing opinions about how to address technical decisions. Team members did NOT respect each other's ideas, and the environment was becoming counter productive. **However, now** with the new manager's leadership, the team has begun to **communicate more effectively** and **develop some processes and procedures** for working together. In what phase of development is the team now?
 
 - A. Performing
 - B. Forming
-- C. Storming
-- D. Norming
+- C. **Storming**
+- D. **Norming**
 
 ## Question 105
 
@@ -973,7 +988,7 @@ A project is in the **execution stage**, and a change in the market pushes stake
 
 ## Question 106
 
-Project A is experiencing schedule performance issues. After assessing the issues, the project manager determines that project resources have low expertise levels.Specifically, a few of the senior-level resources perform irrelevant work, and some inexperienced resources take too much time to complete tasks.The project manager needs to enhance team performance.Which action should the project manager take?
+Project A is experiencing schedule performance issues. After assessing the issues, the project manager determines that project resources have low expertise levels. Specifically, a few of the senior-level resources perform irrelevant work, and some inexperienced resources take too much time to complete tasks. The project manager needs to enhance team performance. Which action should the project manager take?
 
 - A. Give the junior team members incentives to work faster; send an email to the senior-level resources
 - B. Reassign the senior-level resources as coaches and mentors to the inexperienced ones
@@ -982,7 +997,7 @@ Project A is experiencing schedule performance issues. After assessing the issue
 
 ## Question 107
 
-Several **new members are added to an ongoing project**. Although all **original team members received basic training** on the specifics of the business operation that the project supports, the **new members do NOT have the same basic understanding**. This lack of understanding results in **decreased productivity**.How should the project manager respond to this issue?
+Several **new members are added to an ongoing project**. Although all **original team members received basic training** on the specifics of the business operation that the project supports, the **new members do NOT have the same basic understanding**. This lack of understanding results in **decreased productivity**. How should the project manager respond to this issue?
 
 - A. Assure all new team members that they should **feel comfortable asking for help** from both the long-term members and project manager
 - B. Revise the team, so that the newer resources are moved to other projects and resources with relevant experience are added, then log lessons learned
@@ -991,12 +1006,12 @@ Several **new members are added to an ongoing project**. Although all **original
 
 ## Question 108
 
-A team decides that an agile approach fits the needs of the next phase in their project. Unfortunately, some team members have NOT had the appropriate agile training.How should the project manager respond to the lack of agile training?
+A team decides that an agile approach fits the needs of the next phase in their project. Unfortunately, some team members have **NOT had the appropriate agile training**. How should the project manager respond to the lack of agile training?
 
 - A. Create virtual training sessions for key team members, covering the main agile topics
 - B. Transition some of these team members to other teams and replace them with resources with agile training
-- C. Ensure the project’s contingency reserve can cover agile training for all team members
-- D. Identify and implement the most cost-effective agile training for the team members
+- C. Ensure the project’s **contingency reserve** can cover agile training for all team members
+- D. Identify and implement the **most cost-effective agile training** for the team members
 
 ## Question 109
 
@@ -1009,7 +1024,7 @@ A project team has been **efficiently delivering results**. The product upgrade 
 
 ## Question 110
 
-Some agile approaches have recently been added to an infrastructure company's predictive processes. The team is NOT completing the planned story points, and they are becoming passive. The project manager is concerned and wants to improve productivity.Which two actions should the project manager take? (Choose TWO.)
+Some agile approaches have recently been added to an infrastructure company's predictive processes. The team is NOT completing the planned story points, and they are becoming passive. The project manager is concerned and wants to improve productivity. Which two actions should the project manager take? (Choose TWO.)
 
 - A. Provide team training, so the team can do a better job of estimating story points
 - B. Speed up the project by reducing the backlog
@@ -1018,7 +1033,7 @@ Some agile approaches have recently been added to an infrastructure company's pr
 
 ## Question 111
 
-An **agile approach is required during the final phase** in a team’s project. As the team discusses the phase, some team members disclose that they have **NOT worked with agile before**. The **deadline is approaching soon**.How should the project manager respond?
+An **agile approach is required during the final phase** in a team’s project. As the team discusses the phase, some team members disclose that they have **NOT worked with agile before**. The **deadline is approaching soon**. How should the project manager respond?
 
 - A. File a change request that addresses the agile training that members lack
 - B. Ask the **team members who have worked with agile to mentor the others**
@@ -1027,7 +1042,11 @@ An **agile approach is required during the final phase** in a team’s project. 
 
 ## Question 112
 
-A project has the following characteristics:- Schedule performance issues occur due to low expertise levels of project resources.- Junior-level resources are NOT completing tasks in a timely manner.- Highly-experienced resources report that their junior colleagues are performing unnecessary tasks.In what two ways can the project manager enhance the performance of this team? (Choose TWO.)
+A project has the following characteristics:
+- Schedule performance issues occur due to low expertise levels of project resources.
+- Junior-level resources are NOT completing tasks in a timely manner.
+- Highly-experienced resources report that their junior colleagues are performing unnecessary tasks.
+In what two ways can the project manager enhance the performance of this team? (Choose TWO.)
 
 - A. Design a checklist for all team members
 - B. Set up mentoring sessions within the team so that the experienced resources can coach the junior resources and work collaboratively
@@ -1037,7 +1056,7 @@ A project has the following characteristics:- Schedule performance issues occur 
 
 ## Question 113
 
-During Project A’s kickoff phase, the project manager **provided training for the entire team** regarding the specifics of the **company operations** that the project supports. **A year later**, project **productivity is suffering** because **members who were added later** in the project **do NOT have the same level of understanding**.How should the project manager respond to this challenge?
+During Project A’s kickoff phase, the project manager **provided training for the entire team** regarding the specifics of the **company operations** that the project supports. **A year later**, project **productivity is suffering** because **members who were added later** in the project **do NOT have the same level of understanding**. How should the project manager respond to this challenge?
 
 - A. Add new members who have the relevant experience, reassign the newer team members, and log turnover issues in the lessons learned register
 - B. Recognize that this is a natural project progression and revise the schedule to allow for the slight decrease in productivity
@@ -1046,7 +1065,11 @@ During Project A’s kickoff phase, the project manager **provided training for 
 
 ## Question 114
 
-A technology development project has the following characteristics:- It requires a highly skilled resource that is unavailable locally.- The Project Manager has identified a resource who can work on site, but the resource lives in a different country and requires a work visa.- The work visa process is taking more time than anticipated.What should the Project Manager do?
+A technology development project has the following characteristics:
+- It requires a highly skilled resource that is unavailable locally.
+- The Project Manager has identified a resource who can work on site, but the resource lives in a different country and requires a work visa.
+- The work visa process is taking more time than anticipated.
+What should the Project Manager do?
 
 - A. Have the project's scope reduced
 - B. Request that the resource work remotely
@@ -1055,7 +1078,7 @@ A technology development project has the following characteristics:- It requires
 
 ## Question 115
 
-A project is comprised of three highly dependent parts, each being completed by its own project team. The team leader, worried that conflicts might arise when the outputs from the three teams arecombined, asks for advice.What advice should the project manager provide?
+A project is comprised of three highly dependent parts, each being completed by its own project team. The team leader, worried that conflicts might arise when the outputs from the three teams arecombined, asks for advice. What advice should the project manager provide?
 
 - A. Document conflicts as they occur and take action to remedy any problems that arise
 - B. Identify potential conflicts and then arrange for a weekly joint meeting with the members of the three teams to review each other’s work
@@ -1064,7 +1087,7 @@ A project is comprised of three highly dependent parts, each being completed by 
 
 ## Question 116
 
-A key team member is asked to move to another project during the middle of a technical project. The team believes this is an unwise move and expresses concern.Which action will help to resolve the issue?
+A key team member is asked to move to another project during the middle of a technical project. The team believes this is an unwise move and expresses concern. Which action will help to resolve the issue?
 
 - A. Discuss the conflict with the project sponsor and formulate a response
 - B. Use coaching tools and techniques to motivate the project team
@@ -1082,7 +1105,7 @@ A project manager is working on a small project that is **critical for a larger 
 
 ## Question 118
 
-A project manager in an organization that uses **traditional project management** is assigned to an **ongoing project**. Recently, the organization has **started to use agile methodologies** for projects. The project manager hears that some team members think **key subject matter expertise is missing** and that the team **does NOT collaborate**enough.How should the project manager **respond to these team members' concerns**?
+A project manager in an organization that uses **traditional project management** is assigned to an **ongoing project**. Recently, the organization has **started to use agile methodologies** for projects. The project manager hears that some team members think **key subject matter expertise is missing** and that the team **does NOT collaborate** enough. How should the project manager **respond to these team members' concerns**?
 
 - A. Employ third-party specialists to fill the knowledge gap
 - B. **Add cross-functional internal resources** and explain their value to the team
@@ -1091,16 +1114,16 @@ A project manager in an organization that uses **traditional project management*
 
 ## Question 119
 
-During a technical project, a well-liked project member is reassigned to a different project. The team has expressed disapproval regarding the reassignment.What action can help mitigate the team's disapproval?
+During a technical project, a well-liked project member is reassigned to a different project. The team has expressed disapproval regarding the reassignment. What action can help mitigate the team's disapproval?
 
 - A. Employ leadership and emotional intelligence tools and techniques to inspire the team to continue working
 - B. Notify the project sponsor regarding the team’s disapproval and brainstorm a response
 - C. Schedule a team-building day to keep the team happy
-- D. Add a resource with the same skills to replace the key team member.Add a resource with the same skills to replace the key team member
+- D. Add a resource with the same skills to replace the key team member.
 
 ## Question 120
 
-A **new resource joins a working project team** and is assigned to a small project that is **critical to a larger program milestone**. Unfortunately, the new resource is **under-skilled and very nervous**. The **team dynamic has become awkward**, and **work has slowed** on the small project.Which are **two possible ways** for the project manager to handle this situation? (Choose TWO.)
+A **new resource joins a working project team** and is assigned to a small project that is **critical to a larger program milestone**. Unfortunately, the new resource is **under-skilled and very nervous**. The **team dynamic has become awkward**, and **work has slowed** on the small project. Which are **two possible ways** for the project manager to handle this situation? (Choose TWO.)
 
 - A. Privately ask the project management office (PMO) to assign a different resource with better skills
 - B. Assess the new resource’s **communication skills** to evaluate their ability to perform acceptably as part of the project team
@@ -1119,7 +1142,7 @@ Minor impediments may interfere with or slow down day-to-day progress. Which too
 
 ## Question 122
 
-**Before the next iteration begins**, project team B meets about an **unexpected challenge** which threatens to **delay the current phase**. The task in the next iteration **CANNOT be completed** because of this challenge. **Another team within the project is depending on timely completion of Task 1** in order to fulfill their work.How should the project manager resolve this issue?
+**Before the next iteration begins**, project team B meets about an **unexpected challenge** which threatens to **delay the current phase**. The task in the next iteration **CANNOT be completed** because of this challenge. **Another team within the project is depending on timely completion of Task 1** in order to fulfill their work. How should the project manager resolve this issue?
 
 - A. Let team members know you want them to **do their best** under difficult circumstances, and make sure to note the iteration's challenges in the **next retrospective**
 - B. Meet with the **product owner to prioritize the iteration backlog**, so that it does NOT impact other teams or obligations
@@ -1128,7 +1151,7 @@ Minor impediments may interfere with or slow down day-to-day progress. Which too
 
 ## Question 123
 
-During a meeting, a project manager learns that a business result needs to be **delivered in four (4) weeks**, although the **original schedule stated sixteen (16) weeks**. The project manager also hears that there is **NO available technical resource**. The project manager **knows the technical resource manager** because they worked together on a **previous project**.What is the **first thing** the project manager should do?
+During a meeting, a project manager learns that a business result needs to be **delivered in four (4) weeks**, although the **original schedule stated sixteen (16) weeks**. The project manager also hears that there is **NO available technical resource**. The project manager **knows the technical resource manager** because they worked together on a **previous project**. What is the **first thing** the project manager should do?
 
 - A. Hire an outside party to meet the need for a technical resource
 - B. **Check with the technical resource manager** to see if there is an available technical resource
@@ -1137,7 +1160,7 @@ During a meeting, a project manager learns that a business result needs to be **
 
 ## Question 124
 
-A project manager in a **virtual team** realizes, during the **third iteration** of product development, that the **team dashboard** that shows progress on work **is faulty** and is **NOT showing updates**.Which **action should the project manager take**?
+A project manager in a **virtual team** realizes, during the **third iteration** of product development, that the **team dashboard** that shows progress on work **is faulty** and is **NOT showing updates**. Which **action should the project manager take**?
 
 - A. **Get the dashboard fixed**
 - B. Document the issue as a **new project risk** and propose a solution
@@ -1146,7 +1169,7 @@ A project manager in a **virtual team** realizes, during the **third iteration**
 
 ## Question 125
 
-Project D is **working virtually** because of a recent natural disaster. Several **activities are delayed** because a project **team member has NOT been working for the past week**. This **impacts the critical path**.How should the project manager respond to this problem?
+Project D is **working virtually** because of a recent natural disaster. Several **activities are delayed** because a project **team member has NOT been working for the past week**. This **impacts the critical path**. How should the project manager respond to this problem?
 
 - A. Remind the team member about responsibility and accountability
 - B. Ask a team member who knows this person well to try and find the missing team member and report back to you
@@ -1155,7 +1178,7 @@ Project D is **working virtually** because of a recent natural disaster. Several
 
 ## Question 126
 
-An **unresolved conflict** between a member of a **third-party vendor's team** and a member of a project team is **causing disruption**. The issue is **escalated to the project manager**.What is the **first thing** the project manager should do?
+An **unresolved conflict** between a member of a **third-party vendor's team** and a member of a project team is **causing disruption**. The issue is **escalated to the project manager**. What is the **first thing** the project manager should do?
 
 - A. Draft and send a contractual letter to the vendor
 - B. **Meet with the vendor** to discuss the issue
@@ -1173,7 +1196,7 @@ During an iteration, a **project team working in country B** encounters problems
 
 ## Question 128
 
-A new project manager needs to deliver a high-stakes agile project. The vendor working with the team is in another country. Though this vendor has delivered excellent quality work on time in the past, they are currently behind schedule. The team explains to the project manager that their attempts to get the vendor back on schedule have failed. They have sent emails and phoned, but the vendor only gives vague, noncommittal responses. The project sponsor insists that this vendor is essential to the success of the project and an important partner of the business.Which action should the project manager take?
+A new project manager needs to deliver a high-stakes agile project. The vendor working with the team is in another country. Though this vendor has delivered excellent quality work on time in the past, they are currently behind schedule. The team explains to the project manager that their attempts to get the vendor back on schedule have failed. They have sent emails and phoned, but the vendor only gives vague, noncommittal responses. The project sponsor insists that this vendor is essential to the success of the project and an important partner of the business. Which action should the project manager take?
 
 - A. Contact the vendor and be direct about the consequences of their actions and delays
 - B. Ask the project sponsor to use personal influence to get the vendor back on schedule
@@ -1182,16 +1205,16 @@ A new project manager needs to deliver a high-stakes agile project. The vendor w
 
 ## Question 129
 
-A longstanding, key team member in a virtual team has been unmotivated for weeks after the death of a family member. Because of this, several project activities are behind schedule, impacting the project’s critical path.How should the project manager handle this situation?
+A longstanding, key team member in a virtual team has been **unmotivated for weeks after the death of a family member**. Because of this, several project activities are behind schedule, impacting the project’s critical path. How should the project manager handle this situation?
 
-- A. Discuss the situation with the team member and work with them to identify a workable solution
-- B. Ask the functional manager for additional support on the project, including assignment of a new resource
+- A. **Discuss the situation with the team member** and work with them to identify a workable solution
+- B. Ask the functional manager for additional support on the project, including **assignment of a new resource**
 - C. Escalate this situation as an HR issue and ask other team members to work overtime
 - D. Replace the team member
 
 ## Question 130
 
-A project manager is **preparing the charter** for a project. The project aims to **automate 30 percent** of the company’s product testing. The project sponsor advises the project manager to **assign senior test engineers** to identify the tests that can be automated. The **test department manager, however, is NOT cooperative** because they believe that the project will **lead to downsizing in their department**.Which **two actions are suitable** in this scenario? (Choose TWO.)
+A project manager is **preparing the charter** for a project. The project aims to **automate 30 percent** of the company’s product testing. The project sponsor advises the project manager to **assign senior test engineers** to identify the tests that can be automated. The **test department manager, however, is NOT cooperative** because they believe that the project will **lead to downsizing in their department**. Which **two actions are suitable** in this scenario? (Choose TWO.)
 
 - A. Raise the risk that the senior testing engineers will NOT be available for the testing
 - B. Request for the project sponsor to provide a rationale for test automation
@@ -1201,16 +1224,16 @@ A project manager is **preparing the charter** for a project. The project aims t
 
 ## Question 131
 
-Project manager A identifies three critical risks with probability of a high impact on the schedule and budget of project A—this project is producing critical deliverables for the company.The team meets to devise a solution for the risks and decides that three specific resources will be required to address the risks. However, these resources are already committed to a separate project, which is managed byproject manager B.Which party should the project manager work with first to find a solution?
+Project manager A identifies three critical risks with probability of a high impact on the schedule and budget of project A — this project is producing critical deliverables for the company.The team meets to devise a solution for the risks and decides that three specific resources will be required to address the risks. However, these resources are **already committed to a separate project**, which is managed byproject manager B. Which party should the project manager **work with first** to find a solution?
 
-- A. The three resources – to convince them to join the team or, at least, agree to coach the existing team
+- A. The three resources – to **convince them to join the team** or, at least, agree to coach the existing team
 - B. The project team members – to assist in training the new team members quickly so they can complete work on time
 - C. The project sponsor – to request more funding for the budget in order to hire contractors
-- D. Project manager B – to negotiate reallocation or sharing of the three required resources
+- D. **Project manager B** – to **negotiate reallocation or sharing** of the three required resources
 
 ## Question 132
 
-You work for a small development company that builds homes for low- income families. The home- build program's purpose is to build a two- or three-bedroom home for each qualifying family. Under the sponsorship of Linda Michaels, your company is getting ready to build a new home for the Andrews family. The family has qualified for the home-build program and is the next family on the home list. You have been assigned to manage this project. Each new build project is named by the address and the next available lot is located at 234 West Adams Street.The West Adams project has faced several challenges, including staffing changes and construction problems. Although you have consistently informed stakeholders of all changes by using the protocols outlined in the communications plan, several stakeholders have expressed concern that the project has gotten off track.Stakeholders are worried about the current state of the project. How should you handle their concerns?
+You work for a small development company that builds homes for low-income families. The home-build program's purpose is to build a two-or three-bedroom home for each qualifying family. Under the sponsorship of Linda Michaels, your company is getting ready to build a new home for the Andrews family. The family has qualified for the home-build program and is the next family on the home list. You have been assigned to manage this project. Each new build project is named by the address and the next available lot is located at 234 West Adams Street. The West Adams project has faced several challenges, including staffing changes and construction problems. Although you have consistently informed stakeholders of all changes by using the protocols outlined in the communications plan, several stakeholders have expressed concern that the project has gotten off track. Stakeholders are worried about the current state of the project. How should you handle their concerns?
 
 - A. Document lessons learned
 - B. Send an email justifying your position
@@ -1264,16 +1287,16 @@ The project manager schedules an **iteration review** and learns that a few **ke
 
 ## Question 138
 
-A team misunderstood one product functionality documented in an earlier stage of the project. During the current iteration, the functionality has NOT yet been developed, but a business representative has mentioned the deficiency. How should the project manager proceed?
+A team misunderstood one product functionality documented in an earlier stage of the project. During the current iteration, the functionality **has NOT yet been developed**, but a **business representative has mentioned the deficiency**. How should the project manager proceed?
 
-- A. Ensure that the issue is addressed by escalating it to the project sponsor, who should discuss it with the representative
-- B. Schedule a meeting to discuss and brainstorm the functionality with the project team and business representative
+- A. Ensure that the issue is addressed by **escalating it to the project sponsor**, who should discuss it with the representative
+- B. Schedule a meeting to **discuss and brainstorm the functionality with the project team and business representative**
 - C. Continue with the current sprint, recognizing that the issue will be identified during the testing phase
 - D. The functionality was formally approved, so initiate the change management process
 
 ## Question 139
 
-A project team is working with an overseas contractor based in a country that has three official languages, and every contractor on the team is multilingual. Team meetings continue to be held in the commonly shared language, but during project work meetings, contractors speak to each other in a different language.When the project manager brings this up in the next team meeting, the contractors express regret, but they explain that they work better when they can communicate freely with each other.How should the project manager respond first?
+A project team is working with an overseas contractor based in a country that has three official languages, and every contractor on the team is multilingual. Team meetings continue to be held in the commonly shared language, but during project work meetings, contractors speak to each other in a different language.When the project manager brings this up in the next team meeting, the contractors express regret, but they explain that they work better when they can communicate freely with each other. How should the project manager respond first?
 
 - A. Escalate this as an issue to the human resources department
 - B. Obtain formal training or translation services
@@ -1282,7 +1305,7 @@ A project team is working with an overseas contractor based in a country that ha
 
 ## Question 140
 
-A project manager with limited experience managing globally distributed team members is appointed to a project with team members who are all from another country and speak a different native language.To successfully manage this project, the project manager needs to have cultural sensitivity.What of the following actions should the project manager NOT take?
+A project manager with limited experience managing globally distributed team members is appointed to a project with team members who are all from another country and speak a different native language. To successfully manage this project, the project manager needs to have cultural sensitivity. What of the following actions should the project manager NOT take?
 
 - A. Hire a professional coach to learn how to be a more successful leader
 - B. Read books about cultural sensitivity in leadership
@@ -1291,7 +1314,7 @@ A project manager with limited experience managing globally distributed team mem
 
 ## Question 141
 
-A planned task in a sprint was nearly NOT completed because of an issue that appeared three (3) days prior but was NOT resolved. The team resolved it in the next daily stand-up meeting, but the project manager wants to prevent this type of situation in the future.What should the project manager do?
+A planned task in a sprint was nearly NOT completed because of an issue that appeared three (3) days prior but was NOT resolved. The team resolved it in the next daily stand-up meeting, but the project manager wants to prevent this type of situation in the future. What should the project manager do?
 
 - A. During the retrospective, examine the issue
 - B. Send an email to the team
@@ -1300,7 +1323,7 @@ A planned task in a sprint was nearly NOT completed because of an issue that app
 
 ## Question 142
 
-A project manager went on a vacation and **returned to discord**. According to two stakeholders, **stakeholder C is causing problems**. Every day for the last two (2) weeks, stakeholder C **sent an email to the team**, checking progress and **giving new instructions**. The **team ignored the emails** and carried on working, but the **other stakeholders are concerned about stakeholder C’s behavior**.What should the project manager do?
+A project manager went on a vacation and **returned to discord**. According to two stakeholders, **stakeholder C is causing problems**. Every day for the last two (2) weeks, stakeholder C **sent an email to the team**, checking progress and **giving new instructions**. The **team ignored the emails** and carried on working, but the **other stakeholders are concerned about stakeholder C’s behavior**. What should the project manager do?
 
 - A. **Investigate the problem to find the root cause**
 - B. Instruct the two stakeholders to ignore stakeholder C, just as the team did
@@ -1390,10 +1413,10 @@ What are the rules about the length of a Sprint?
 
 ## Question 152
 
-Which of the following is not a technique for estimation?
+Which of the following is **not a technique for estimation**?
 
-- A. Product Box
-- B. T-Shirt sizing
+- A. **Product Box**
+- B. **T-Shirt sizing**
 - C. Modified Fibonacci
 - D. Planning Poker
 
@@ -1408,12 +1431,12 @@ Which of the following are **components of a project agreement**? (choose two)
 
 ## Question 154
 
-Which of the following methods to prioritize project objectives and deliverables? (choose two)
+Which of the following methods to **prioritize project objectives and deliverables**? **(choose two)**
 
-- A. Paired Comparisons
-- B. Planning Poker
-- C. First In, First Out
-- D. MSCW (Moscow) Analysis
+- A. **Paired Comparisons**
+- B. **Planning Poker**
+- C. **First In, First Out**
+- D. **MSCW (Moscow) Analysis**
 
 ## Question 155
 
@@ -1453,7 +1476,7 @@ What are some **objectives** of **running a Retrospective**? (Choose two.)
 
 ## Question 159
 
-Certain key stakeholders are dissatisfied with the development of a key feature of a project. They express their dissatisfaction during an iteration review meeting.What should the project manager do first to resolve this issue?
+Certain key stakeholders are dissatisfied with the development of a key feature of a project. They express their dissatisfaction during an iteration review meeting. What should the project manager do first to resolve this issue?
 
 - A. Identify the reasons why there are issues with the feature, then address the issue
 - B. Gather the project team for a brainstorming session and identify a solution
@@ -1462,12 +1485,12 @@ Certain key stakeholders are dissatisfied with the development of a key feature 
 
 ## Question 160
 
-Which of the following are vehicles for training delivery? (Choose two.)
+Which of the following are **vehicles for training delivery**? **(Choose two.)**
 
-- A. Self-paced e-learning
-- B. Testing and validation
+- A. **Self-paced e-learning**
+- B. **Testing and validation**
 - C. Prior knowledge
-- D. Virtual classroom
+- D. **Virtual classroom**
 
 ## Question 161
 
@@ -1552,7 +1575,7 @@ Which of the following best describes project stakeholders?
 
 ## Question 170
 
-During the execution of a project, a key team member is concerned with the overall approach documented in the project management plan. The member surprises the project manager with negative comments about the approach during a weekly status meeting.How should the project manager address the team member’s concerns?
+During the execution of a project, a key team member is concerned with the overall approach documented in the project management plan. The member surprises the project manager with negative comments about the approach during a weekly status meeting. How should the project manager address the team member’s concerns?
 
 - A. Continue with the scheduled agenda items after reminding the team member of expected meeting etiquette. Then, solicit feedback about the etiquette expectations
 - B. Remember that a project should NOT go forward when key team members are in disagreement. Use the meeting to discuss the members' concerns
@@ -1615,12 +1638,12 @@ The **Product Owner is unavailable** to make a decision about a **product featur
 
 ## Question 177
 
-What is a technique used by project teams to bring everyone together on a set reoccurring basis to share what may be blocking or impeding on their work or plans?
+What is a technique used by project teams to bring everyone together on a **set reoccurring basis** to share what may be **blocking or impeding** on their work or plans?
 
 - A. Iteration review
-- B. Daily standup meeting
+- B. **Daily standup meeting**
 - C. Project kickoff
-- D. Retrospective
+- D. **Retrospective**
 
 ## Question 178
 
@@ -1633,18 +1656,18 @@ Which of the following is the best example of a blocker?
 
 ## Question 179
 
-While you are working on a SWOT analysis for a risk response, a team member asks you to show them how it’s done. Which type of mentoring is this?
+While you are working on a SWOT analysis for a risk response, a team member **asks you to show them how it’s done**. Which type of mentoring is this?
 
-- A. Informal
+- A. **Informal**
 - B. Scheduled
 - C. Timeboxed
-- D. Formal
+- D. **Formal**
 
 ## Question 180
 
-You mentor a team member on leading an estimation session. Which skill are you mentoring?
+You mentor a team member on **leading an estimation session**. Which skill are you mentoring?
 
-- A. Facilitation
+- A. **Facilitation**
 - B. Emotional
-- C. Leadership
+- C. **Leadership**
 - D. Servant

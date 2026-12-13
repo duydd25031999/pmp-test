@@ -39,7 +39,7 @@
 
 - **(!) Manage Quality rộng hơn QA:** Từ PMBOK 6, quy trình được đổi tên từ *Perform Quality Assurance* thành **Manage Quality**. Ngoài QA (audit quy trình), Manage Quality còn bao gồm:
 	- **Biến Quality Management Plan thành các hoạt động chất lượng cụ thể** mà team thực hiện hằng ngày.
-	- **Cải tiến quy trình liên tục** (*Continuous Improvement*, PDCA, Six Sigma...).
+	- **Cải tiến quy trình liên tục** (*Continuous Improvement*, PDCA, Six Sigma...; xem mục "Công cụ cải tiến chất lượng" bên dưới).
 	- **Thiết kế cho chất lượng** (*Design for X*), giải quyết vấn đề (*Problem Solving*), phân tích nguyên nhân gốc (*Root Cause Analysis*).
 	- Đầu ra tiêu biểu: **Quality Reports**, **Test and Evaluation Documents** (tài liệu, checklist để QC dùng), **Change Requests** (khi cần cải tiến quy trình).
 
@@ -145,6 +145,124 @@ Deliverables => QC (Verification - kiểm tra kỹ thuật) => Verified Delivera
 | **Đầu ra tiêu biểu** | Quality Reports, Test & Evaluation Documents | Quality Control Measurements, **Verified Deliverables** |
 | **Chi phí chất lượng (CoQ)** | Gắn chủ yếu với **Chi phí phòng ngừa** (*Prevention Costs*) | Gắn chủ yếu với **Chi phí đánh giá** (*Appraisal Costs*) |
 
+### Công cụ cải tiến chất lượng: PDCA, DPMO, Three Sigma & Six Sigma
+
+> PDCA và Six Sigma là hai **Quality Improvement Methods** phổ biến nhất của **Manage Quality (QA)**: dùng khi muốn **giảm lỗi bằng cách sửa quy trình**, không phải sửa từng sản phẩm. Con số để đo (DPMO, mức sigma) lấy từ kết quả **QC**, đúng thứ tự "đo trước, cải tiến sau" của Vòng cải tiến chất lượng ở trên.
+
+#### 1. Plan-Do-Check-Act (PDCA) – "Thử nhỏ, đo, rồi mới chuẩn hóa"
+
+- **Bản chất chuẩn PMP:** PDCA là vòng lặp 4 bước để **cải tiến liên tục** một quy trình. Walter **Shewhart** đề xuất, W. Edwards **Deming** phổ biến, nên còn gọi là *Shewhart cycle* hay *Deming cycle*. Đây cũng là vòng lặp của **Kaizen** (xem [Retrospective & Kaizen](./pmp_retrospective.md)).
+
+| Bước | Làm gì | Ví dụ Nhạc hội: mối nối dây điện sân khấu hay bị tuột |
+| --- | --- | --- |
+| **Plan** | Xác định vấn đề, tìm nguyên nhân gốc, đặt **mục tiêu đo được**, lên giải pháp | Buổi tập có 8/40 mối nối bị tuột. Nguyên nhân: CTV quấn băng keo mỗi người một kiểu. Mục tiêu: dưới 1/40 |
+| **Do** | Thử giải pháp ở **quy mô nhỏ** (*pilot*) | Dạy 3 CTV dùng đầu cos bấm, làm thử ở khu âm thanh bên trái |
+| **Check** | **Đo** kết quả, so với mục tiêu | Khu trái 0/20 mối nối tuột; khu phải (cách cũ) vẫn 4/20 |
+| **Act** | Đạt thì **chuẩn hóa** (đưa vào quy trình, đào tạo mọi người); chưa đạt thì điều chỉnh và quay lại Plan | Đưa "bấm đầu cos" vào hướng dẫn thi công, dạy cả 10 CTV |
+
+- **Từ khóa nhận diện:** *"structured approach to problem-solving"*, *"incremental improvements"*, *"continuous improvement"*, hoặc vấn đề **đang xảy ra** kèm mục tiêu giảm đo được.
+- **Đừng nhầm với contingency plan:** contingency plan dành cho **rủi ro** (việc *có thể* xảy ra, có trigger). Tỷ lệ lỗi cao **đang xảy ra** là **vấn đề**, cần vòng cải tiến. Xem domain-business-Q56.
+- PDCA **không gắn với con số mức lỗi** nào. Nó là cách làm; còn đạt mức lỗi bao nhiêu thì do Quality Metrics hoặc mức sigma quy định.
+
+#### 2. Defects per Million Opportunities (DPMO) – "Đếm lỗi trên mỗi chỗ có thể sai"
+
+- **Bản chất:** DPMO là **số lỗi trên một triệu cơ hội** mắc lỗi. Nó so sánh công bằng được sản phẩm phức tạp (nhiều chỗ có thể sai) với sản phẩm đơn giản.
+- **Cơ hội (opportunity)** = một chỗ trên sản phẩm có thể sai và đo được. VD: phiếu đăng ký có 10 ô ➔ mỗi phiếu có 10 cơ hội.
+
+```
+DPMO = (Số lỗi × 1.000.000) ÷ (Số đơn vị × Số cơ hội trên mỗi đơn vị)
+```
+
+- *Ví dụ Nhạc hội:* BTC kiểm 500 phiếu đăng ký, mỗi phiếu 10 ô, thấy 25 ô ghi sai. DPMO = 25 × 1.000.000 ÷ (500 × 10) = **5.000**. Theo bảng ở mục 3, mức này nằm giữa 4σ (6.210) và 5σ (233).
+- **Khác "tỷ lệ sản phẩm lỗi":** nếu 25 ô sai nằm ở 25 phiếu khác nhau thì 5% số phiếu bị lỗi, nhưng chỉ 0,5% số ô bị lỗi. DPMO dùng cách đếm thứ hai.
+
+#### 3. Three Sigma & Six Sigma – "Quy trình dao động ít đến mức nào?"
+
+- **Sigma (σ) = độ lệch chuẩn**, đo mức **dao động** (*variation*) của quy trình. Quy trình càng ít dao động thì càng ít sản phẩm rơi ra ngoài giới hạn cho phép, nghĩa là càng ít lỗi.
+- **Mức sigma** = số độ lệch chuẩn "nhét vừa" giữa giá trị trung bình của quy trình và giới hạn yêu cầu. **Số sigma càng cao, lỗi càng ít.**
+
+**Hai cách đọc con số (đề có thể dùng cả hai):**
+
+| Mức | Tỷ lệ nằm trong ±σ quanh trung bình (phân phối chuẩn) | DPMO theo quy ước Six Sigma (đã tính độ trôi 1,5σ dài hạn) |
+| --- | --- | --- |
+| 1σ | 68,27% | 691.462 (đạt 30,9%) |
+| 2σ | 95,45% | 308.538 (đạt 69,1%) |
+| **3σ** | **99,73%** | **66.807** (đạt 93,32%) |
+| 4σ | 99,9937% | 6.210 (đạt 99,38%) |
+| 5σ | 99,99994% | 233 (đạt 99,977%) |
+| **6σ** | 99,9999998% | **3,4** (đạt **99,99966%**) |
+
+- **Cột giữa** dùng cho **control chart**: giới hạn kiểm soát thường đặt ở **±3σ**, nên khoảng 99,73% điểm đo của một quy trình ổn định nằm trong đó.
+- **Cột phải** dùng cho **chương trình cải tiến Six Sigma**: **Six Sigma = 3,4 DPMO**, con số đề hay hỏi nhất.
+- **Three Sigma còn rất xa 3,4 DPMO:** khoảng 66.807 DPMO theo quy ước Six Sigma, hoặc khoảng 2.700 lỗi/triệu nếu tính thẳng từ 99,73%. Thấy "3,4 DPMO" là chọn **Six Sigma** (xem full-test-01-Q87).
+
+**Three Sigma trên Control Chart (QC):**
+- **Control limits** (giới hạn kiểm soát) = trung bình ± 3σ, tính từ **dữ liệu của chính quy trình** ➔ cho biết quy trình có **ổn định** không.
+- **Specification limits** (giới hạn yêu cầu) = do **khách hàng / yêu cầu** đặt ra ➔ cho biết sản phẩm có **đạt** không.
+- Quy trình **mất kiểm soát** (*out of control*) khi có điểm vượt control limit, hoặc **7 điểm liên tiếp nằm cùng một phía** đường trung bình (**Rule of Seven**), dù vẫn trong giới hạn.
+
+**Six Sigma là một phương pháp (methodology), không chỉ là một con số:**
+- **Mục tiêu:** giảm dao động của quy trình bằng **dữ liệu và thống kê**, hướng tới 3,4 DPMO.
+- **DMAIC** cho quy trình **đang có**: **D**efine (xác định vấn đề, mục tiêu) ➔ **M**easure (đo hiện trạng) ➔ **A**nalyze (tìm nguyên nhân gốc) ➔ **I**mprove (cải tiến) ➔ **C**ontrol (duy trì kết quả). Có thể xem DMAIC là PDCA được làm chặt hơn bằng thống kê.
+- **DMADV** (*Design for Six Sigma*) cho quy trình hay sản phẩm **mới**: Define ➔ Measure ➔ Analyze ➔ **D**esign ➔ **V**erify.
+- Hay đi cùng **Lean** (cắt bỏ lãng phí) thành **Lean Six Sigma**.
+- **Phù hợp khi:** chi phí lỗi cực cao, dung sai rất chặt, có nhiều dữ liệu đo (hàng không vũ trụ, thiết bị y tế, sản xuất số lượng lớn). VD: tên lửa tái sử dụng với ngưỡng 3,4 DPMO trong full-test-01-Q87.
+
+#### So sánh nhanh
+
+| Tiêu chí | PDCA | Six Sigma | Three Sigma |
+| --- | --- | --- | --- |
+| **Là gì** | Vòng cải tiến 4 bước | Phương pháp cải tiến dựa trên thống kê (DMAIC, DMADV) | Một mức chất lượng; giới hạn ±3σ trên control chart |
+| **Con số mức lỗi** | Không có | **3,4 DPMO** | Khoảng 66.807 DPMO (99,73% nằm trong ±3σ) |
+| **Dùng khi** | Cải tiến từng bước, liên tục, hợp mọi loại dự án | Cần mức lỗi gần như bằng 0, có nhiều dữ liệu | Đặt control limits để xem quy trình có ổn định không |
+| **Thuộc quy trình** | Manage Quality | Manage Quality | Control Quality (control chart) |
+
+### Scatter Diagram & Affinity Diagram: hai công cụ biểu diễn dữ liệu hay bị nhầm
+
+> Cả hai thuộc nhóm **Data Representation**. **Scatter** làm việc với **số đo** (hai trục, các điểm); **Affinity** làm việc với **ý tưởng, chữ** (các nhóm thẻ). Đề nhắc **"correlation"** (tương quan) thì chỉ Scatter trả lời được, vì Affinity không có trục và không có số.
+
+#### 1. Scatter Diagram (Biểu đồ phân tán) – "Hai biến có đi cùng nhau không?"
+
+- **Bản chất chuẩn PMP:** Còn gọi là *correlation chart*. Vẽ **từng cặp giá trị của hai biến** thành các điểm trên hai trục: trục X là biến ta nghi là **nguyên nhân** (biến độc lập), trục Y là **kết quả** (biến phụ thuộc). Nhìn hình dạng đám điểm để biết hai biến có **tương quan** không, và mạnh hay yếu.
+- **Thuộc quy trình:** Manage Quality và Control Quality. Là một trong **7 công cụ chất lượng cơ bản** (*7 Basic Quality Tools*: cause-and-effect, flowchart, check sheet, Pareto, histogram, control chart, scatter diagram).
+
+| Hình dạng đám điểm | Kết luận | Ví dụ Nhạc hội (minh họa) |
+| --- | --- | --- |
+| Đi lên, **bám sát** một đường thẳng | Tương quan **dương, mạnh** | Âm lượng loa (dB) càng cao, số lần loa rè càng nhiều |
+| Đi xuống, **bám sát** một đường thẳng | Tương quan **âm, mạnh** | Số giờ tập huấn CTV càng nhiều, số mối nối bị tuột càng ít |
+| Có hướng nhưng **tản rộng** quanh đường | Tương quan **yếu** | Số khán giả và thời gian chờ ở cửa: có tăng theo, nhưng còn phụ thuộc số cửa mở |
+| Đám mây tròn, không có hướng | **Không tương quan** | Tuổi CTV và số mối nối bị tuột |
+
+- **Mạnh hay yếu nhìn ở độ "bám" của các điểm quanh đường xu hướng, không nhìn ở độ dốc.** Đường dốc mà điểm tản rộng thì vẫn là tương quan yếu.
+- **Tương quan không phải nhân quả.** Scatter chỉ cho thấy hai biến đi cùng nhau. Muốn biết *vì sao* thì dùng Root Cause Analysis, Ishikawa.
+- *Đề thi:* xe tự lái, trục X là tốc độ, trục Y là số lần lệch làn ngoài ý muốn, các điểm bám sát đường đi lên ➔ **Scatter diagram, tương quan mạnh**. Xem full-test-01-Q69.
+
+#### 2. Affinity Diagram (Sơ đồ tương đồng) – "Gom một đống ý tưởng thành nhóm"
+
+- **Bản chất chuẩn PMP:** Sắp xếp **rất nhiều ý tưởng, ý kiến, dữ liệu dạng chữ** thành **nhóm theo sự giống nhau tự nhiên**, rồi đặt tên cho từng nhóm. Còn gọi là **phương pháp KJ** (theo tên Kawakita Jiro). Không có trục, không có số, nên **không cho thấy tương quan hay xu hướng**.
+- **Thuộc quy trình:**
+    - **Collect Requirements:** gom hàng trăm ý kiến sau brainstorming thành các nhóm yêu cầu để phân tích.
+    - **Manage Quality:** gom các **nguyên nhân tiềm ẩn** của lỗi thành nhóm, để thấy vùng nào cần tập trung nhất.
+- **Cách làm:** mỗi ý viết lên một thẻ (giấy note) ➔ cả nhóm xếp mỗi thẻ cạnh những thẻ giống nó (thường làm trong im lặng để không ai áp đảo) ➔ đặt tên cho từng nhóm ➔ nhóm đông thẻ thường là chỗ cần ưu tiên.
+- *Ví dụ Nhạc hội (minh họa):* Sau đêm diễn thu được 80 góp ý của khán giả. Gom lại thành: **Âm thanh** (loa rè, mic hú: 25 thẻ), **Thời gian** (bắt đầu trễ, kéo dài: 22), **Chỗ ngồi** (18), **Ăn uống** (15). Nhìn vào là biết năm sau nên ưu tiên âm thanh.
+- **Đừng nhầm:**
+    - **Mind map:** tỏa nhánh từ **một chủ đề trung tâm** để nghĩ thêm ý. Affinity gom những ý **đã có** thành nhóm.
+    - **Ishikawa (Fishbone):** truy **nguyên nhân** của **một vấn đề cụ thể** theo các nhánh (con người, máy móc, phương pháp, vật liệu...). Affinity chỉ gom nhóm, không truy nhân quả. Vì vậy chất lượng không đạt mà **chưa rõ nguyên nhân** ➔ Ishikawa (xem full-test-01-Q45). Bảng phân biệt Ishikawa, 5 Whys, Pareto, Mind map, Affinity: xem [Stakeholder](./pmp_stakeholder.md).
+    - **Affinity estimating** trong Agile là việc khác: xếp các user story có **kích cỡ** tương tự vào cùng nhóm để ước lượng nhanh.
+
+#### 3. Chọn công cụ nào?
+
+| Đề cần biết | Công cụ | Dữ liệu |
+| --- | --- | --- |
+| Hai biến có liên quan nhau không, mạnh hay yếu | **Scatter diagram** | Cặp số đo (X, Y) |
+| Gom nhiều ý tưởng, nguyên nhân thành nhóm | **Affinity diagram** | Chữ, ý kiến |
+| Quy trình có ổn định không, có cần chỉnh dây chuyền không | **Control chart** | Số đo **theo thời gian**, kèm control limits |
+| Dữ liệu phân bố thế nào, tập trung nhiều ở đâu | **Histogram** | Số đo, đếm theo từng khoảng |
+| Vài nguyên nhân nào gây ra phần lớn lỗi (80/20) | **Pareto** | Số lỗi theo nguyên nhân, xếp giảm dần |
+| Vấn đề xảy ra do đâu (chưa rõ nguyên nhân) | **Ishikawa / Fishbone** | Nguyên nhân chia theo nhánh |
+
+- **Mẹo đọc đề:** *"correlation"*, *"relationship between two variables"*, *"compares X with Y"* ➔ **Scatter**. *"group"*, *"organize a large number of ideas"* ➔ **Affinity**. *"something needs to be changed in the production line"*, *"process is in control"* ➔ **Control chart** (xem full-test-04-Q86).
+
 ### Tư duy QA/QC không chỉ dành cho sản phẩm: áp dụng cho thông tin & tài liệu dự án
 
 - Thông tin của dự án (thư mục chung, dashboard, bảng Kanban, báo cáo tiến độ, Risk Register...) cũng là một **"sản phẩm"** mà stakeholder sử dụng. Nó cũng có **yêu cầu chất lượng** riêng: **đầy đủ, chính xác, cập nhật**.
@@ -202,6 +320,11 @@ Deliverables => QC (Verification - kiểm tra kỹ thuật) => Verified Delivera
 | *"Team làm thêm tính năng khách không yêu cầu để gây ấn tượng"* | **Gold Plating** ➔ không được khuyến khích; đưa vào ICC |
 | *"Sản phẩm 'chất lượng thấp' vs. 'cấp độ thấp'"* | **Low Grade** có thể chấp nhận được; **Low Quality** thì **không bao giờ** chấp nhận được (xem phần Additional) |
 | *"Thư mục / dashboard / báo cáo dự án thiếu hoặc cũ. PM lẽ ra nên làm gì để phòng ngừa?"* | **Quy trình cập nhật định kỳ** (QA), không phải "rà soát trước khi chia sẻ" (QC một lần) |
+| *"Ngưỡng 3,4 defects per million opportunities (DPMO)"* | **Six Sigma**. Không phải Three Sigma (khoảng 66.807 DPMO), không phải PDCA (không có mức lỗi). Xem full-test-01-Q87 |
+| *"Tỷ lệ lỗi cao đang xảy ra, mục tiêu giảm X%, cần cách giải quyết vấn đề có cấu trúc"* | **Lặp vòng PDCA**. Không phải contingency plan (dành cho rủi ro tương lai có trigger). Xem domain-business-Q56 |
+| *"Các điểm trên control chart vẫn trong giới hạn, nhưng 7 điểm liên tiếp nằm cùng một phía trung bình"* | Quy trình **mất kiểm soát** (Rule of Seven) ➔ tìm nguyên nhân, dù chưa điểm nào vượt giới hạn |
+| *"Biểu đồ so sánh hai biến (VD: tốc độ xe và số lần lệch làn), các điểm bám sát một đường thẳng"* | **Scatter diagram, tương quan mạnh**. Affinity diagram không có trục nên không nói được gì về tương quan. Xem full-test-01-Q69 |
+| *"Khiếu nại tăng, cần biết có phải chỉnh dây chuyền sản xuất không"* | **Control chart** (dữ liệu quy trình theo thời gian), không phải Affinity diagram (chỉ gom ý tưởng). Xem full-test-04-Q86 |
 
 ### Quality vs. Grade
 
