@@ -8,6 +8,7 @@
 * **Thời gian tối đa 3 giờ** cho Sprint dài 1 tháng (Sprint ngắn hơn thì ngắn hơn).
 * Tham gia: toàn bộ Scrum Team (Developers, Scrum Master, Product Owner).
 * **Mục đích:** lên kế hoạch cụ thể để nâng cao **chất lượng sản phẩm** và **hiệu quả làm việc của đội**.
+* **Không chỉ ở cuối Sprint:** team có thể họp retrospective bất kỳ lúc nào cần nhìn lại cách làm, ví dụ khi chuyển sang Agile giữa chừng (xem mục 12).
 
 ### 2. Phân biệt Sprint Review và Sprint Retrospective
 
@@ -182,6 +183,60 @@ Nên **đổi định dạng** thỉnh thoảng để buổi họp không nhàm 
 | **Chia sẻ miệng** với vài đồng nghiệp | Không bền vững. Chỉ vài người biết, và không ai quản lý phiên bản |
 | Chỉ **xin Sponsor duyệt** | Sponsor tài trợ cho dự án, thường không quản lý chuẩn của tổ chức. Duyệt xong mà không có trong kho chung thì PM khác vẫn không tìm thấy |
 
+### 12. Chuyển sang Agile giữa chừng: cuộc họp đầu tiên là Retrospective
+
+> Đề hay hỏi: *Team đã làm việc một thời gian mà không có quy trình rõ ràng (hoặc đang gặp trục trặc). PM muốn đưa dự án sang Agile. Nên tổ chức cuộc họp nào trước để xem lại việc tồn đọng và bàn kế hoạch thay đổi quy trình?*
+
+* **Câu hỏi thực chất là gì?** Team cần **nhìn lại cách làm việc** từ trước tới giờ (cái gì ổn, cái gì không, việc gì đang dở) rồi **cùng thống nhất cách làm mới**. Đó chính là mục đích của Retrospective: soi lại **quy trình** để cải tiến (mục 2: *Retrospective = nhìn chính mình*).
+* **Đáp án:** tổ chức một buổi **Retrospective**. Đề có thể gọi là *iteration retrospective*, *project retrospective* hoặc *lessons learned meeting*.
+* **Không cần đợi hết Sprint.** Scrum Guide đặt Sprint Retrospective ở cuối mỗi Sprint, nhưng Agile Practice Guide coi retrospective là thực hành quan trọng nhất và cho phép tổ chức **bất kỳ lúc nào** cần nhìn lại: sau một bản phát hành, khi team bị kẹt, khi đã lâu chưa nhìn lại, hoặc sau một mốc quan trọng. Một giai đoạn làm việc không có quy trình cũng là lúc cần nhìn lại như vậy.
+* **Team cùng quyết, PM không áp đặt.** Buổi họp giúp team tự tổ chức (*self-organizing*), tự chọn cách làm hợp với mình, đúng tinh thần [Project Tailoring](./pmp_project-tailoring.md). PM đóng vai người điều phối (*facilitator*, xem [Coaching & Facilitation](./pmp_coaching.md)) và nhắc Prime Directive (mục 3), để buổi nhìn lại giai đoạn "lộn xộn" vừa qua không biến thành buổi đổ lỗi.
+
+#### Buổi Retrospective đầu tiên bàn gì?
+
+Ví dụ: câu lạc bộ làm website cho trường đã 2 tháng, không ai giao việc rõ ràng, nhiều trang đang làm dở.
+
+| Câu hỏi | Ví dụ câu trả lời | Đầu ra |
+|---|---|---|
+| Việc gì đang chạy tốt? | Thiết kế giao diện nhanh, cả nhóm hiểu yêu cầu của trường | Giữ lại |
+| Việc gì đang dở hoặc bị kẹt, và vì sao? | 6 trang làm dở vì không biết ai duyệt nội dung; 2 bạn cùng sửa một trang mà không biết | **Danh sách việc tồn đọng**, đầu vào cho Product Backlog |
+| Từ tuần sau thử đổi gì? | Dùng bảng Kanban, họp 15 phút mỗi sáng, chia Sprint 2 tuần, thống nhất thế nào là "xong" (*Definition of Done*) | **1–3 thay đổi đầu tiên** (mục 6: Kaizen) và *working agreement* (quy ước làm việc chung) |
+
+#### Thứ tự các cuộc họp sau đó
+
+```
+[1. Retrospective] ➔ [2. Backlog Refinement] ➔ [3. Sprint Planning] ➔ [4. Nhịp Sprint: Daily, Review, Retrospective]
+```
+
+1. **Retrospective:** nhìn lại giai đoạn chưa có quy trình, liệt kê việc tồn đọng, thống nhất quy trình mới và working agreement.
+2. **Backlog Refinement** (cùng Product Owner): đưa việc tồn đọng vào Product Backlog, sắp thứ tự ưu tiên, ước lượng (xem [Product Backlog & Scrum Artifacts](./pmp_scrum-artifact.md)).
+3. **Sprint Planning:** chọn việc cho Sprint đầu tiên.
+4. Sau đó chạy theo nhịp: Daily Standup, Sprint Review, rồi Retrospective cuối mỗi Sprint để kiểm tra các thay đổi có hiệu quả không (vòng PDCA ở mục 6).
+
+#### Vì sao các cuộc họp khác sai thời điểm
+
+| Cuộc họp | Dùng để làm gì | Vì sao chưa phải cuộc họp đầu tiên |
+|---|---|---|
+| Sprint Planning | Chọn việc cho Sprint | Chưa có backlog, chưa thống nhất quy trình thì chưa lập kế hoạch Sprint được |
+| Backlog Refinement | Làm rõ **sản phẩm** (làm cái gì) | Không bàn **cách làm việc** (làm thế nào) |
+| Daily Standup | Đồng bộ việc trong ngày, 15 phút | Quá ngắn và sai mục đích để bàn đổi quy trình |
+| Sprint Review | Demo Increment, lấy phản hồi về sản phẩm | Chưa có Increment nào để demo |
+| Change Control Meeting | Duyệt hoặc từ chối change request so với baseline (predictive) | Không phải nơi team tự cải tiến cách làm |
+
+#### Phân biệt theo trọng tâm của đề
+
+* Đề nói về **quy trình, cách làm việc, cải tiến, rút kinh nghiệm, nhìn lại** ➔ **Retrospective**.
+* Đề chỉ nói về **sắp xếp, làm rõ, ước lượng việc** trong backlog ➔ **Backlog Refinement**.
+* Đề nhấn mạnh **team chưa biết Agile** ➔ đáp án thường là **đào tạo hoặc coaching** trước, chưa phải họp (xem [Coaching & Facilitation](./pmp_coaching.md)).
+* **Bẫy từ khóa trong lựa chọn (R5):** chữ "kế hoạch" dễ kéo sang **Sprint Planning**, chữ "tồn đọng" (*backlog*) dễ kéo sang **Backlog Refinement**. Đọc lại câu hỏi: mục tiêu chính là **đổi quy trình**, nên chọn Retrospective.
+
+#### Retrospective có mời stakeholder được không?
+
+* Theo Scrum Guide, **Sprint Retrospective chỉ có Scrum Team** (mục 2).
+* Nhưng trong đề PMP, *retrospective* thường được hiểu rộng là **buổi nhìn lại để cải tiến**. Khi dự án gặp trục trặc giữa chừng và PM muốn giải tỏa lo ngại của stakeholder, đề vẫn có thể chọn *iteration retrospective* có mời stakeholder chủ chốt (full-test-01 Q5, xem phần "Bài học từ đề thi" bên dưới).
+* Mời stakeholder để **lắng nghe và minh bạch** khác với việc sếp ngồi dự để **chấm điểm** team (xem bảng "Lỗi thường gặp").
+* **Cách xử lý:** đừng loại retrospective chỉ vì đề nhắc tới stakeholder. Hỏi xem trong các lựa chọn, buổi nào có mục đích **nhìn lại và cải tiến** ở **đúng thời điểm** của đề.
+
 ## **Additional**
 
 ### **Điều kiện phụ thuộc**
@@ -241,6 +296,7 @@ Xem thêm: [Iterative & Incremental Delivery](./pmp_iterative-incremental.md), [
 | Ghi bài học vào tài liệu rồi để đó | "Documented but not learned": dự án sau vẫn lặp lại lỗi cũ | Biến bài học thành checklist, mẫu, quy trình chuẩn mà dự án sau bắt buộc dùng |
 | Đợi đến cuối dự án mới ghi bài học | Nhiều chi tiết bị quên | Cập nhật Lessons Learned Register liên tục trong suốt dự án |
 | Để tài liệu tốt nằm trong kho của dự án | Dự án đóng lại, dự án sau phải làm lại từ đầu | Hoàn thiện rồi đưa vào **kho của tổ chức** (OPA) khi đóng dự án |
+| Chuyển sang Agile mà bắt đầu ngay bằng Sprint Planning | Team chưa thống nhất cách làm, việc tồn đọng chưa vào backlog, Sprint đầu lại rối như cũ | Họp Retrospective trước, rồi Backlog Refinement, rồi mới Sprint Planning (mục 12) |
 
 ### **Câu hỏi để bạn tự ôn**
 
@@ -253,6 +309,7 @@ Xem thêm: [Iterative & Incremental Delivery](./pmp_iterative-incremental.md), [
 7. Viết lại câu *"Dự án thất bại vì Lan quản lý nhà cung cấp kém"* theo tinh thần postmortem không đổ lỗi.
 8. Vì sao không nên đợi đến cuối dự án mới ghi nhận Lessons Learned?
 9. Lessons Learned Register khác Lessons Learned Repository thế nào? Một checklist giúp giảm lỗi nên được đưa vào đâu khi đóng dự án?
+10. Team đã làm 2 tháng mà không có quy trình, PM muốn chuyển sang Agile. Nên họp gì đầu tiên? Vì sao không phải Sprint Planning hay Backlog Refinement?
 
 ### Bẫy thường gặp trong đề thi
 
@@ -288,6 +345,36 @@ Xem thêm: [Iterative & Incremental Delivery](./pmp_iterative-incremental.md), [
 
 * **Từ khóa nhận diện:** *"at the close"*, *"not yet part of the organization's standard resources"*, *"benefits future projects"* ➔ đưa vào **kho của tổ chức** (*organizational repository, OPA*).
 
+---
+
+> *Dự án phần mềm dùng Agile có velocity đang giảm, team gặp một số trục trặc. PM muốn ghi nhận và phân tích lessons learned từ đầu dự án tới giờ để cải tiến quy trình về sau. Cách tốt nhất là gì?* (Question 25, full-test-01)
+
+* **Đáp án đúng:** *Conduct an iteration retrospective.* Retrospective chính là cách Agile ghi nhận bài học và cải tiến quy trình ngay trong lúc làm.
+* **Kết quả:** chọn đúng ở cả lượt 1 (24/11/2026) và lượt 2 (12/12/2026).
+
+| Đáp án sai | Vì sao sai |
+|---|---|
+| Sprint Planning | Lên kế hoạch việc cho Sprint tới, không phân tích bài học |
+| "Dự án Agile không dùng lessons learned" | Sai: Agile ghi nhận bài học qua retrospective, và làm thường xuyên hơn predictive |
+| Sprint Review | Xem **sản phẩm** cùng stakeholder, không xem **quy trình** |
+
+* **Từ khóa nhận diện:** *"capture and analyze lessons learned so far"*, *"improve the process going forward"* ➔ **Retrospective**.
+
+---
+
+> *Dự án đi được nửa chặng và gặp nhiều trục trặc ngoài dự kiến. Phản hồi gần đây cho thấy sự ủng hộ của các stakeholder chủ chốt đang giảm. PM muốn mời họ họp để giải quyết lo ngại và lấy lại sự ủng hộ cho dự án. Cuộc họp nào có lợi nhất cho các stakeholder chủ chốt?* (Question 5, full-test-01)
+
+* **Đáp án đúng:** *Iteration retrospective.* Đây là buổi nhìn lại điều đã làm tốt, điều trục trặc và việc cần cải tiến tiếp theo. Mời stakeholder chủ chốt dự là cách minh bạch để lấy lại niềm tin.
+* **Kết quả:** chọn *Change control meeting* ở cả lượt 1 (24/11/2026) và lượt 2 (12/12/2026), cùng một đáp án sai. Nguyên nhân đã ghi: R4, bị lừa bởi cụm *"stakeholders together for a meeting to address any concerns"*.
+
+| Đáp án sai | Vì sao sai |
+|---|---|
+| Change control meeting | Chỉ để duyệt hoặc từ chối change request. Giải tỏa lo ngại và xây lại niềm tin không nằm trong chức năng đó |
+| Celebration meeting | Không hợp khi dự án đang gặp trục trặc |
+| Customer wrap-up meeting | Họp tổng kết cuối dự án, mà dự án mới đi được nửa chặng |
+
+* **Từ khóa nhận diện:** *"halfway"*, *"setbacks"*, *"address any concerns"*, *"rebuild support"* ➔ cần buổi **nhìn lại và cải tiến** giữa dự án ➔ **Retrospective**, không phải Change control. Câu này cùng kiểu với tình huống ở mục 12: đề nói về "nhìn lại và giải quyết vấn đề" thì nghĩ tới Retrospective trước.
+
 ### Question Bank
 
 | Câu | Lượt | Ngày | Chọn → Đúng | Task | Nguyên nhân |
@@ -300,7 +387,6 @@ Xem thêm: [Iterative & Incremental Delivery](./pmp_iterative-incremental.md), [
 | domain-people-Q80 | 1 | 19/11/2026 | D → B | PE7 | R3 |
 | domain-process-Q30 | 1 | 20/11/2026 | B → A | PR10 | R5 |
 | domain-process-Q30 | 2 | 29/11/2026 | B → A | PR10 | chưa ghi |
-| full-test-01-Q99 | 1 | 24/11/2026 | D → B | BE6 | chưa ghi |
 | full-test-01-Q103 | 1 | 24/11/2026 | B → A | PE7 | chưa ghi |
 | full-test-01-Q106 | 1 | 24/11/2026 | C → D | BE6 | chưa ghi |
 | full-test-01-Q116 | 1 | 24/11/2026 | C → A | BE6 | chưa ghi |

@@ -20,21 +20,6 @@
 (R4) Bị lừa bởi từ khóa trong câu hỏi
 (R5) Bị lừa bởi từ khóa trong lựa chọn
 
--------------
-
-| # | Tag | Câu sai / đã làm | Tình trạng |
-| --- | --- | --- | --- |
-| 1 | Stakeholder | 40/88 | ✅ Học 2 lần, ôn tiếp 18/12 |
-| 2 | Resource Allocation | 21/34 | ❌ Chưa học |
-| 3 | Sprint Retrospective & Kaizen | 14/25 | ✅ Học 1 lần, ⚠️ quá hạn ôn 1 ngày |
-| 4 | Compliance & Compliance Audit | 13/26 | ✅ Học 1 lần, ⚠️ quá hạn ôn 2 ngày |
-| 5 | Conflict Management | 13/28 | ❌ Chưa học |
-| 6 | Procurement Strategy & Contract Types | 12/21 | ✅ Học 1 lần, ôn tiếp 10/12 |
-| 7 | Cost Baseline | 11/12 | ❌ Chưa học |
-| 8 | Empowerment & High-Performing Teams | 11/21 | ❌ Chưa học |
-| 9 | Integrated Change Control | 11/18 | ✅ Học 1 lần, ⚠️ quá hạn ôn 4 ngày |
-| 10 | Quality Assurance vs. Quality Control | 10/21 | ❌ Chưa học |
-
 -------
 
 Tạo prompt 500 từ tiếng Anh cho NotebookLM để generate audio cho Tag @knowledge\pmp_qa_qc.md
@@ -45,7 +30,7 @@ Tạo 1 file markdown clone y nguyên đề, đáp án, bold, lời giải thíc
 1. Số lượng sai lại
 2. Thời điểm attempt
 
-Bổ sung kiến thức cho @knowledge\pmp_qa_qc.md
-- Plan-do-check-act process
-- defects per million opportunities (DPMO)
--  Three Sigma & Six Sigma
+Đánh dấu tag "Sprint Retrospective" đã học lần 2 ở ngày 2026-12-08
+Cập nhật data:
+- "full-test-01-Q99" có tag là "QA & QC"
+- Thêm kiến thức "Lessons learned register là đầu vào của Direct and Manage Project Work, đầu ra của Manage Project Knowledge" vào tag "QA & QC"

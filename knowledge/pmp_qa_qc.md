@@ -296,6 +296,43 @@ DPMO = (Số lỗi × 1.000.000) ÷ (Số đơn vị × Số cơ hội trên m�
 
 - **Từ khóa nhận diện:** *"to prevent this situation"* + *"ad-hoc"* + *"real-time"* ➔ chọn đáp án tạo ra **quy trình liên tục** (QA), không chọn đáp án **kiểm tra một lần** (QC).
 
+### Lessons Learned Register: đầu ra của Manage Project Knowledge, đầu vào của Direct and Manage Project Work
+
+> **Ghi nhớ (PMBOK 6):** **Lessons Learned Register** là **đầu ra** (*output*) của **Manage Project Knowledge** và là **đầu vào** (*input*) của **Direct and Manage Project Work**.
+
+```
+[ Manage Project Knowledge ] ──(tạo và ghi bài học)──► [ Lessons Learned Register ] ──(đầu vào)──► [ Direct and Manage Project Work ]
+      (Executing)                                                                                      (Executing: dùng bài học cho phần việc còn lại)
+```
+
+- **Manage Project Knowledge** là nơi **tạo ra** sổ bài học: ghi lại điều làm tốt, điều trục trặc, cách đã xử lý, ngay **trong lúc** dự án đang chạy (không đợi đến cuối, xem [Sprint Retrospective & Kaizen](./pmp_retrospective.md) mục 10–11 và [Quản lý tri thức dự án](./pmp_coaching.md)).
+- **Direct and Manage Project Work** là nơi **dùng** sổ bài học: PM và team áp dụng bài học vào **phần việc còn lại** để làm tốt hơn. Đây là quy trình "làm việc" chính của dự án, nên bài học chung của cả dự án được đưa vào đây.
+- **Vì sao để trong file QA & QC:** **Manage Quality** và **Control Quality** cũng nhận Lessons Learned Register làm đầu vào và cập nhật nó, nhưng chỉ dùng **bài học về chất lượng**. Đề hỏi dùng bài học để cải thiện **hiệu suất của cả dự án** thì đáp án là **Direct and Manage Project Work**, không phải hai quy trình chất lượng.
+
+| Quy trình (PMBOK 6) | Làm gì với Lessons Learned Register | Dấu hiệu trong đề |
+| --- | --- | --- |
+| **Manage Project Knowledge** | **Tạo** sổ (đầu ra) và ghi bài học suốt dự án | *"capture"*, *"document lessons learned"*, *"share knowledge"* |
+| **Direct and Manage Project Work** | **Dùng** bài học (đầu vào) cho phần việc còn lại, rồi cập nhật thêm | *"use lessons learned to improve the future performance of the project"* |
+| **Manage Quality / Control Quality** | Dùng và cập nhật, nhưng chỉ trong phạm vi chất lượng | *"quality process"*, *"deliverables meet requirements"* |
+| **Close Project or Phase** | Tổng hợp lần cuối, chuyển vào **Lessons Learned Repository** (OPA) cho các dự án sau | *"at the close"*, *"future projects"* |
+
+- *Ví dụ ở Nhạc hội:* Buổi tổng duyệt 1 bị hú âm thanh vì micro đặt sát loa. Ban Kỹ thuật ghi vào sổ bài học: *"đặt micro cách loa ít nhất 2 m, test âm thanh trước giờ tổng duyệt 30 phút"* (**Manage Project Knowledge**). Ở buổi tổng duyệt 2 và đêm diễn, đội sân khấu làm theo bài học đó khi lắp đặt (**Direct and Manage Project Work**).
+
+#### Bài học từ đề thi
+
+> *Dự án xây 100 trạm phát sóng vừa xong trạm thứ 50. PM tổ chức buổi ăn mừng mốc quan trọng này, chia sẻ tiến triển, khó khăn và lessons learned tới giờ. Thông tin và kiến thức này được dùng ở quy trình nào để cải thiện hiệu suất của dự án về sau?* (Question 99, full-test-01)
+
+- **Đáp án đúng:** *Direct and Manage Project Work.* Lessons Learned Register là **đầu vào** của quy trình này: bài học từ 50 trạm đầu được dùng cho 50 trạm **còn lại**.
+- **Kết quả:** chọn *Control Quality* ở cả lượt 1 (24/11/2026) và lượt 2 (12/12/2026), cùng một đáp án sai. Nguyên nhân đã ghi ở lượt 1: R5, bị lừa bởi từ khóa *"Control Quality"* trong lựa chọn.
+
+| Đáp án sai | Vì sao sai |
+| --- | --- |
+| Perform Continuous Improvement | **Không phải** quy trình của PMBOK |
+| Manage Quality | Chỉ dùng bài học trong phạm vi **chất lượng**, không phải hiệu suất của cả dự án |
+| Control Quality | **Kiểm tra deliverable** so với yêu cầu chất lượng, không phải nơi áp dụng bài học chung của dự án |
+
+- **Từ khóa nhận diện:** *"use this information and knowledge gained so far"* + *"improve the future performance of the project"* ➔ **Direct and Manage Project Work**. Chữ *"Quality"* trong lựa chọn là bẫy: đề không hỏi về chất lượng.
+
 --- 
 
 ## **Additional**
@@ -325,6 +362,7 @@ DPMO = (Số lỗi × 1.000.000) ÷ (Số đơn vị × Số cơ hội trên m�
 | *"Các điểm trên control chart vẫn trong giới hạn, nhưng 7 điểm liên tiếp nằm cùng một phía trung bình"* | Quy trình **mất kiểm soát** (Rule of Seven) ➔ tìm nguyên nhân, dù chưa điểm nào vượt giới hạn |
 | *"Biểu đồ so sánh hai biến (VD: tốc độ xe và số lần lệch làn), các điểm bám sát một đường thẳng"* | **Scatter diagram, tương quan mạnh**. Affinity diagram không có trục nên không nói được gì về tương quan. Xem full-test-01-Q69 |
 | *"Khiếu nại tăng, cần biết có phải chỉnh dây chuyền sản xuất không"* | **Control chart** (dữ liệu quy trình theo thời gian), không phải Affinity diagram (chỉ gom ý tưởng). Xem full-test-04-Q86 |
+| *"Dùng lessons learned tới giờ để cải thiện hiệu suất của dự án về sau"* | **Direct and Manage Project Work** (Lessons Learned Register là đầu vào; nó là đầu ra của Manage Project Knowledge). Không phải Control Quality hay Manage Quality. Xem full-test-01-Q99 |
 
 ### Quality vs. Grade
 

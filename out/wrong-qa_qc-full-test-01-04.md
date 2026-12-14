@@ -3,18 +3,19 @@
 - **Tag:** `qa_qc` · Quality Assurance vs. Quality Control · `knowledge/pmp_qa_qc.md` (tag câu hỏi: QA & QC (Đảm bảo & Kiểm soát chất lượng); Quality Assurance vs. Quality Control)
 - **Nguồn:** `question.md` và `wrong-answer-v*.md` của từng đề (chép nguyên văn, chỉ hạ một cấp tiêu đề và chỉnh đường dẫn ảnh); metadata từ `data/questions.csv`, `data/attempts.csv`, `data/eco_tasks.csv`
 - **Sắp xếp:** số lượt sai giảm dần, rồi thời điểm lượt sai đầu tiên (cũ trước), rồi đề và số câu
-- **Tạo ngày:** 13/12/2026 · 8 câu sai / 13 câu có tag trong các đề này
+- **Tạo ngày:** 14/12/2026 · 9 câu sai / 14 câu có tag trong các đề này
 
 | # | Câu | Số lượt sai | Các lượt (ngày: chọn) | Đáp án đúng | Task |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [full-test-01-Q35](#1-full-test-01-q35) | 2/2 | L1 24/11/2026: A ❌; L2 12/12/2026: A ❌ | D | PR7 |
 | 2 | [full-test-01-Q87](#2-full-test-01-q87) | 2/2 | L1 24/11/2026: C ❌; L2 12/12/2026: C ❌ | D | PR7 |
 | 3 | [full-test-01-Q88](#3-full-test-01-q88) | 2/2 | L1 24/11/2026: D ❌; L2 12/12/2026: D ❌ | C | PR6 |
-| 4 | [full-test-01-Q117](#4-full-test-01-q117) | 2/2 | L1 24/11/2026: C ❌; L2 12/12/2026: C ❌ | A | PR4 |
-| 5 | [full-test-01-Q123](#5-full-test-01-q123) | 1/2 | L1 24/11/2026: B ❌; L2 12/12/2026: D ✅ | D | PR7 |
-| 6 | [full-test-04-Q86](#6-full-test-04-q86) | 1/2 | L1 06/12/2026: C ❌; L2 13/12/2026: D ✅ | D | PR7 |
-| 7 | [full-test-04-Q88](#7-full-test-04-q88) | 1/2 | L1 06/12/2026: B ❌; L2 13/12/2026: C ✅ | C | PR7 |
-| 8 | [full-test-01-Q69](#8-full-test-01-q69) | 1/2 | L1 24/11/2026: D ✅; L2 12/12/2026: B ❌ | D | PR7 |
+| 4 | [full-test-01-Q99](#4-full-test-01-q99) | 2/2 | L1 24/11/2026: D ❌; L2 12/12/2026: D ❌ | B | BE6 |
+| 5 | [full-test-01-Q117](#5-full-test-01-q117) | 2/2 | L1 24/11/2026: C ❌; L2 12/12/2026: C ❌ | A | PR4 |
+| 6 | [full-test-01-Q123](#6-full-test-01-q123) | 1/2 | L1 24/11/2026: B ❌; L2 12/12/2026: D ✅ | D | PR7 |
+| 7 | [full-test-04-Q86](#7-full-test-04-q86) | 1/2 | L1 06/12/2026: C ❌; L2 13/12/2026: D ✅ | D | PR7 |
+| 8 | [full-test-04-Q88](#8-full-test-04-q88) | 1/2 | L1 06/12/2026: B ❌; L2 13/12/2026: C ✅ | C | PR7 |
+| 9 | [full-test-01-Q69](#9-full-test-01-q69) | 1/2 | L1 24/11/2026: D ✅; L2 12/12/2026: B ❌ | D | PR7 |
 
 ---
 
@@ -65,6 +66,29 @@ Lỗi kiến thức (tài liệu nào chứa gì).
 - Project scope statement ghi **mô tả phạm vi, deliverable, tiêu chí chấp nhận, loại trừ, giả định, ràng buộc**.
 - B (acceptance criteria register) **không có** trong PMBOK. C (project charter) chỉ có mức cao.
 
+### Lời giải lượt 2 (12/12/2026, chọn A) · `full-test-01/wrong-answer-v2.md`
+
+> **(Repeated)** Lượt 2 chọn lại đúng đáp án sai của lượt 1. Lời giải giữ nguyên từ `wrong-answer-v1.md`; các dòng `trap_type`, `key_phrase`, `why_best` bên dưới là phân loại anh ghi ở lượt 1, xem lại còn đúng không.
+
+> `trap_type`: (R3) Không nắm rõ kiến thức của Tag
+> `key_phrase`: (Answer - D) scope statement
+> `why_best`: requirements management plan
+
+#### Câu hỏi thực chất là gì?
+Muốn biết **tiêu chí chấp nhận** của sản phẩm: tài liệu nào ghi?
+
+#### Loại bẫy
+Lỗi kiến thức (tài liệu nào chứa gì).
+
+#### Câu trả lời của tôi: A. Requirements management plan
+- Tài liệu này mô tả **cách quản lý yêu cầu** (lập, theo dõi, báo cáo), không chứa tiêu chí chấp nhận.
+
+#### Vì sao đáp án đúng: D. Scope statement
+- Project scope statement ghi **mô tả phạm vi, deliverable, tiêu chí chấp nhận, loại trừ, giả định, ràng buộc**.
+- B (acceptance criteria register) **không có** trong PMBOK. C (project charter) chỉ có mức cao.
+
+---
+
 ## 2. full-test-01-Q87
 
 ### Metadata
@@ -111,6 +135,29 @@ Bẫy **từ khóa** (Three vs Six).
 #### Vì sao đáp án đúng: D. Six Sigma
 - **Six Sigma = 3,4 DPMO.** Đây là kiến thức nhớ thuộc lòng.
 - A (PDCA) là vòng cải tiến, không có mức lỗi. B (DfX) là thiết kế để tối ưu một thuộc tính sản phẩm.
+
+### Lời giải lượt 2 (12/12/2026, chọn C) · `full-test-01/wrong-answer-v2.md`
+
+> **(Repeated)** Lượt 2 chọn lại đúng đáp án sai của lượt 1. Lời giải giữ nguyên từ `wrong-answer-v1.md`; các dòng `trap_type`, `key_phrase`, `why_best` bên dưới là phân loại anh ghi ở lượt 1, xem lại còn đúng không.
+
+> `trap_type`: (R3) Không nắm rõ kiến thức của Tag
+> `key_phrase`: (Question) 3.4 defects per million opportunities (DPMO)
+> `why_best`: Three Sigma
+
+#### Câu hỏi thực chất là gì?
+Mục tiêu **3,4 lỗi trên một triệu cơ hội** là chuẩn của phương pháp nào?
+
+#### Loại bẫy
+Bẫy **từ khóa** (Three vs Six).
+
+#### Câu trả lời của tôi: C. Three Sigma
+- Three Sigma tương ứng khoảng **66.800 lỗi/triệu**, còn xa mới đạt 3,4.
+
+#### Vì sao đáp án đúng: D. Six Sigma
+- **Six Sigma = 3,4 DPMO.** Đây là kiến thức nhớ thuộc lòng.
+- A (PDCA) là vòng cải tiến, không có mức lỗi. B (DfX) là thiết kế để tối ưu một thuộc tính sản phẩm.
+
+---
 
 ## 3. full-test-01-Q88
 
@@ -159,7 +206,100 @@ Bẫy **từ khóa trong lựa chọn** ("cost reduction" bám theo "cut costs")
 - Biết **vì sao chi phí vận chuyển cao** (tuyến đường, nhà cung cấp, đóng gói...) mới cắt đúng chỗ, không ảnh hưởng chất lượng hay tiến độ.
 - A (trend analysis) và B (decision tree) không trả lời câu hỏi "nguyên nhân là gì".
 
-## 4. full-test-01-Q117
+### Lời giải lượt 2 (12/12/2026, chọn D) · `full-test-01/wrong-answer-v2.md`
+
+> **(Repeated)** Lượt 2 chọn lại đúng đáp án sai của lượt 1. Lời giải giữ nguyên từ `wrong-answer-v1.md`; các dòng `trap_type`, `key_phrase`, `why_best` bên dưới là phân loại anh ghi ở lượt 1, xem lại còn đúng không.
+
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
+> `key_phrase`: (Answer - C) root cause analysis
+> `why_best`: cost reduction analysis
+
+#### Câu hỏi thực chất là gì?
+Chi phí vận chuyển cao: **trước khi cắt**, phải biết **vì sao nó cao**.
+
+#### Loại bẫy
+Bẫy **từ khóa trong lựa chọn** ("cost reduction" bám theo "cut costs").
+
+#### Câu trả lời của tôi: D. Phân tích giảm chi phí
+- Chọn theo từ khóa. Đây không phải kỹ thuật chuẩn để **tìm nguyên nhân**: mới là đi tìm cách cắt mà chưa hiểu nguyên nhân.
+
+#### Vì sao đáp án đúng: C. Phân tích nguyên nhân gốc (root cause analysis)
+- Biết **vì sao chi phí vận chuyển cao** (tuyến đường, nhà cung cấp, đóng gói...) mới cắt đúng chỗ, không ảnh hưởng chất lượng hay tiến độ.
+- A (trend analysis) và B (decision tree) không trả lời câu hỏi "nguyên nhân là gì".
+
+---
+
+## 4. full-test-01-Q99
+
+### Metadata
+
+| Trường | Giá trị |
+| --- | --- |
+| Bài test | `full-test-01` · Question 99 |
+| Domain | be |
+| Task | BE6 — Continuous improvement |
+| Tags | Quality Assurance vs. Quality Control |
+| Số đáp án phải chọn | 1 |
+| Đáp án đúng | **B** |
+| Số lượt sai | 2/2 |
+
+| Lượt | Ngày | Session | Lượt đầu | Dạng | Chọn | Kết quả | trap_type | key_phrase | why_best |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 24/11/2026 | full-test-01-r1 | 1 | mcq | D | ❌ sai | R5 | Control Quality | Direct and Manage Project |
+| 2 | 12/12/2026 | full-test-01-r2 | 0 | mcq | D | ❌ sai | chưa ghi | – | – |
+
+### Đề (`full-test-01/question.md`)
+
+You are managing a project to build 100 site towers, and you have just completed building the 50th tower. To mark the successful completion of this first significant milestone, you hold a celebration where you share the developments, challenges, and lessons learned so far on the project. In what process will you **use this information and knowledge gained so far to improve the future performance of the project**?
+
+- A. Perform Continuous Improvement
+- B. **Direct and Manage Project Work**
+- C. Manage Quality
+- D. **Control Quality**
+
+### Lời giải lượt 1 (24/11/2026, chọn D) · `full-test-01/wrong-answer-v1.md`
+
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
+> `key_phrase`: Control Quality
+> `why_best`: Direct and Manage Project
+
+#### Câu hỏi thực chất là gì?
+Bài học (lessons learned) đã có: **ở quy trình nào được dùng để cải thiện công việc sắp tới**?
+
+#### Loại bẫy
+Bẫy **từ khóa trong lựa chọn**.
+
+#### Câu trả lời của tôi: D. Control Quality
+- Control Quality **kiểm tra deliverable** so với yêu cầu chất lượng. Không phải nơi áp dụng bài học chung của cả dự án.
+
+#### Vì sao đáp án đúng: B. Direct and Manage Project Work
+- Lessons learned register là **đầu vào** của Direct and Manage Project Work: bài học từ giai đoạn trước được dùng cho phần việc **còn lại** để cải thiện hiệu suất.
+- A (Perform Continuous Improvement) **không phải** quy trình PMBOK. C (Manage Quality) chỉ gói trong phạm vi chất lượng.
+
+### Lời giải lượt 2 (12/12/2026, chọn D) · `full-test-01/wrong-answer-v2.md`
+
+> **(Repeated)** Lượt 2 chọn lại đúng đáp án sai của lượt 1. Lời giải giữ nguyên từ `wrong-answer-v1.md`; các dòng `trap_type`, `key_phrase`, `why_best` bên dưới là phân loại anh ghi ở lượt 1, xem lại còn đúng không.
+
+> `trap_type`: (R5) Bị lừa bởi từ khóa trong lựa chọn
+> `key_phrase`: Control Quality
+> `why_best`: Direct and Manage Project
+
+#### Câu hỏi thực chất là gì?
+Bài học (lessons learned) đã có: **ở quy trình nào được dùng để cải thiện công việc sắp tới**?
+
+#### Loại bẫy
+Bẫy **từ khóa trong lựa chọn**.
+
+#### Câu trả lời của tôi: D. Control Quality
+- Control Quality **kiểm tra deliverable** so với yêu cầu chất lượng. Không phải nơi áp dụng bài học chung của cả dự án.
+
+#### Vì sao đáp án đúng: B. Direct and Manage Project Work
+- Lessons learned register là **đầu vào** của Direct and Manage Project Work: bài học từ giai đoạn trước được dùng cho phần việc **còn lại** để cải thiện hiệu suất.
+- A (Perform Continuous Improvement) **không phải** quy trình PMBOK. C (Manage Quality) chỉ gói trong phạm vi chất lượng.
+
+---
+
+## 5. full-test-01-Q117
 
 ### Metadata
 
@@ -206,9 +346,30 @@ Bẫy **nhảy cóc / làm quá**.
 - Giữ nguyên **hoạt động chất lượng đã lên kế hoạch**, chỉ **đổi người thực hiện**.
 - B (tạm dừng) làm chất lượng bị bỏ hở. D (lập hoạt động thay thế) là phát minh lại thứ đã tốt.
 
+### Lời giải lượt 2 (12/12/2026, chọn C) · `full-test-01/wrong-answer-v2.md`
+
+> **(Repeated)** Lượt 2 chọn lại đúng đáp án sai của lượt 1. Lời giải giữ nguyên từ `wrong-answer-v1.md`; các dòng `trap_type`, `key_phrase`, `why_best` bên dưới là phân loại anh ghi ở lượt 1, xem lại còn đúng không.
+
+> `trap_type`: (R2) Không hiểu câu hỏi
+> `key_phrase`: (Question) temporarily reassigned
+> `why_best`: Submit a change request
+
+#### Câu hỏi thực chất là gì?
+Chỉ **người** thay đổi, kế hoạch chất lượng vẫn tốt: giao việc cho người khác là đủ.
+
+#### Loại bẫy
+Bẫy **nhảy cóc / làm quá**.
+
+#### Câu trả lời của tôi: C. Nộp change request chỉnh cost và schedule baseline
+- Chưa có dấu hiệu nào cho thấy baseline phải đổi. Kế hoạch vẫn nguyên, chỉ thiếu một người thực hiện.
+
+#### Vì sao đáp án đúng: A. Giao các hoạt động chất lượng đã lập cho thành viên khác
+- Giữ nguyên **hoạt động chất lượng đã lên kế hoạch**, chỉ **đổi người thực hiện**.
+- B (tạm dừng) làm chất lượng bị bỏ hở. D (lập hoạt động thay thế) là phát minh lại thứ đã tốt.
+
 ---
 
-## 5. full-test-01-Q123
+## 6. full-test-01-Q123
 
 ### Metadata
 
@@ -257,7 +418,7 @@ Lỗi kiến thức (tên sơ đồ).
 
 ---
 
-## 6. full-test-04-Q86
+## 7. full-test-04-Q86
 
 ### Metadata
 
@@ -306,7 +467,7 @@ Lỗi kiến thức (chọn công cụ chất lượng).
 
 ---
 
-## 7. full-test-04-Q88
+## 8. full-test-04-Q88
 
 ### Metadata
 
@@ -355,7 +516,7 @@ Bẫy **nhầm quality assurance với quality control**.
 
 ---
 
-## 8. full-test-01-Q69
+## 9. full-test-01-Q69
 
 ### Metadata
 
