@@ -659,7 +659,7 @@ A construction company is executing a major infrastructure project that requires
 
 ## Question 74
 
-A project manager is working on a new healthcare management application with strict regulatory compliance requirements. A key team member who developed critical security modules is **leaving the organization**, and a new team member is taking over their responsibilities. The new team member discovers that several security components were marked as complete and signed-off, but lack proper documentation and cannot be validated against compliance standards. How should the project manager address this **knowledge gap and compliance risk**?
+A project manager is working on a new healthcare management application with strict **regulatory compliance** requirements. A key team member who **developed critical security modules** is **leaving the organization**, and a new team member is taking over their responsibilities. The new team member discovers that several **security components** were marked as complete and signed-off, but lack proper documentation and cannot be validated against compliance standards. How should the project manager address this **knowledge gap and compliance risk**?
 
 - A. Accept previous sign-offs as valid and continue development while documenting compliance gaps.
 - B. **Conduct comprehensive technical review** with new team member to identify gaps before proceeding.

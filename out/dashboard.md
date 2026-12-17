@@ -1,10 +1,10 @@
 # Dashboard ôn thi PMP
 
-13/12/2026 · còn 36 ngày đến kỳ thi 18/01/2027
+17/12/2026 · còn 32 ngày đến kỳ thi 18/01/2027
 
 ## Readiness Index
 
-### 57,6/75%
+### 62,3/75%
 
 _Điểm hiện tại trên ngưỡng đèn xanh 75%._
 
@@ -12,12 +12,12 @@ _Điểm hiện tại trên ngưỡng đèn xanh 75%._
 
 Trên 151 câu lượt đầu gần nhất.
 
-▲ +4 điểm so với 7 ngày trước
+▲ +6 điểm so với 7 ngày trước
 
 | Còn đến kỳ thi | Câu lượt đầu |
 | --- | --- |
-| **36 ngày** | **665/1000** |
-| 18/01/2027 · D23/57 · P3 Đạt đủ tài nguyên ôn tập tối thiểu | 66,5% |
+| **32 ngày** | **705/1000** |
+| 18/01/2027 · D27/57 · P3 Đạt đủ tài nguyên ôn tập tối thiểu | 70,5% |
 
 ## Các bài test trong question-bank
 
@@ -27,6 +27,8 @@ _Số câu đúng/tổng ở lần làm gần nhất. Sắp theo ngày dự đ�
 | --- | --- | --- | --- |
 | Full Test 04 | 139/180 | 13/12/2026 | 27/12/2026 |
 | Full Test 01 | 107/180 | 12/12/2026 | 26/12/2026 |
+| Mini-Cute 02 | 6/10 | 14/12/2026 | 22/12/2026 |
+| Mock Test 02 | 21/30 | 14/12/2026 | 21/12/2026 |
 | Mock Conflict Management (10 câu) | 8/10 | 11/12/2026 | 18/12/2026 |
 | Mini PE1 + BE8 (15 câu khó) | 10/15 | 09/12/2026 | 17/12/2026 |
 | Domain People | 60/80 | 28/11/2026 | 16/12/2026 |
@@ -45,12 +47,8 @@ _Chưa có gợi ý cho hôm nay. Tác vụ định kỳ Daily PMP sẽ viết l
 
 _Việc của tuần hiện tại: Tuần 4, từ 12/12 T7 đến 18/12 T6 (từ thứ 7 tuần trước đến thứ 6 tuần này; các việc quá hạn ở mục "Quá hạn" bên dưới). Xong việc nào thì đổi `[ ]` thành `[x]` ở dòng đó (hoặc bấm vào ô nếu trình soạn thảo cho phép), rồi chạy lại `python pmp.py dashboard`: dấu tích được lưu vào data/todo.csv. Đề đã làm lại và ghi bằng `import-lms` hay `review` tự được tích._
 
-Tuần này còn **6** việc chưa xong; đã xong 1.
+Tuần này còn **3** việc chưa xong; đã xong 0.
 
-- [ ] 13/12 CN · Làm lại đề domain-process lượt 3 · khoảng 120 phút <!--todo:review:domain-process:3-->
-- [x] 14/12 T2 · Làm lại đề full-test-04 lượt 2 · khoảng 225 phút <!--todo:review:full-test-04:2-->
-- [ ] 15/12 T3 · Làm lại đề domain-business lượt 3 · khoảng 120 phút <!--todo:review:domain-business:3-->
-- [ ] 16/12 T4 · Làm lại đề domain-people lượt 3 · khoảng 120 phút <!--todo:review:domain-people:3-->
 - [ ] 17/12 T5 · Làm lại đề mini-pe1-be8-01 lượt 2 · khoảng 20 phút <!--todo:review:mini-pe1-be8-01:2-->
 - [ ] Tuần 4 (D22–D28, 12/12–18/12): hoàn thành P3: đạt 700 câu lượt đầu; Mock 1 (12/12), chữa lỗi R1-R5; cổng G1 16-18/12, hạn dời lịch miễn phí hết 18/12 <!--todo:week:2026-12-12-->
 - [ ] 18/12 T6 · Làm lại đề conflict-mock lượt 2 · khoảng 13 phút <!--todo:review:conflict-mock:2-->
@@ -59,29 +57,31 @@ Tuần này còn **6** việc chưa xong; đã xong 1.
 
 _Mục tiêu tuần chưa tích, lịch làm lại đề và tag quá hạn ôn, mỗi mục kèm số ngày trễ, trễ nhiều nhất trước._
 
-Quá hạn **2** mục tiêu tuần, **0** lần làm lại đề, **6** tag.
+Quá hạn **0** mục tiêu tuần, **3** lần làm lại đề, **7** tag.
 
-**Mục tiêu các tuần trước chưa đạt**
+**Lịch làm lại đề quá hạn**
 
-- [ ] ⚠️ trễ 9 ngày · Tuần 2 (D8–D14, 28/11–04/12): hoàn thành P2: heatmap đủ dữ liệu ở cả 26 task, ôn xong 10 tag có nhiều câu sai nhất, dọn các lượt làm lại đề quá hạn theo lịch hiện có <!--todo:week:2026-11-28-->
-- [ ] ⚠️ trễ 2 ngày · Tuần 3 (D15–D21, 05/12–11/12): bắt đầu P3: tích lũy câu lượt đầu hướng tới 700 câu (đủ tài nguyên ôn tập tối thiểu); dự phòng 11/12 <!--todo:week:2026-12-05-->
+- [ ] ⚠️ trễ 4 ngày · 13/12 CN · Làm lại đề domain-process lượt 3 · khoảng 120 phút <!--todo:review:domain-process:3-->
+- [ ] ⚠️ trễ 2 ngày · 15/12 T3 · Làm lại đề domain-business lượt 3 · khoảng 120 phút <!--todo:review:domain-business:3-->
+- [ ] ⚠️ trễ 1 ngày · 16/12 T4 · Làm lại đề domain-people lượt 3 · khoảng 120 phút <!--todo:review:domain-people:3-->
 
 **Ôn tag quá hạn**
 
-- ⚠️ trễ 6 ngày · Compliance & Compliance Audit (lần 2, hạn 07/12)
-- ⚠️ trễ 5 ngày · Sprint Retrospective & Kaizen (lần 2, hạn 08/12)
-- ⚠️ trễ 4 ngày · Stewardship, Governance & PMBOK 7th Principles (lần 2, hạn 09/12)
-- ⚠️ trễ 3 ngày · Procurement Strategy & Contract Types (lần 2, hạn 10/12)
-- ⚠️ trễ 2 ngày · Benefits Management Plan & Realization (lần 2, hạn 11/12)
-- ⚠️ trễ 1 ngày · Resource Allocation (lần 2, hạn 12/12)
+- ⚠️ trễ 7 ngày · Procurement Strategy & Contract Types (lần 2, hạn 10/12)
+- ⚠️ trễ 6 ngày · Benefits Management Plan & Realization (lần 2, hạn 11/12)
+- ⚠️ trễ 5 ngày · Resource Allocation (lần 2, hạn 12/12)
+- ⚠️ trễ 4 ngày · Conflict Management (lần 2, hạn 13/12)
+- ⚠️ trễ 3 ngày · Cost Baseline (lần 2, hạn 14/12)
+- ⚠️ trễ 2 ngày · Empowerment & High-Performing Teams (lần 2, hạn 15/12)
+- ⚠️ trễ 1 ngày · Quality Assurance vs. Quality Control (lần 2, hạn 16/12)
 
 _Tag quá hạn không có ô tích: ôn bằng python pmp.py tags quiz (kết quả ghi vào tag_reviews.csv)._
 
 ### Lưu ý từ số liệu
 
-- Ưu tiên theo heatmap: PR10 (20%), PR6 (26%), PE7 (27%)
-- ⚠️ Quy tắc R1: Process, Business Environment dưới 65% trên 30 câu gần nhất
-- ⚠️ Quy tắc R2: task dưới 60%: PE1, PE2, PE4, PE5, PE7, PR1, PR3, PR4, PR5, PR6, PR7, PR9, PR10, BE2, BE3, BE4, BE5, BE6, BE7, BE8
+- Ưu tiên theo heatmap: PR10 (20%), PR6 (30%), PE7 (31%)
+- ⚠️ Quy tắc R1: People, Business Environment dưới 65% trên 30 câu gần nhất
+- ⚠️ Quy tắc R2: task dưới 60%: PE1, PE2, PE4, PE5, PE7, PR3, PR4, PR5, PR6, PR7, PR9, PR10, BE2, BE3, BE4, BE5, BE6, BE7, BE8
 
 ### Các giai đoạn
 
@@ -91,31 +91,31 @@ _Cột "Câu lượt đầu" là số câu làm lần đầu trong giai đoạn 
 | --- | --- | ---: | --- | --- |
 | P1 Initial - Bắt đầu và thử nghiệm | 21/11–27/11 (D1–D7) | 7 | 220 / 135 | 🟢 đã qua |
 | P2 Đạt đủ tài liệu ôn tập và heatmap | 28/11–04/12 (D8–D14) | 6 | 0 / 115 | 🟢 đã qua |
-| P3 Đạt đủ tài nguyên ôn tập tối thiểu | 05/12–18/12 (D15–D28) | 13 | 205 / 250 (nên đạt đến hôm qua: 135) | 🟡 đang chạy |
+| P3 Đạt đủ tài nguyên ôn tập tối thiểu | 05/12–18/12 (D15–D28) | 13 | 245 / 250 (nên đạt đến hôm qua: 212) | 🟡 đang chạy |
 | P4 Vá lỗ hổng | 19/12–01/01 (D29–D42) | 11 | – / 212 | ℹ️ sắp tới |
 | P5 Luyện bền và ôn lỗi | 02/01–08/01 (D43–D49) | 7 | – / 135 | ℹ️ sắp tới |
 | P6 Giai đoạn cuối | 09/01–16/01 (D50–D57) | 8 | – / 154 | ℹ️ sắp tới |
 
-_240 câu làm trước ngày bắt đầu ôn (21/11/2026) nên không nằm trong cột "Câu lượt đầu" của giai đoạn nào; chúng vẫn tính vào ô 665/1000 ở đầu trang._
+_240 câu làm trước ngày bắt đầu ôn (21/11/2026) nên không nằm trong cột "Câu lượt đầu" của giai đoạn nào; chúng vẫn tính vào ô 705/1000 ở đầu trang._
 
 ### Tiêu chí hoàn thành từng giai đoạn
 
 _Giai đoạn theo tiêu chí chỉ đổi khi đạt đủ tiêu chí, không phụ thuộc ngày; ngưỡng đặt trong config.json (phase_goals). Số câu hỏi tính theo lượt làm đầu; "ôn tag" là dòng trong tag_reviews.csv._
 
-Theo tiêu chí, anh đang ở **P2 Đạt đủ tài liệu ôn tập và heatmap** (đạt 1/2 tiêu chí). Theo lịch hôm nay thuộc **P3 Đạt đủ tài nguyên ôn tập tối thiểu**.
+Theo tiêu chí, anh đang ở **P4 Vá lỗ hổng** (đạt 0/2 tiêu chí). Theo lịch hôm nay thuộc **P3 Đạt đủ tài nguyên ôn tập tối thiểu**.
 
 | Giai đoạn | Tiêu chí | Hiện có / Cần | Trạng thái |
 | --- | --- | ---: | --- |
 | P1 Initial - Bắt đầu và thử nghiệm | Làm ít nhất 1 bài test full (180 câu) | 2 / 1 | 🟢 đạt |
 | P1 Initial - Bắt đầu và thử nghiệm | Làm lại ít nhất 1 bài test (bất kỳ) lần 2 | 7 / 1 | 🟢 đạt |
-| P1 Initial - Bắt đầu và thử nghiệm | Ôn ít nhất 3 tag kiến thức | 13 / 3 | 🟢 đạt |
-| P1 Initial - Bắt đầu và thử nghiệm | Ôn ít nhất 1 tag đến lần thứ 2 | 3 / 1 | 🟢 đạt |
+| P1 Initial - Bắt đầu và thử nghiệm | Ôn ít nhất 3 tag kiến thức | 14 / 3 | 🟢 đạt |
+| P1 Initial - Bắt đầu và thử nghiệm | Ôn ít nhất 1 tag đến lần thứ 2 | 6 / 1 | 🟢 đạt |
 | P2 Đạt đủ tài liệu ôn tập và heatmap | Heatmap đủ dữ liệu ở cả 26 task (mỗi task từ 10 câu) | 26 / 26 | 🟢 đạt |
-| P2 Đạt đủ tài liệu ôn tập và heatmap | Ôn 10 tag có nhiều câu sai nhất · thiếu: Agile Coaching, Mentoring & Facilitation | 9 / 10 | 🟡 chưa đạt |
-| P3 Đạt đủ tài nguyên ôn tập tối thiểu | Làm ít nhất 700 câu hỏi lượt đầu (70% mục tiêu 1000 câu) | 665 / 700 | 🟡 chưa đạt |
+| P2 Đạt đủ tài liệu ôn tập và heatmap | Ôn 10 tag có nhiều câu sai nhất | 10 / 10 | 🟢 đạt |
+| P3 Đạt đủ tài nguyên ôn tập tối thiểu | Làm ít nhất 700 câu hỏi lượt đầu (70% mục tiêu 1000 câu) | 705 / 700 | 🟢 đạt |
 | P4 Vá lỗ hổng | Ít nhất 10 task heatmap đạt mức chấp nhận được (từ 65%) | 1 / 10 | 🟡 chưa đạt |
-| P4 Vá lỗ hổng | Học qua lần 1 tất cả 45 tag kiến thức | 13 / 45 | 🟡 chưa đạt |
-| P5 Luyện bền và ôn lỗi | Đạt 100% mục tiêu câu hỏi (1000 câu lượt đầu) | 665 / 1000 | 🟡 chưa đạt |
+| P4 Vá lỗ hổng | Học qua lần 1 tất cả 45 tag kiến thức | 14 / 45 | 🟡 chưa đạt |
+| P5 Luyện bền và ôn lỗi | Đạt 100% mục tiêu câu hỏi (1000 câu lượt đầu) | 705 / 1000 | 🟡 chưa đạt |
 | P6 Giai đoạn cuối | Không đặt tiêu chí số (giai đoạn cuối: Mock cuối, ôn lỗi và tag, tinh chỉnh) | – | ℹ️ theo lịch |
 
 ### Mốc sắp tới
@@ -124,14 +124,14 @@ _Mock, cổng Go/No-go, hạn khóa lịch, ngày dự phòng và ngày thi._
 
 | Ngày | Còn | Mốc |
 | --- | ---: | --- |
-| 16/12/2026 | 3 ngày | G1: cổng Go/No-go, đổi lịch miễn phí đến hết 18/12/2026 |
-| 25/12/2026 | 12 ngày | Ngày dự phòng còn 3: 25/12, 31/12, 01/01 |
-| 27/12/2026 | 14 ngày | Mock 2 |
-| 03/01/2027 | 21 ngày | Mock 3 |
-| 06/01/2027 | 24 ngày | G2: cổng Go/No-go, đổi lịch US$70 |
-| 09/01/2027 | 27 ngày | Mock 4 |
-| 16/01/2027 | 34 ngày | Hạn khóa lịch thi |
-| 18/01/2027 | 36 ngày | Ngày thi |
+| 17/12/2026 | 0 ngày | G1: cổng Go/No-go, đổi lịch miễn phí đến hết 18/12/2026 |
+| 25/12/2026 | 8 ngày | Ngày dự phòng còn 3: 25/12, 31/12, 01/01 |
+| 27/12/2026 | 10 ngày | Mock 2 |
+| 03/01/2027 | 17 ngày | Mock 3 |
+| 06/01/2027 | 20 ngày | G2: cổng Go/No-go, đổi lịch US$70 |
+| 09/01/2027 | 23 ngày | Mock 4 |
+| 16/01/2027 | 30 ngày | Hạn khóa lịch thi |
+| 18/01/2027 | 32 ngày | Ngày thi |
 
 ### Timeline toàn bộ kế hoạch
 
@@ -158,15 +158,15 @@ _Các bài test đã làm trong ngày; tổng phút là tổng số phút của 
 
 | Ngày | Tổng phút | Các bài test đã làm |
 | --- | ---: | --- |
-| 07/12/2026 | – |  |
-| 08/12/2026 | – |  |
-| 09/12/2026 | 20 | Mini PE1 + BE8 (15 câu khó): 20 phút |
-| 10/12/2026 | – |  |
 | 11/12/2026 | 13 | Mock Conflict Management (10 câu): 13 phút |
 | 12/12/2026 | 240 | Full Test 01: 240 phút |
 | 13/12/2026 | 225 | Full Test 04: 225 phút |
+| 14/12/2026 | 45 | Mini-Cute 02: 10 phút · Mock Test 02: 35 phút |
+| 15/12/2026 | – |  |
+| 16/12/2026 | – |  |
+| 17/12/2026 | – |  |
 
-**Tổng 7 ngày: 498 phút.**
+**Tổng 7 ngày: 523 phút.**
 
 ## Điểm mạnh, điểm yếu
 
@@ -176,33 +176,33 @@ _"Số câu" là mọi câu làm lần đầu của task (tổng bằng số câ
 
 | Domain | Task | Tên task | Số câu | % đúng | Ghi chú |
 | --- | --- | --- | ---: | ---: | --- |
-| People | PE1 | Develop a common vision | 14 | 57% | 🔴 dưới 65% |
-| People | PE2 | Manage conflicts | 36 | 57% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
-| People | PE3 | Lead the project team | 79 | 63% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
-| People | PE4 | Engage stakeholders | 36 | 43% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
-| People | PE5 | Align stakeholder expectations | 21 | 48% | 🔴 dưới 65% |
+| People | PE1 | Develop a common vision | 16 | 56% | 🔴 dưới 65% |
+| People | PE2 | Manage conflicts | 37 | 57% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
+| People | PE3 | Lead the project team | 85 | 63% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
+| People | PE4 | Engage stakeholders | 40 | 47% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
+| People | PE5 | Align stakeholder expectations | 22 | 50% | 🔴 dưới 65% |
 | People | PE6 | Manage stakeholder expectations | 20 | 60% | 🔴 dưới 65% |
-| People | PE7 | Help ensure knowledge transfer | 11 | 27% | 🔴 dưới 65% |
-| People | PE8 | Plan and manage communication | 34 | 63% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
-| Process | PR1 | Develop an integrated project management plan and plan delivery | 36 | 57% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
-| Process | PR2 | Develop and manage project scope | 28 | 68% |  |
-| Process | PR3 | Help ensure value-based delivery | 22 | 41% | 🔴 dưới 65% |
-| Process | PR4 | Plan and manage resources | 37 | 40% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
-| Process | PR5 | Plan and manage procurement | 20 | 45% | 🔴 dưới 65% |
-| Process | PR6 | Plan and manage finance | 19 | 26% | 🔴 dưới 65% |
-| Process | PR7 | Plan and optimize quality of products/deliverables | 24 | 54% | 🔴 dưới 65% |
-| Process | PR8 | Plan and manage schedule | 20 | 60% | 🔴 dưới 65% |
-| Process | PR9 | Evaluate project status | 35 | 53% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
+| People | PE7 | Help ensure knowledge transfer | 13 | 31% | 🔴 dưới 65% |
+| People | PE8 | Plan and manage communication | 35 | 60% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
+| Process | PR1 | Develop an integrated project management plan and plan delivery | 37 | 60% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
+| Process | PR2 | Develop and manage project scope | 29 | 69% |  |
+| Process | PR3 | Help ensure value-based delivery | 25 | 40% | 🔴 dưới 65% |
+| Process | PR4 | Plan and manage resources | 38 | 43% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
+| Process | PR5 | Plan and manage procurement | 22 | 46% | 🔴 dưới 65% |
+| Process | PR6 | Plan and manage finance | 20 | 30% | 🔴 dưới 65% |
+| Process | PR7 | Plan and optimize quality of products/deliverables | 25 | 56% | 🔴 dưới 65% |
+| Process | PR8 | Plan and manage schedule | 21 | 62% | 🔴 dưới 65% |
+| Process | PR9 | Evaluate project status | 37 | 53% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
 | Process | PR10 | Manage project closure | 10 | 20% | 🔴 dưới 65% |
 | Business Environment | BE1 | Define and establish project governance | 14 | 64% | 🔴 dưới 65% |
-| Business Environment | BE2 | Plan and manage project compliance | 19 | 42% | 🔴 dưới 65% |
-| Business Environment | BE3 | Manage and control changes | 24 | 42% | 🔴 dưới 65% |
-| Business Environment | BE4 | Remove impediments and manage issues | 29 | 41% | 🔴 dưới 65% |
-| Business Environment | BE5 | Plan and manage risk | 32 | 50% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
-| Business Environment | BE6 | Continuous improvement | 22 | 36% | 🔴 dưới 65% |
-| Business Environment | BE7 | Support organizational change | 11 | 36% | 🔴 dưới 65% |
+| Business Environment | BE2 | Plan and manage project compliance | 20 | 40% | 🔴 dưới 65% |
+| Business Environment | BE3 | Manage and control changes | 26 | 42% | 🔴 dưới 65% |
+| Business Environment | BE4 | Remove impediments and manage issues | 31 | 47% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
+| Business Environment | BE5 | Plan and manage risk | 34 | 53% | 🔴 dưới 65% · % tính trên 30 câu gần nhất |
+| Business Environment | BE6 | Continuous improvement | 24 | 42% | 🔴 dưới 65% |
+| Business Environment | BE7 | Support organizational change | 12 | 33% | 🔴 dưới 65% |
 | Business Environment | BE8 | Evaluate external business environment changes | 12 | 58% | 🔴 dưới 65% |
-| **Tổng** |  |  | **665** |  |  |
+| **Tổng** |  |  | **705** |  |  |
 
 ### Top điểm cần ôn
 
@@ -211,10 +211,10 @@ _Xếp theo điểm mất kỳ vọng = trọng số task × (100 − % đúng).
 | Hạng | Task | Tên | % đúng | Số câu | Điểm mất kỳ vọng |
 | ---: | --- | --- | ---: | ---: | ---: |
 | 1 | PR10 | Manage project closure | 20% | 10 | 3,28 |
-| 2 | PR6 | Plan and manage finance | 26,3% | 19 | 3,02 |
-| 3 | PE7 | Help ensure knowledge transfer | 27,3% | 11 | 3 |
-| 4 | PR4 | Plan and manage resources | 40% | 30 | 2,46 |
-| 5 | PR3 | Help ensure value-based delivery | 40,9% | 22 | 2,42 |
+| 2 | PR6 | Plan and manage finance | 30% | 20 | 2,87 |
+| 3 | PE7 | Help ensure knowledge transfer | 30,8% | 13 | 2,85 |
+| 4 | PR3 | Help ensure value-based delivery | 40% | 25 | 2,46 |
+| 5 | PR4 | Plan and manage resources | 43,3% | 30 | 2,32 |
 
 ### Độ chính xác theo domain
 
@@ -222,13 +222,13 @@ _Trên mọi câu làm lần đầu (tổng số câu bằng số câu trong que
 
 | Domain | Số câu | Đúng | % đúng | Cảnh báo |
 | --- | ---: | ---: | ---: | --- |
-| People | 251 | 143 | 57% | 🟠 dưới ngưỡng |
-| Process | 251 | 122 | 48,6% | 🟠 dưới ngưỡng |
-| Business Environment | 163 | 75 | 46% | 🟠 dưới ngưỡng |
+| People | 268 | 154 | 57,5% | 🟠 dưới ngưỡng |
+| Process | 264 | 131 | 49,6% | 🟠 dưới ngưỡng |
+| Business Environment | 173 | 82 | 47,4% | 🟠 dưới ngưỡng |
 
 ## Thống kê lỗi sai
 
-_Phân loại 350 trong 513 lượt sai. Lượt sai lần đầu đã ghi nguyên nhân: 325/325 (100%)._
+_Phân loại 350 trong 526 lượt sai. Lượt sai lần đầu đã ghi nguyên nhân: 325/338 (96%)._
 
 ### Theo nguyên nhân (trap_type)
 
@@ -296,15 +296,17 @@ _Chỉ 3 lượt: lượt 2 cách lượt 1 ít nhất 7 ngày, lượt 3 cách 
 
 | Đề | Số câu | Điểm qua các lượt | Trạng thái |
 | --- | ---: | --- | --- |
-| domain-business | 80 | L1 46% → L2 80% | ℹ️ lượt 3 hạn 15/12 |
-| domain-people | 80 | L1 56% → L2 75% | ℹ️ lượt 3 hạn 16/12 |
-| domain-process | 80 | L1 49% → L2 72% | 🟡 đến hạn hôm nay |
+| domain-business | 80 | L1 46% → L2 80% | 🟡 trễ 2 ngày (hạn 15/12) |
+| domain-people | 80 | L1 56% → L2 75% | 🟡 trễ 1 ngày (hạn 16/12) |
+| domain-process | 80 | L1 49% → L2 72% | 🟠 trễ 4 ngày (hạn 13/12) |
 | mini-cute-01 | 10 | L1 70% → L2 90% → L3 90% | ℹ️ đã đủ lượt |
 | mock-test-01 | 30 | L1 57% → L2 70% → L3 83% | ℹ️ đã đủ lượt |
 | full-test-01 | 180 | L1 42% → L2 59% | ℹ️ lượt 3 hạn 26/12 |
 | full-test-04 | 180 | L1 57% → L2 77% | ℹ️ lượt 3 hạn 27/12 |
-| mini-pe1-be8-01 | 15 | L1 67% | ℹ️ lượt 2 hạn 17/12 |
+| mini-pe1-be8-01 | 15 | L1 67% | 🟡 đến hạn hôm nay |
 | conflict-mock | 10 | L1 80% | ℹ️ lượt 2 hạn 18/12 |
+| mock-test-02 | 30 | L1 70% | ℹ️ lượt 2 hạn 21/12 |
+| mini-cute-02 | 10 | L1 60% | ℹ️ lượt 2 hạn 22/12 |
 
 ### Câu hỏi qua các lượt làm lại
 
@@ -323,8 +325,8 @@ _Chỉ 3 lần: lần 2 cách lần 1 ít nhất 7 ngày, lần 3 cách lần 2 
 
 | Đã học | Đến hạn ôn hôm nay | Đã ôn 7 ngày qua |
 | --- | --- | --- |
-| **13/45** | ⚠️ **7** | **0** |
-| 32 tag chưa học | 6 quá hạn | lần tự nhớ lại |
+| **14/45** | ⚠️ **8** | **0** |
+| 31 tag chưa học | 7 quá hạn | lần tự nhớ lại |
 
 ### Ôn hôm nay
 
@@ -332,13 +334,14 @@ _Quá hạn lâu nhất trước, hòa thì tag hay sai hơn trước; tối đa
 
 | # | Tag | Trạng thái | Ôn lần | Sai/câu | File |
 | ---: | --- | --- | ---: | ---: | --- |
-| 1 | Compliance & Compliance Audit | 🟡 quá hạn 6 ngày | 2 | 13/28 | knowledge/pmp_compliance.md |
-| 2 | Sprint Retrospective & Kaizen | 🟡 quá hạn 5 ngày | 2 | 14/25 | knowledge/pmp_retrospective.md |
-| 3 | Stewardship, Governance & PMBOK 7th Principles | 🟡 quá hạn 4 ngày | 2 | 8/14 | knowledge/pmp_stewardship.md |
-| 4 | Procurement Strategy & Contract Types | 🟡 quá hạn 3 ngày | 2 | 12/21 | knowledge/pmp_contract.md |
-| 5 | Benefits Management Plan & Realization | 🟡 quá hạn 2 ngày | 2 | 7/12 | knowledge/pmp_benefits-management.md |
-| 6 | Resource Allocation | 🟡 quá hạn 1 ngày | 2 | 21/34 | knowledge/pmp_resource.md |
-| 7 | Conflict Management | 🟡 đến hạn hôm nay | 2 | 15/38 | knowledge/pmp_conflict-management.md |
+| 1 | Procurement Strategy & Contract Types | 🟡 quá hạn 7 ngày | 2 | 13/23 | knowledge/pmp_contract.md |
+| 2 | Benefits Management Plan & Realization | 🟡 quá hạn 6 ngày | 2 | 7/12 | knowledge/pmp_benefits-management.md |
+| 3 | Resource Allocation | 🟡 quá hạn 5 ngày | 2 | 21/35 | knowledge/pmp_resource.md |
+| 4 | Conflict Management | 🟡 quá hạn 4 ngày | 2 | 16/39 | knowledge/pmp_conflict-management.md |
+| 5 | Cost Baseline | 🟡 quá hạn 3 ngày | 2 | 11/13 | knowledge/pmp_cost-baseline.md |
+| 6 | Empowerment & High-Performing Teams | 🟡 quá hạn 2 ngày | 2 | 11/21 | knowledge/pmp_empowerment.md |
+| 7 | Quality Assurance vs. Quality Control | 🟡 quá hạn 1 ngày | 2 | 11/23 | knowledge/pmp_qa_qc.md |
+| 8 | Agile Coaching, Mentoring & Facilitation | 🟡 đến hạn hôm nay | 2 | 13/32 | knowledge/pmp_coaching.md |
 
 ### Chưa học: nên học trước
 
@@ -346,18 +349,18 @@ _Xếp theo số câu sai lượt đầu của tag. Học xong thì chạy pytho
 
 | Tag | Sai/câu | File |
 | --- | ---: | --- |
-| Agile Coaching, Mentoring & Facilitation | 11/25 | knowledge/pmp_coaching.md |
+| Team Formation & Team Charter | 10/33 | knowledge/pmp_team-charter.md |
 | Predictive vs. Adaptive Delivery | 9/13 | knowledge/pmp_predictive-adaptive.md |
-| Product Backlog & Scrum Artifacts | 9/31 | knowledge/pmp_scrum-artifact.md |
-| Team Formation & Team Charter | 9/30 | knowledge/pmp_team-charter.md |
+| Product Backlog & Scrum Artifacts | 9/32 | knowledge/pmp_scrum-artifact.md |
 | Baseline | 8/12 | knowledge/pmp_baseline.md |
+| Risk Register & Prompt Lists | 7/15 | knowledge/pmp_risk-register.md |
 
 ---
 
-_Tạo lúc 2026-12-13 22:49:25 từ dữ liệu trong data/; chỉ lượt làm đầu (first_attempt = 1) vào RI và heatmap. Mọi ngưỡng ở config.json là ngưỡng kinh nghiệm, không phải điểm đỗ._
+_Tạo lúc 2026-12-17 12:11:28 từ dữ liệu trong data/; chỉ lượt làm đầu (first_attempt = 1) vào RI và heatmap. Mọi ngưỡng ở config.json là ngưỡng kinh nghiệm, không phải điểm đỗ._
 
 **Số dòng từng bảng dữ liệu**
 
 | attempts | questions | sets | review_sessions | review_schedule | tags | tag_reviews |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1345 | 665 | 9 | 18 | 17 | 45 | 17 |
+| 1385 | 705 | 11 | 20 | 19 | 45 | 21 |

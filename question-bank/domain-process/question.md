@@ -532,7 +532,7 @@ Halfway through a project, a vendor **reassigns key engineers to another project
 
 ## Question 60
 
-A healthcare organization is developing a product subject to regulations that protect patient information. The client is pushing for early product delivery, but the organization is **unexpectedly short-staffed**. The project sponsor supports accelerating the schedule to appease the client. The quality assurance manager warns that **experienced staff is necessary to meet acceptance criteria** as specified in the project plan. What should the project manager do?
+A healthcare organization is developing a product subject to **regulations** that **protect patient information**. The client is pushing for early product delivery, but the organization is **unexpectedly short-staffed**. The project sponsor supports accelerating the schedule to appease the client. The quality assurance manager warns that **experienced staff is necessary to meet acceptance criteria** as specified in the project plan. What should the project manager do?
 
 - A. Update the compliance framework, outlining the procedures needed to meet regulatory requirements with new staffing information.
 - B. Hire temporary contractors to fill the empty staff positions and incentivize them to meet the accelerated schedule.

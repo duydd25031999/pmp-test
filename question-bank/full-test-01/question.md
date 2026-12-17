@@ -1335,7 +1335,7 @@ A **PMO** steeped in **traditional waterfall** project management has hired you,
 
 ## Question 142
 
-**Monthly audits were performed** to determine if project activities comply with corporate policies, procedures, and best practices. Throughout the project, the results of the monthly audits indicated that the team was in compliance. However, at the end of the project, it was determined that **some of the project activities did not comply** with organizational policies. What most likely caused these compliance gaps to be missed during the audits?
+**Monthly audits were performed** to determine if project activities comply with **corporate policies, procedures, and best practices**. Throughout the project, the results of the **monthly audits indicated** that the team was in **compliance**. However, at the end of the project, it was determined that **some of the project activities did not comply** with **organizational policies**. What **most likely caused these compliance gaps to be missed** during the audits?
 
 - A. The audits were conducted by an auditor external to the organization
 - B. **The audits were conducted by one of the project team members**

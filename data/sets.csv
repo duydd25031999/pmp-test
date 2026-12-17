@@ -8,3 +8,5 @@ full-test-01,Full Test 01,lms,180,240,active
 full-test-04,Full Test 04,lms,180,225,active
 mini-pe1-be8-01,Mini PE1 + BE8 (15 câu khó),claude,15,20,active
 conflict-mock,Mock Conflict Management (10 câu),claude,10,13,active
+mock-test-02,Mock Test 02,lms,30,35,active
+mini-cute-02,Mini-Cute 02,lms,10,10,active

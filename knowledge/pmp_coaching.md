@@ -21,7 +21,7 @@
 	- Đạt được các mục tiêu ngắn hạn trong dự án.
 * **Khung thời gian ngắn hạn (Short-term Horizon):** Tập trung vào tiến độ hiện tại
 	- các Sprint đang chạy thay vì lộ trình sự nghiệp nhiều năm.
-* **Chuyển trạng thái "Không thể làm" thành "Có thể làm" (Can't do \\(\rightarrow\\) Can do):** 
+* **Chuyển trạng thái "Không thể làm" thành "Có thể làm" (Can't do => Can do):** 
 	- Phân biệt rõ với *Counseling* (xử lý thái độ "không muốn làm" - *Won't do*)
 	- Coaching can thiệp khi thành viên "chưa biết cách làm" do thiếu kỹ năng, kiến thức hoặc kinh nghiệm
 * **Tính linh hoạt (Spontaneous & Adaptive):**  Có thể diễn ra tự nhiên, tức thì ngay trong công việc hàng ngày mà không bắt buộc phải lập kế hoạch thiết kế cầu kỳ.
@@ -55,7 +55,7 @@
 	- Coach (góp ý) Product Owner cách viết User Story/chẻ Backlog hiệu quả
 	- Coach (giới thiệu) tổ chức hiểu và thích ứng với phương pháp làm việc Agile/mới của dự án.
 
-#### PM đóng vai trò "Chiếc gương soi" & Phương pháp Socratic
+#### PM đóng vai trò "Chiếc gương soi" & Phương pháp Socratic (Đặt câu hỏi gợi mở)
 * **Cung cấp phản hồi thực tế (Observant Mirror):** 
 	- PM quan sát sát sao hoạt động thực tế và phản hồi dữ liệu khách quan (như biểu đồ Burndown, tỷ lệ lỗi, điểm nghẽn) để team tự nhìn thấy "hình ảnh" vận hành thực tế của chính mình.
 * **Đặt câu hỏi gợi mở (Socratic Method):** 
@@ -98,8 +98,47 @@
 | :--- | :--- | :--- |
 | **Trọng tâm cốt lõi** | **Task & Performance-oriented** (Kỹ năng & Hiệu suất công việc) | **Relationship & Development-oriented** (Mối quan hệ & Phát triển toàn diện) |
 | **Khung thời gian** | **Ngắn hạn**: Tập trung vào Sprint hiện tại, sửa lỗi & tối ưu quy trình | **Dài hạn**: Tập trung vào con đường sự nghiệp và sự trưởng thành lâu dài |
-| **Mục tiêu chính** | Chuyển từ "Chưa biết làm" thành "Biết làm" (*Can't do* \\(\rightarrow\\) *Can do*)| Nâng tầm tư duy, xây dựng bản lĩnh và định hình sự nghiệp |
+| **Mục tiêu chính** | Chuyển từ "Chưa biết làm" thành "Biết làm" (*Can't do* => *Can do*)| Nâng tầm tư duy, xây dựng bản lĩnh và định hình sự nghiệp |
 | **Vai trò của PM** | "Chiếc gương soi" quan sát & phản hồi kỹ thuật/quy trình thực t | Người đồng hành, truyền thụ trí tuệ & mở rộng nhãn quan |
+
+### Shu-Ha-Ri (Ba cấp độ trưởng thành khi học Agile)
+
+- Bắt nguồn từ võ thuật Nhật Bản (Aikido), được Alistair Cockburn đưa vào Agile: mô tả **ba giai đoạn một người hoặc một đội đi qua khi học một kỹ năng mới**.
+- Ý nghĩa với PM: **phong cách coach phải đổi theo cấp độ của team**, không dùng một kiểu cho mọi team.
+	- Cùng một đề nghị (ví dụ team muốn bỏ Daily Stand-up) có thể là sai ở cấp Shu nhưng chấp nhận được ở cấp Ri.
+- Gần với tinh thần Situational Leadership (Hersey–Blanchard): team càng trưởng thành, PM càng **giảm chỉ đạo, tăng trao quyền**.
+
+| Cấp độ | Nghĩa | Người học làm gì | Ví dụ | PM đóng vai trò |
+| :--- | :--- | :--- | :--- | :--- |
+| **Shu (守)** | **Tuân thủ** (Obey / Follow) | Làm đúng theo quy tắc, chưa sửa gì; học "làm thế nào" trước khi hiểu hết "vì sao" | Team mới chuyển sang Scrum: làm đủ các sự kiện, đúng timebox, đúng Definition of Done | **Teacher (Người dạy):** hướng dẫn trực tiếp, giải thích quy tắc và lý do, làm mẫu |
+| **Ha (破)** | **Phá cách** (Break / Detach) | Hiểu nguyên lý đằng sau quy tắc, bắt đầu điều chỉnh và thử cách khác | Team đổi format Retrospective, thử ước lượng bằng T-shirt size thay cho Story Point | **Coach (Người khai vấn):** đặt câu hỏi Socratic, để team tự thử nghiệm rồi tự rút bài học |
+| **Ri (離)** | **Vượt thoát** (Leave / Transcend) | Thành thạo đến mức không cần bám quy tắc, tự sáng tạo cách làm hợp với bối cảnh | Team tự thiết kế quy trình riêng, tự tổ chức hoàn toàn, có thể dạy lại team khác | **Advisor / Mentor (Người cố vấn):** lùi lại phía sau, góp ý khi được hỏi, gỡ trở ngại (servant leader) |
+
+- **Liên hệ với Coaching vs. Mentoring ở trên:**
+	- Shu và Ha cần nhiều **Performance-oriented Coaching** (chuyển "Can't do" thành "Can do").
+	- Ri chuyển dần sang **Mentoring** (Relationship-oriented, nâng tầm tư duy, định hướng dài hạn).
+
+#### Quy tắc vàng: "Học luật trước, rồi mới phá luật"
+
+- **Không nhảy cóc:** chưa qua Shu mà đã sang Ha nghĩa là "phá" khi chưa hiểu.
+	- Kết quả thường là **"ScrumBut"** ("Chúng tôi dùng Scrum, nhưng bỏ Retrospective..."): bỏ bớt nghi thức vì thấy mất thời gian, không phải vì đã hiểu giá trị của nó.
+- **Cấp độ tính theo từng kỹ năng/thực hành, không phải cả con người:**
+	- Một team có thể ở Ri với Daily Stand-up nhưng vẫn ở Shu với viết User Story hay TDD.
+- **Có thể quay lại Shu:** khi team thay nhiều thành viên, đổi công cụ hoặc áp dụng framework mới.
+
+#### Dấu hiệu nhận biết trong đề PMP
+
+| Từ khóa trong đề | Cấp độ | Đáp án thường đúng | Đáp án bẫy |
+| :--- | :--- | :--- | :--- |
+| "team mới chuyển sang agile", "lần đầu dùng Scrum", "chưa có kinh nghiệm agile" | **Shu** | Dạy và coach thực hành chuẩn, giữ đúng framework, giải thích lý do của từng nghi thức | Để team tự quyết bỏ bớt nghi thức; tùy biến framework ngay từ đầu |
+| "team đã quen Scrum qua nhiều Sprint, muốn đổi cách làm Retrospective/ước lượng" | **Ha** | Hỗ trợ team thử nghiệm, đặt câu hỏi gợi mở, đánh giá kết quả ở Retrospective sau | PM bác bỏ vì "không đúng sách"; PM tự quyết thay team |
+| "team trưởng thành, tự tổ chức tốt", "high-performing team" | **Ri** | PM lùi lại, trao quyền, gỡ trở ngại, chỉ cố vấn khi cần | PM can thiệp sâu, ra lệnh, áp quy trình chi tiết (*micromanage*) |
+
+**Ví dụ tình huống:** Một team mới áp dụng Scrum được 2 Sprint đề nghị bỏ Daily Stand-up vì thấy tốn thời gian. PM nên làm gì?
+
+- **Câu hỏi thực chất là gì?** Team đang ở cấp nào, và PM nên phản ứng theo đúng cấp đó ra sao?
+- **Bẫy:** "Tôn trọng tính tự tổ chức, đồng ý bỏ Daily Stand-up" → đúng tinh thần self-organizing nhưng **sai thời điểm**: team mới ở cấp Shu, chưa hiểu giá trị của nghi thức.
+- **Đáp án đúng:** PM giải thích mục đích của Daily Stand-up (đồng bộ công việc, phát hiện trở ngại sớm), coach team làm gọn đúng 15 phút, và giữ nghi thức này. Khi team đã hiểu và lên cấp Ha, việc điều chỉnh có thể đưa ra bàn ở Retrospective.
 
 ### Facilitation (Điều phối)
 

@@ -211,26 +211,3 @@ Xem thêm: [Quality Assurance vs. Quality Control](./pmp_qa_qc.md), [Risk Regist
 | *"Ưu tiên việc cho kịp tiến độ, xếp việc tuân thủ xuống thứ yếu"* | Tuân thủ không bao giờ là "thứ yếu". Đẩy tuân thủ về sau chính là kiểu **gác cổng ở cuối** (mục 3) |
 | *"Thuê người tạm thời và thưởng để họ chạy kịp tiến độ"* | Không giải quyết vấn đề **năng lực / kinh nghiệm**, còn khuyến khích làm vội |
 | *"Tìm nhà cung cấp mới"* (khi vi phạm đang xảy ra) | Có thể là bước sau, nhưng **không xử lý vi phạm hiện tại** |
-
-### Question
-
-| Câu | Lượt | Ngày | Chọn → Đúng | Task | Nguyên nhân |
-| --- | ---: | --- | --- | --- | --- |
-| domain-business-Q42 | 1 | 20/11 | A → C | BE2 | R1 |
-| domain-business-Q50 | 1 | 20/11 | B → A | BE2 | R2 |
-| domain-business-Q78 | 1 | 20/11 | A → B | BE2 | R2 |
-| domain-people-Q14 | 2 | 28/11 | A;E → D;E | PE6 | chưa ghi |
-| domain-people-Q29 | 1 | 19/11 | C → D | PE5 | R5 |
-| domain-people-Q62 | 2 | 28/11 | C → D | PE6 | chưa ghi |
-| domain-people-Q74 | 1 | 19/11 | B → C | PE7 | R5 |
-| domain-people-Q74 | 2 | 28/11 | B → C | PE7 | chưa ghi |
-| domain-process-Q28 | 2 | 29/11 | B → D | PR2 | chưa ghi |
-| domain-process-Q55 | 1 | 20/11 | A → C | PR5 | R4 |
-| domain-process-Q60 | 1 | 20/11 | D → C | PR4 | R4 |
-| domain-process-Q60 | 2 | 29/11 | D → C | PR4 | chưa ghi |
-| full-test-01-Q22 | 1 | 24/11 | D → B | BE2 | chưa ghi |
-| full-test-01-Q38 | 1 | 24/11 | C → D | BE2 | chưa ghi |
-| full-test-01-Q97 | 1 | 24/11 | B → A | BE2 | chưa ghi |
-| full-test-01-Q142 | 1 | 24/11 | C → B | BE2 | chưa ghi |
-| mock-test-01-Q20 | 1 | 23/11 | B → D | BE2 | R1;R2 |
-| mock-test-01-Q20 | 2 | 26/11 | B → D | BE2 | R1;R2 |
