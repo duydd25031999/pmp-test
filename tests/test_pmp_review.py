@@ -37,40 +37,53 @@ class SrTestCase(CliTestCase):
     def pending(self, set_id='domain-people'):
         return [r for r in self.schedule() if r['set_id'] == set_id and r['status'] == 'pending']
 
-    def make_question_bank(self, spec, question_name=None, answer_name=None):
-        """spec: ten thu muc -> so cau. Mac dinh ten file la <thu muc>-question.md / -answer.md."""
+    def make_question_bank(self, spec, question_name='question.md', extra_files=()):
+        """spec: tên thư mục (= tên bài test) -> số câu. Ghi question.md theo mẫu DATABASE.md mục 4.15
+        (chỉ nội dung, không có dòng metadata); extra_files: các file khác ghi thêm vào mỗi thư mục."""
         for folder, n in spec.items():
             base = os.path.join(self.tmp, 'question-bank', folder)
             os.makedirs(base)
-            with open(os.path.join(base, question_name or folder + '-question.md'), 'w', encoding='utf-8') as f:
-                f.write('# Title\n\n' + ''.join('## Question %d\n\nBody\n\n' % i for i in range(1, n + 1)))
-            with open(os.path.join(base, answer_name or folder + '-answer.md'), 'w', encoding='utf-8') as f:
-                f.write(''.join('## Question %d\n\n- Correct Answer: A\n\n' % i for i in range(1, n + 5)))
+            with open(os.path.join(base, question_name), 'w', encoding='utf-8') as f:
+                f.write('# Title\n\n' + ''.join('## Question %d\n\nBody\n\n- A. a\n- B. b\n\n' % i for i in range(1, n + 1)))
+            for name in extra_files:
+                with open(os.path.join(base, name), 'w', encoding='utf-8') as f:
+                    f.write(''.join('## Question %d\n\nGiải thích...\n\n' % i for i in range(1, n + 5)))
 
 
 class SetsTests(SrTestCase):
-    def test_scan_registers_lms_sets_and_ignores_answer_files(self):
-        self.make_question_bank({'lms-domain-people': 3, 'lms-domain-process': 5, 'lms-domain-business': 2})
-        os.makedirs(os.path.join(self.tmp, 'question-bank', 'other-folder'))
-        code, out, err = self.run_cli('sets', 'scan')
-        self.assertEqual(code, 0, err)
-        self.assertIn('3 đề mới', out)
-        rows = dict((r['set_id'], r) for r in self.rows('sets'))
-        self.assertEqual(sorted(rows), ['lms-business', 'domain-people', 'lms-process'])
-        self.assertEqual((rows['domain-people']['n_questions'], rows['domain-people']['domain_focus']), ('3', 'people'))
-        self.assertEqual((rows['lms-business']['n_questions'], rows['lms-business']['domain_focus']), ('2', 'be'))
-        self.assertEqual(rows['lms-process']['path'], 'question-bank/lms-domain-process/lms-domain-process-question.md')
-        self.assertEqual(rows['domain-people']['status'], 'active')
+    """`sets scan` theo DATABASE.md mục 2 "Quy tắc lưu một bài test" (#33): mỗi thư mục con của question-bank/ có
+    question.md là một bài test, tên thư mục là set_id; không còn tên lms-*, cột path hay domain_focus."""
 
-    def test_scan_accepts_current_layout_with_plain_file_names(self):
-        self.make_question_bank({'domain-people': 3, 'domain-business': 2}, question_name='question.md',
-                                answer_name='answer.md')
+    def test_scan_registers_each_folder_with_question_file(self):
+        self.make_question_bank({'domain-people': 3, 'domain-process': 5, 'domain-business': 2},
+                                extra_files=('wrong-answer-v1.md', 'tag-stats.md'))
+        os.makedirs(os.path.join(self.tmp, 'question-bank', 'other-folder'))          # không có question.md
+        with open(os.path.join(self.tmp, 'question-bank', 'pmp_experiement.md'), 'w', encoding='utf-8') as f:
+            f.write('## Question 1\n')                                                 # file lẻ, không phải bài test
+        code, out, err = self.run_cli('sets', 'scan')
+        self.assertEqual(code, 0, err)
+        self.assertIn('Đã đăng ký 3 bài test mới.', out)
+        with open(self.path('sets'), encoding='utf-8-sig') as f:
+            self.assertEqual(f.readline().strip(), ','.join(pmp.SCHEMAS['sets']))
+        rows = dict((r['set_id'], r) for r in self.rows('sets'))
+        self.assertEqual(sorted(rows), ['domain-business', 'domain-people', 'domain-process'])
+        self.assertEqual([rows[s]['n_questions'] for s in ('domain-people', 'domain-process', 'domain-business')],
+                         ['3', '5', '2'])                                             # đếm theo question.md, không theo file khác
+        self.assertEqual((rows['domain-people']['title'], rows['domain-people']['source'], rows['domain-people']['status']),
+                         ('domain-people', 'lms', 'active'))
+        qs = self.rows('questions')                                                    # mỗi câu một dòng trống chờ điền
+        self.assertEqual(len(qs), 10)
+        q1 = next(r for r in qs if r['question_ref'] == 'domain-process-Q5')
+        self.assertEqual((q1['set_id'], q1['q_no'], q1['select_n'], q1['correct_answer']), ('domain-process', '5', '', ''))
+
+    def test_scan_only_reads_question_md(self):
+        self.make_question_bank({'old-layout': 3}, question_name='old-layout-question.md')   # tên file cũ không còn được nhận
+        self.make_question_bank({'domain-people': 2}, extra_files=('answer-v1.md',))
         code, out, err = self.run_cli('sets', 'scan')
         self.assertEqual(code, 0, err)
         rows = dict((r['set_id'], r) for r in self.rows('sets'))
-        self.assertEqual(sorted(rows), ['lms-business', 'domain-people'])
-        self.assertEqual(rows['lms-business']['path'], 'question-bank/domain-business/question.md')
-        self.assertEqual(rows['lms-business']['n_questions'], '2')
+        self.assertEqual(sorted(rows), ['domain-people'])
+        self.assertEqual(rows['domain-people']['n_questions'], '2')
 
     def test_scan_skips_folder_without_question_file(self):
         os.makedirs(os.path.join(self.tmp, 'question-bank', 'domain-people'))
@@ -78,18 +91,23 @@ class SetsTests(SrTestCase):
             f.write('## Question 1\n')
         code, out, err = self.run_cli('sets', 'scan')
         self.assertEqual(code, 0, err)
-        self.assertIn('Không có đề mới', out)
+        self.assertIn('Không có bài test mới để đăng ký', out)
+        self.assertFalse(os.path.exists(self.path('sets')))
 
     def test_scan_is_idempotent_and_warns_on_count_change(self):
-        self.make_question_bank({'lms-domain-people': 3})
+        self.make_question_bank({'domain-people': 3})
         self.run_cli('sets', 'scan')
         code, out, err = self.run_cli('sets', 'scan')
-        self.assertIn('Không có đề mới', out)
-        self.assertEqual(len(self.rows('sets')), 1)
-        with open(os.path.join(self.tmp, 'question-bank', 'lms-domain-people', 'lms-domain-people-question.md'), 'a') as f:
-            f.write('## Question 4\n')
+        self.assertIn('Không có bài test mới để đăng ký', out)
+        self.assertEqual((len(self.rows('sets')), len(self.rows('questions'))), (1, 3))
+        with open(os.path.join(self.tmp, 'question-bank', 'domain-people', 'question.md'), 'a', encoding='utf-8') as f:
+            f.write('## Question 4\n\nBody\n\n- A. a\n- B. b\n')
         code, out, err = self.run_cli('sets', 'scan')
-        self.assertIn('có 4 câu', out)
+        self.assertEqual(code, 0, err)
+        self.assertIn('có 4 câu trong question.md nhưng sets.csv ghi 3', out)         # cảnh báo, không tự sửa sets.csv
+        self.assertEqual(self.rows('sets')[0]['n_questions'], '3')
+        self.assertIn('Đã thêm 1 dòng', out)                                           # câu mới vẫn có dòng trong questions.csv
+        self.assertEqual(len(self.rows('questions')), 4)
 
     def test_scan_without_question_bank(self):
         code, out, err = self.run_cli('sets', 'scan')
@@ -97,19 +115,22 @@ class SetsTests(SrTestCase):
         self.assertIn('question-bank', err)
 
     def test_scan_and_check_against_a_copy_of_the_real_question_bank(self):
-        """Ban sao question-bank/ that (khong dung data/ that): 3 de x 80 cau, dung mau, chua nhap vao attempts."""
+        """Bản sao question-bank/ thật (không dùng data/ thật): 3 bài test × 80 câu, question.md đúng mẫu.
+        questions.csv mới chỉ có dòng trống do `sets scan` tạo, nên `sets check` chỉ được báo việc chưa điền
+        select_n/correct_answer, không được báo lỗi nào ở file trong question-bank/."""
         for d in ('domain-people', 'domain-process', 'domain-business'):
             shutil.copytree(os.path.join(ROOT, 'question-bank', d), os.path.join(self.tmp, 'question-bank', d))
         code, out, err = self.run_cli('sets', 'scan')
         self.assertEqual(code, 0, err)
-        self.assertIn('3 đề mới', out)
+        self.assertIn('Đã đăng ký 3 bài test mới.', out)
         rows = dict((r['set_id'], r) for r in self.rows('sets'))
-        self.assertEqual(sorted(rows), ['lms-business', 'domain-people', 'lms-process'])
+        self.assertEqual(sorted(rows), ['domain-business', 'domain-people', 'domain-process'])
         self.assertEqual([r['n_questions'] for r in rows.values()], ['80'] * 3)
-        self.assertEqual(rows['domain-people']['path'], 'question-bank/domain-people/question.md')
+        self.assertEqual(len(self.rows('questions')), 240)
         code, out, err = self.run_cli('sets', 'check')
-        self.assertEqual((code, err), (0, ''), out)
-        self.assertEqual(out.count('chưa nhập vào attempts.csv'), 3)
+        self.assertEqual(code, 1, out)
+        self.assertNotIn('question-bank/', err)                                        # question.md của cả 3 bài đều đúng mẫu
+        self.assertEqual(err.count('câu 1: chưa điền select_n trong questions.csv'), 3)
 
     def test_add_validates_and_rejects_duplicates(self):
         self.assertEqual(self.add_set()[0], 0)

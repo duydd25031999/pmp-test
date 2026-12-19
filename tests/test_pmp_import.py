@@ -1,5 +1,5 @@
-"""Test cho pmp_import.py (chuan hoa) va lenh `pmp.py import` (CSV tu nen tang, va --lms tu answer-vN.md),
-va lenh `sets check`.
+"""Test cho pmp_import.py (chuan hoa) va lenh `pmp.py import` (CSV tu nen tang, va --set: mot luot lam bai test
+tu file tam answer-v{x}.md, dap an dung o questions.csv), va lenh `sets check`.
 
 Chay tren thu muc tam; "hom nay" mac dinh 2026-12-15 (xem CliTestCase).
 
@@ -9,7 +9,6 @@ import csv
 import io
 import json
 import os
-import re
 import sys
 import unittest
 from datetime import date
@@ -212,12 +211,7 @@ class ConvertCsvTests(unittest.TestCase):
 
 QUESTION_MD = """# LMS
 
-- Set: domain-people
-
 ## Question 1
-
-- Tags: `Risk Register & Prompt Lists`, `Stakeholder (Bên liên quan)`
-- Select: 1
 
 First question text?
 
@@ -227,9 +221,6 @@ First question text?
 - D. Delta
 
 ## Question 2
-
-- Tags: `Stewardship, Governance & PMBOK 7th Principles`
-- Select: 2
 
 Choose 2. Second question
 with a second line.
@@ -242,8 +233,6 @@ with a second line.
 
 ## Question 3
 
-- Select: 2
-
 Third question, no tags.
 
 - A. a
@@ -253,24 +242,11 @@ Third question, no tags.
 - E. e
 """
 
-ANSWER_MD = """# Title
-
-- Set: domain-people
-- Round: 1
-- Date: 2026-11-10
-- Minutes: 95
+WRONG_ANSWER_MD = """# Lời giải lượt 1
 
 > ghi chú không phải trường
 
-## Question 1
-
-- Correct Answer: C
-- My Answer: C
-
 ## Question 2
-
-- Correct Answer: B & D
-- My Answer: E
 
 > Nguyên nhân: Bị lừa bởi từ khóa
 
@@ -278,16 +254,28 @@ ANSWER_MD = """# Title
 
 Giải thích dài...
 
-- Correct Answer: giả (sau dòng trống nên là lời giải, bị bỏ qua)
+- Correct Answer: giả (nằm trong lời giải nên không bị coi là metadata)
 
 ## Question 3
-
-- Correct Answer: B, E
-- My Answer: A, C
 """
 
 
-class LmsParsingTests(unittest.TestCase):
+def qrow(q, select, correct, tags='', domain='people', task='', set_id='domain-people', ref=None):
+    """Một dòng questions.csv (DATABASE.md mục 4.16)."""
+    return {'question_ref': ref or '%s-Q%d' % (set_id, q), 'set_id': set_id, 'q_no': str(q), 'select_n': select,
+            'correct_answer': correct, 'tags': tags, 'domain': domain, 'task_code': task}
+
+
+QROWS = [qrow(1, '1', 'C', 'Risk Register & Prompt Lists;Stakeholder (Bên liên quan)'),
+         qrow(2, '2', 'B;D', 'Stewardship, Governance & PMBOK 7th Principles'),
+         qrow(3, '2', 'B;E')]
+PICKS = {1: ['C'], 2: ['E'], 3: ['A', 'C']}
+
+
+class QuestionBankParsingTests(unittest.TestCase):
+    """question.md, wrong-answer-v{x}.md và questions.csv theo DATABASE.md mục 4.15-4.16 (#34-#35): Markdown chỉ có
+    nội dung; đáp án đúng, số đáp án phải chọn, tag, domain nằm ở questions.csv; đáp án đã chọn đến từ file tạm."""
+
     def test_parse_letters(self):
         for raw, want in (('B', ['B']), ('b', ['B']), ('B & D', ['B', 'D']), ('D, B', ['B', 'D']), ('B;D', ['B', 'D']),
                           ('B and D', ['B', 'D']), ('', [])):
@@ -297,35 +285,31 @@ class LmsParsingTests(unittest.TestCase):
                 imp.parse_letters(bad)
 
     def test_parse_question_file(self):
-        head, qs, errs = imp.parse_question_file(QUESTION_MD)
-        self.assertEqual((head, errs), ({'set': 'domain-people'}, []))
+        qs, errs = imp.parse_question_file(QUESTION_MD)
+        self.assertEqual(errs, [])
         self.assertEqual(sorted(qs), [1, 2, 3])
-        self.assertEqual(qs[1]['tags'], ['Risk Register & Prompt Lists', 'Stakeholder (Bên liên quan)'])
-        self.assertEqual(qs[2]['tags'], ['Stewardship, Governance & PMBOK 7th Principles'])   # dau phay nam trong tag
-        self.assertEqual(qs[3]['tags'], [])
-        self.assertEqual((qs[1]['select'], qs[2]['select']), (1, 2))
         self.assertEqual(qs[2]['text'], 'Choose 2. Second question\nwith a second line.')
         self.assertEqual(qs[1]['options'], {'A': 'Alpha', 'B': 'Beta', 'C': 'Gamma', 'D': 'Delta'})
         self.assertEqual(sorted(qs[3]['options']), list('ABCDE'))
+        self.assertEqual([qs[q]['line'] for q in (1, 2, 3)], [3, 12, 23])
+        for q in qs.values():
+            self.assertEqual(sorted(q), ['line', 'options', 'text'])            # không còn tags/select trong Markdown
 
-    def question_errors(self, body, header='- Set: domain-people\n'):
-        qs, errs = imp.parse_question_file('# T\n\n%s\n## Question 1\n\n%s' % (header, body))[1:]
+    def question_errors(self, body, header=''):
+        qs, errs = imp.parse_question_file('# T\n\n%s## Question 1\n\n%s' % (header, body))
         return qs, [m for _, m in errs]
 
     def test_question_file_errors_are_reported_with_the_question_number(self):
-        good = '- Select: 1\n\nText\n\n- A. a\n- B. b\n'
-        self.assertEqual(self.question_errors(good), ({1: {'tags': [], 'select': 1, 'text': 'Text', 'line': 5,
-                                                          'options': {'A': 'a', 'B': 'b'}}}, []))
+        good = 'Text\n\n- A. a\n- B. b\n'
+        self.assertEqual(self.question_errors(good), ({1: {'text': 'Text', 'line': 3, 'options': {'A': 'a', 'B': 'b'}}}, []))
         cases = [
-            ('- Tags: `x`\n\nText\n\n- A. a\n- B. b\n', 'Select'),                           # thieu Select
-            ('- Tags: [x]\n- Select: 1\n\nText\n\n- A. a\n- B. b\n', 'Tags phải đặt trong dấu'),
-            ('- Select: 1\n\nText\n\n- A. a\n- B. b\n\nstray line\n', 'nằm sau các lựa chọn'),
-            ('- Select: 1\n\nText\n\n- A. a\n- C. c\n', 'liên tiếp từ A'),
-            ('- Select: 5\n\nText\n\n- A. a\n- B. b\n', 'lớn hơn số lựa chọn'),
-            ('- Level: 3\n- Select: 1\n\nText\n\n- A. a\n- B. b\n', 'không hợp lệ'),
-            ('- Select: 1\n- Select: 2\n\nText\n\n- A. a\n- B. b\n', 'bị lặp'),
-            ('- Select: 1\n\nText\n\na. x\nb. y\n', 'ít nhất 2 lựa chọn'),                  # dinh dang cu "a." khong duoc nhan
-            ('- Select: 1\n\n- A. a\n- B. b\n', 'không có nội dung'),
+            ('- Tags: `x`\n\nText\n\n- A. a\n- B. b\n', 'dòng "Tags" là metadata'),          # tag ở questions.csv
+            ('- Select: 1\n\nText\n\n- A. a\n- B. b\n', 'dòng "Select" là metadata'),        # select_n ở questions.csv
+            ('Text\n\n- A. a\n- B. b\n- Correct Answer: B\n', 'dòng "Correct Answer" là metadata'),
+            ('Text\n\n- A. a\n- B. b\n\nstray line\n', 'nằm sau các lựa chọn'),
+            ('Text\n\n- A. a\n- C. c\n', 'liên tiếp từ A'),
+            ('Text\n\na. x\nb. y\n', 'ít nhất 2 lựa chọn'),                                  # định dạng cũ "a." không được nhận
+            ('- A. a\n- B. b\n', 'không có nội dung'),
         ]
         for body, needle in cases:
             qs, msgs = self.question_errors(body)
@@ -334,52 +318,31 @@ class LmsParsingTests(unittest.TestCase):
             self.assertIn(needle, ' | '.join(msgs), body)
 
     def test_question_file_header_and_heading_errors(self):
-        errs = [m for _, m in imp.parse_question_file('# T\n\n## Question 1\n\n' + '- Select: 1\n\nT\n\n- A. a\n- B. b\n')[2]]
-        self.assertIn('thiếu dòng "- Set', ' '.join(errs))
-        _, qs, errs = imp.parse_question_file('- Set: x\n\n## Question 3 (multi)\n\nbody\n\n## Question 4\n\n- Select: 1\n\nT\n\n'
-                                              '- A. a\n- B. b\n\n## Question 4\n\n- Select: 1\n\nT\n\n- A. a\n- B. b\n')
+        qs, errs = imp.parse_question_file('- Set: domain-people\n\n## Question 3 (multi)\n\nbody\n\n## Question 4\n\nT\n\n'
+                                           '- A. a\n- B. b\n\n## Question 4\n\nT\n\n- A. a\n- B. b\n')
         msgs = ' | '.join(m for _, m in errs)
+        self.assertIn('dòng "Set" là metadata', msgs)                          # tên bài test là tên thư mục
         self.assertIn('## Question N', msgs)
         self.assertIn('câu 4 bị trùng', msgs)
-        self.assertEqual(sorted(qs), [4])                                      # khoi hop le dau tien van duoc giu
+        self.assertEqual(errs[0][0], 1)                                         # lỗi sắp theo số dòng
+        self.assertEqual(sorted(qs), [4])                                      # khối hợp lệ đầu tiên vẫn được giữ
 
-    def test_parse_answer_file(self):
-        head, a, errs = imp.parse_answer_file(ANSWER_MD)
+    def test_parse_wrong_answer_file(self):
+        a, errs = imp.parse_answer_file(WRONG_ANSWER_MD)
         self.assertEqual(errs, [])
-        self.assertEqual(head, {'set': 'domain-people', 'round': 1, 'date': '2026-11-10', 'minutes': 95})
-        self.assertEqual([(a[i]['correct'], a[i]['mine'], a[i]['has_notes']) for i in (1, 2, 3)],
-                         [(['C'], ['C'], False), (['B', 'D'], ['E'], True), (['B', 'E'], ['A', 'C'], False)])
+        self.assertEqual(a, {2: {'line': 5, 'has_notes': True}, 3: {'line': 15, 'has_notes': False}})
 
-    def answer_errors(self, text):
-        head, a, errs = imp.parse_answer_file(text)
-        return head, a, [m for _, m in errs]
-
-    def test_answer_file_errors(self):
-        base = '- Set: s\n- Round: 1\n- Date: 2026-11-10\n\n## Question 1\n\n'
+    def test_wrong_answer_file_rejects_old_metadata_lines(self):
         cases = [
-            ('- Correct Answer: A\n- My Answer:\n', 'chưa điền My Answer'),
-            ('- Correct Answer: A\n', 'thiếu dòng "- My Answer'),
-            ('- Correct Answer:\n- My Answer: A\n', 'đáp án đúng đang để trống'),
-            ('- Correct Answer: A\n- My Answer: Z\n', 'chỉ nhận chữ A-F'),
-            ('- Correct Answer: A\n- My Answer: A\n- My Answer: B\n', 'bị lặp'),
-            ('- My Answer: A\n\nlời giải\n', 'thiếu dòng "- Correct Answer'),
+            ('- Set: s\n- Round: 1\n- Date: 2026-11-10\n\n## Question 1\n\nGiải thích\n',
+             ['dòng "Set" là metadata', 'dòng "Round" là metadata', 'dòng "Date" là metadata']),
+            ('## Question 1\n\n- Correct Answer: A\n- My Answer: B\n\nGiải thích\n',
+             ['câu 1: dòng "Correct Answer" là metadata', 'câu 1: dòng "My Answer" là metadata']),
         ]
-        for body, needle in cases:
-            _, a, msgs = self.answer_errors(base + body)
-            self.assertEqual(a, {}, body)
-            self.assertIn(needle, ' | '.join(msgs), body)
-            self.assertTrue(all(m.startswith('câu 1: ') for m in msgs), msgs)
-
-    def test_answer_header_errors(self):
-        ok = '- Set: s\n- Round: 1\n- Date: 2026-11-10\n- Minutes:\n\n## Question 1\n\n- Correct Answer: A\n- My Answer: A\n'
-        head, a, msgs = self.answer_errors(ok)
-        self.assertEqual((msgs, head['minutes'], sorted(a)), ([], None, [1]))        # Minutes de trong = chua biet
-        for text, needle in ((ok.replace('- Round: 1\n', ''), 'thiếu dòng "- Round'),
-                             (ok.replace('2026-11-10', '2026-13-40'), 'YYYY-MM-DD'),
-                             (ok.replace('Round', 'Rond'), 'không hợp lệ ở đầu file'),
-                             (ok.replace('- Round: 1', '- Round: 0'), 'số nguyên dương'),
-                             (ok.replace('- Date: 2026-11-10', '- Date:'), 'đang để trống')):
-            self.assertIn(needle, ' | '.join(self.answer_errors(text)[2]), text)
+        for text, needles in cases:
+            msgs = ' | '.join(m for _, m in imp.parse_answer_file(text)[1])
+            for needle in needles:
+                self.assertIn(needle, msgs, text)
 
     def test_tag_key_ignores_vietnamese_suffix(self):
         self.assertEqual(imp.tag_key('Stakeholder (Bên liên quan)'), 'stakeholder')
@@ -391,70 +354,104 @@ class LmsParsingTests(unittest.TestCase):
         self.assertEqual(m, {'stakeholder': 'PE4'})
         self.assertIn('dòng 4', errs[0])
 
-    def lms(self, tag_map=None, n=3, dom='people', round_no=1, answers=ANSWER_MD):
-        s = {'set_id': 'domain-people', 'n_questions': str(n), 'domain_focus': dom}
-        qs = imp.parse_question_file(QUESTION_MD)[1]
-        an = imp.parse_answer_file(answers)[1]
-        return imp.lms_rows(s, qs, an, tag_map or {},
-                            {'date': date(2026, 11, 10), 'round': round_no, 'task_domain': TASK_DOMAIN}, FIELDS)
+    def test_read_questions(self):
+        qmeta, errs = imp.read_questions(QROWS + [qrow(1, '1', 'A', set_id='other')], 'domain-people', VALID)
+        self.assertEqual(errs, [])
+        self.assertEqual(sorted(qmeta), [1, 2, 3])                              # dòng của bài test khác bị bỏ
+        self.assertEqual((qmeta[1]['select'], qmeta[1]['correct'], qmeta[1]['tags']),
+                         (1, ['C'], ['Risk Register & Prompt Lists', 'Stakeholder (Bên liên quan)']))
+        self.assertEqual(qmeta[2]['tags'], ['Stewardship, Governance & PMBOK 7th Principles'])   # dấu phẩy nằm trong tag
+        self.assertEqual((qmeta[2]['correct'], qmeta[3]['tags'], qmeta[3]['domain']), (['B', 'D'], [], 'people'))
+        blank, errs = imp.read_questions([qrow(1, '', '')], 'domain-people', VALID)
+        self.assertEqual((blank[1]['select'], blank[1]['correct'], errs), (None, [], []))   # chưa điền: check_bank báo
 
-    def test_lms_rows_correct_means_exactly_the_right_set_and_the_pick_is_stored(self):
-        rows, errors, stats = self.lms()
+    def test_read_questions_errors(self):
+        rows = [qrow(1, '0', 'C'), qrow(2, '1', 'G'), qrow(3, '1', 'A', domain='leadership'), qrow(4, '1', 'A', task='ZZ9'),
+                qrow(5, '1', 'A', ref='domain-people-Q9'), qrow(1, '1', 'A'), dict(qrow(6, '1', 'A'), q_no='x')]
+        _, errs = imp.read_questions(rows, 'domain-people', VALID)
+        msgs = ' | '.join(errs)
+        for needle in ('dòng 2: select_n "0"', 'dòng 3: correct_answer', 'dòng 4: domain "leadership"', 'dòng 5: mã task "ZZ9"',
+                       'dòng 6: question_ref phải là domain-people-Q5', 'dòng 7: câu 1 bị trùng', 'dòng 8: q_no "x"'):
+            self.assertIn(needle, msgs)
+
+    def test_check_bank_cross_checks_question_md_with_questions_csv(self):
+        mdq = imp.parse_question_file(QUESTION_MD)[0]
+
+        def errs(rows, n='3'):
+            qmeta = imp.read_questions(rows, 'domain-people', VALID)[0]
+            return ' | '.join(m for _, m in imp.check_bank({'set_id': 'domain-people', 'n_questions': n}, qmeta, mdq))
+        self.assertEqual(errs(QROWS), '')
+        self.assertIn('question.md có 3 câu nhưng sets.csv ghi 4', errs(QROWS, n='4'))
+        self.assertIn('questions.csv thiếu 1 câu có trong question.md (3)', errs(QROWS[:2]))
+        self.assertIn('questions.csv có 1 câu không có trong question.md (4)', errs(QROWS + [qrow(4, '1', 'A')]))
+        for row, needle in ((qrow(1, '', 'C'), 'câu 1: chưa điền select_n'),
+                            (qrow(1, '1', ''), 'câu 1: chưa điền correct_answer'),
+                            (qrow(1, '1', 'E'), 'câu 1: correct_answer E không có trong các lựa chọn'),   # câu 1 chỉ có A-D
+                            (qrow(1, '1', 'B;C'), 'câu 1: select_n là 1 nhưng correct_answer có 2 đáp án')):
+            self.assertIn(needle, errs([row] + QROWS[1:]))
+
+    def test_parse_answers_csv(self):
+        picks, errs = imp.parse_answers_csv('q_no,answer\n1,c\n2,"B, D"\n3,E;B\n')
+        self.assertEqual((picks, errs), ({1: ['C'], 2: ['B', 'D'], 3: ['B', 'E']}, []))
+        picks, errs = imp.parse_answers_csv('q_no,answer\n1,\nx,A\n2,Z\n2,A\n2,B\n')
+        self.assertEqual(picks, {2: ['A']})
+        self.assertEqual([line for line, _ in errs], [2, 3, 4, 6])               # chưa điền, q_no sai, chữ sai, lặp
+        self.assertIn('bị lặp', errs[-1][1])
+        self.assertIn('q_no,answer', imp.parse_answers_csv('qno,ans\n1,A\n')[1][0][1])
+
+    def rows_for(self, picks=None, n=3, round_no=1, tag_map=None, qrows=None):
+        s = {'set_id': 'domain-people', 'n_questions': str(n), 'source': 'lms'}
+        mdq = imp.parse_question_file(QUESTION_MD)[0]
+        qmeta = imp.read_questions(qrows or QROWS, 'domain-people', VALID)[0]
+        return imp.answer_rows(s, qmeta, mdq, PICKS if picks is None else picks, tag_map or {},
+                               {'date': date(2026, 11, 10), 'round': round_no, 'task_domain': TASK_DOMAIN}, FIELDS)
+
+    def test_answer_rows_correct_means_exactly_the_right_set_and_the_pick_is_stored(self):
+        rows, errors, stats = self.rows_for()
         self.assertEqual(errors, [])
-        self.assertEqual([r['correct'] for r in rows], [1, 0, 0])               # Q2: chon thieu (E thay vi B,D) cung la sai
+        self.assertEqual([r['correct'] for r in rows], [1, 0, 0])               # Q2: chọn E thay vì B, D là sai
         self.assertEqual([r['answer'] for r in rows], ['C', 'E', 'A;C'])
-        self.assertEqual([r['item_type'] for r in rows], ['mcq', 'multi', 'multi'])    # theo Select, khong doan tu dap an
+        self.assertEqual([r['item_type'] for r in rows], ['mcq', 'multi', 'multi'])    # theo select_n, không đoán từ đáp án
         self.assertEqual([r['question_ref'] for r in rows], ['domain-people-Q1', 'domain-people-Q2', 'domain-people-Q3'])
-        self.assertEqual({(r['round'], r['first_attempt'], r['session_id'], r['domain'], r['source'], r['set_type'])
-                          for r in rows}, {(1, 1, 'domain-people-r1', 'people', 'lms', 'practice')})
+        self.assertEqual({(r['round'], r['first_attempt'], r['session_id'], r['date']) for r in rows},
+                         {(1, 1, 'domain-people-r1', '2026-11-10')})
         self.assertEqual(stats['wrong'], 2)
+        rows = self.rows_for(picks={1: ['C'], 2: ['B'], 3: ['B', 'E']})[0]
+        self.assertEqual([r['correct'] for r in rows], [1, 0, 1])               # Q2 chọn thiếu (chỉ B) là sai
 
-    def test_lms_rows_later_round_is_a_review_and_not_a_first_attempt(self):
-        rows, errors, _ = self.lms(round_no=2)
-        self.assertEqual({(r['round'], r['first_attempt'], r['session_id'], r['set_type']) for r in rows},
-                         {(2, 0, 'domain-people-r2', 'review')})
+    def test_answer_rows_later_round_is_a_review_and_not_a_first_attempt(self):
+        rows, errors, _ = self.rows_for(round_no=2)
+        self.assertEqual({(r['round'], r['first_attempt'], r['session_id']) for r in rows}, {(2, 0, 'domain-people-r2')})
 
-    def test_lms_rows_take_task_from_first_mapped_tag(self):
-        rows, errors, stats = self.lms({'stakeholder': 'PE4', 'risk_register_prompt_lists': 'BE5'})
-        self.assertEqual([r['task_code'] for r in rows], ['BE5', '', ''])         # Q1: tag dau co anh xa -> BE5
-        self.assertEqual(rows[0]['domain'], 'be')                                  # domain theo task, khong theo de
-        self.assertEqual((stats['with_task'], stats['tags_without_map']), (1, 1))  # Q2 co tag nhung chua anh xa
+    def test_answer_rows_take_task_from_first_mapped_tag(self):
+        rows, errors, stats = self.rows_for(tag_map={'stakeholder': 'PE4', 'risk_register_prompt_lists': 'BE5'})
+        self.assertEqual(errors, [])
+        self.assertEqual((stats['with_task'], stats['tags_without_map']), (1, 1))  # Q1: tag đầu có ánh xạ; Q2 có tag chưa ánh xạ
+        # câu chưa có domain trong questions.csv: domain theo task của tag (DATABASE.md mục 4.15), không có thì báo lỗi
+        no_dom = [qrow(1, '1', 'C', 'Stakeholder (Bên liên quan)', domain='')] + QROWS[1:]
+        self.assertEqual(self.rows_for(qrows=no_dom, tag_map={'stakeholder': 'PE4'})[1], [])
+        errors = self.rows_for(qrows=no_dom)[1]
+        self.assertEqual(errors[0][0], 1)
+        self.assertIn('chưa có domain hoặc task_code', errors[0][1])
 
-    def test_lms_rows_errors(self):
-        rows, errors, _ = self.lms(n=5)
-        self.assertEqual({e[0] for e in errors}, {4, 5})
-        rows, errors, _ = self.lms(n=2)
+    def test_answer_rows_errors(self):
+        rows, errors, _ = self.rows_for(n=5)
+        self.assertEqual({e[0] for e in errors}, {4, 5})                         # sets.csv ghi 5 câu nhưng đề chỉ có 3
+        rows, errors, _ = self.rows_for(n=2)
         self.assertIn('ngoài khoảng', errors[0][1])
-        rows, errors, _ = self.lms(dom='mixed')
-        self.assertIn('domain_focus', errors[0][1])
+        rows, errors, _ = self.rows_for(picks={1: ['C'], 2: ['B', 'D']})
+        self.assertEqual(errors, [(3, 'câu 3 không có đáp án đã chọn trong file đáp án')])
+        rows, errors, _ = self.rows_for(qrows=[qrow(1, '', '')] + QROWS[1:])
+        self.assertIn('chưa điền select_n hoặc correct_answer', errors[0][1])
 
-    def test_lms_rows_cross_check_answers_against_the_question_file(self):
-        for old, new, needle in (('- My Answer: C\n', '- My Answer: E\n', 'không có trong các lựa chọn'),   # Q1 chi co A-D
-                                 ('- Correct Answer: C\n', '- Correct Answer: C, D\n', 'yêu cầu chọn 1'),
-                                 ('- Correct Answer: B & D\n', '- Correct Answer: B\n', 'yêu cầu chọn 2'),
-                                 ('- My Answer: C\n', '- My Answer: A, C\n', 'chỉ cho chọn 1')):
-            rows, errors, _ = self.lms(answers=ANSWER_MD.replace(old, new, 1))
-            self.assertIn(needle, errors[0][1], (old, new))
-            self.assertEqual(len(rows), 2)                                         # cau loi bi bo, cau khac van duoc dung
-
-    def test_key_conflicts_between_rounds(self):
-        a1 = imp.parse_answer_file(ANSWER_MD)[1]
-        a2 = imp.parse_answer_file(ANSWER_MD.replace('Round: 1', 'Round: 2').replace('Answer: B, E', 'Answer: B, D'))[1]
-        self.assertEqual(imp.key_conflicts({1: a1, 2: a2}), [(3, 1, ['B', 'E'], 2, ['B', 'D'])])
-        self.assertEqual(imp.key_conflicts({1: a1, 2: a1}), [])
-        self.assertEqual(imp.key_conflicts({1: a1}), [])
-
-    def test_answer_template_prefills_keys_and_leaves_my_answer_blank(self):
-        keys = dict((q, a['correct']) for q, a in imp.parse_answer_file(ANSWER_MD)[1].items())
-        text = imp.answer_template('LMS Domain People', 'domain-people', 2, '2026-12-05', 3, keys)
-        head, ans, errs = imp.parse_answer_file(text)
-        self.assertEqual(head, {'set': 'domain-people', 'round': 2, 'date': '2026-12-05', 'minutes': None})
-        self.assertEqual(ans, {})
-        self.assertEqual([m for _, m in errs], ['câu %d: chưa điền My Answer' % q for q in (1, 2, 3)])
-        self.assertIn('- Correct Answer: B, D\n- My Answer:\n', text)
-        self.assertNotIn(' \n', text)                                              # khong co khoang trang cuoi dong
-        blank = imp.parse_answer_file(imp.answer_template('T', 'domain-people', 1, '2026-12-05', 2, {}))[2]
-        self.assertEqual(len(blank), 4)                                            # moi cau thieu ca Correct lan My Answer
+    def test_answer_rows_cross_check_picks_against_the_question_file(self):
+        for pick, needle in ((['E'], 'không có trong các lựa chọn'),             # câu 1 chỉ có A-D
+                             (['A', 'C'], 'chỉ cho chọn 1')):
+            picks = dict(PICKS)
+            picks[1] = pick
+            rows, errors, _ = self.rows_for(picks=picks)
+            self.assertIn(needle, errors[0][1], pick)
+            self.assertEqual(len(rows), 2)                                       # câu lỗi bị bỏ, câu khác vẫn được dựng
 
 
 # ------------------------------------------------------------------------- CLI
@@ -564,7 +561,7 @@ class ImportCsvTests(ImportCliCase):
     def test_argument_errors(self):
         code, out, err = self.run_cli('import')
         self.assertEqual(code, 1)
-        self.assertIn('--lms', err)
+        self.assertIn('--set', err)                       # DATABASE.md #36: `import --lms` đổi thành `--set`
         path = self.write_csv('sh.csv', CSV_OK)
         code, out, err = self.run_cli('import', path)
         self.assertIn('--source', err)
@@ -635,21 +632,22 @@ class ImportCsvTests(ImportCliCase):
             self.assertIn('chỉ có domain', f.read())
 
 
-class ImportLmsTests(ImportCliCase):
+class ImportSetTests(ImportCliCase):
+    """`import --set <bài test>` (DATABASE.md #36, thay cho `import --lms`) và `sets check`: đáp án đúng, số đáp án
+    phải chọn, tag và domain lấy từ questions.csv; đáp án đã chọn từ file tạm question-bank/<bài test>/answer-v<lượt>.md."""
     N = 12
 
     def setUp(self):
-        super(ImportLmsTests, self).setUp()
+        super(ImportSetTests, self).setUp()
         self.base = os.path.join(self.tmp, 'question-bank', 'domain-people')
         os.makedirs(self.base)
-        q = ['# LMS', '', '- Set: domain-people']
+        q = ['# LMS']
         for i in range(1, self.N + 1):
-            tag = '`Stakeholder (Bên liên quan)`' if i <= 6 else '`Risk Register & Prompt Lists`'
-            q += ['', '## Question %d' % i, '', '- Tags: %s' % tag, '- Select: %d' % (2 if i == 2 else 1), '', 'Text %d' % i,
-                  '', '- A. one', '- B. two', '- C. three', '- D. four']
+            q += ['', '## Question %d' % i, '', 'Text %d' % i, '', '- A. one', '- B. two', '- C. three', '- D. four']
         self.write_file('question.md', '\n'.join(q) + '\n')
-        self.write_answer(1)
         self.assertEqual(self.run_cli('sets', 'scan')[0], 0)
+        self.fill_questions()
+        self.write_sheet(1)
 
     def write_file(self, name, text):
         with open(os.path.join(self.base, name), 'w', encoding='utf-8') as f:
@@ -661,152 +659,170 @@ class ImportLmsTests(ImportCliCase):
 
     @staticmethod
     def key(i):
-        return 'B, D' if i == 2 else 'A'
+        return 'B;D' if i == 2 else 'A'
 
-    def write_answer(self, round_no, mine=None, date='2026-12-01', minutes=None, keys=None, extra=''):
-        """Ghi answer-v<round>.md. Mac dinh dung het; rieng luot 1 cac cau 4, 8, 12 chon C (sai). mine: {so_cau: 'X'} ghi de."""
-        lines = ['# Answers', '', '- Set: domain-people', '- Round: %d' % round_no, '- Date: %s' % date]
-        if minutes:
-            lines.append('- Minutes: %d' % minutes)
+    def fill_questions(self, over=None):
+        """Điền questions.csv: câu 2 chọn 2 (B;D), các câu khác chọn 1 (A); domain people; tag Stakeholder cho câu 1-6,
+        Risk cho câu 7-12. over: {số câu: {trường: giá trị}} ghi đè."""
+        rows = self.rows('questions')
+        for r in rows:
+            i = int(r['q_no'])
+            r.update({'select_n': '2' if i == 2 else '1', 'correct_answer': self.key(i), 'domain': 'people',
+                      'tags': 'Stakeholder (Bên liên quan)' if i <= 6 else 'Risk Register & Prompt Lists'})
+            r.update((over or {}).get(i, {}))
+        with open(self.path('questions.csv'), 'w', encoding='utf-8-sig', newline='') as f:
+            w = csv.DictWriter(f, fieldnames=pmp.SCHEMAS['questions'], lineterminator='\n')
+            w.writeheader()
+            w.writerows(rows)
+
+    def sheet(self, round_no):
+        return os.path.join(self.base, 'answer-v%d.md' % round_no)
+
+    def write_sheet(self, round_no, mine=None, extra=''):
+        """Ghi file tạm answer-v<lượt>.md. Mặc định đúng hết; riêng lượt 1 các câu 4, 8, 12 chọn C (sai).
+        mine: {số câu: 'X'} ghi đè ('' = chưa điền, None = bỏ hẳn câu đó khỏi file)."""
+        parts = []
         for i in range(1, self.N + 1):
-            key = (keys or {}).get(i, self.key(i))
-            if mine is not None and i in mine:
-                m = mine[i]
-            else:
-                m = 'C' if round_no == 1 and i % 4 == 0 else key
-            lines += ['', '## Question %d' % i, '', '- Correct Answer: %s' % key, '- My Answer: %s' % m]
-            if m != key:
-                lines += ['', 'Giải thích...']
-        self.write_file('answer-v%d.md' % round_no, '\n'.join(lines) + '\n' + extra)
+            m = (mine or {}).get(i, 'C' if round_no == 1 and i % 4 == 0 else self.key(i))
+            if m is not None:
+                parts.append('## Question %d\n\n- My Answer: %s\n' % (i, m))
+        self.write_file('answer-v%d.md' % round_no, '\n'.join(parts) + extra)
 
-    def lms(self, *extra):
-        return self.run_cli('import', '--lms', 'domain-people', *extra)
+    def imp_set(self, *extra):
+        return self.run_cli('import', '--set', 'domain-people', *extra)
 
     def no_data_written(self):
         for name in ('attempts.csv', 'review_sessions.csv', 'review_schedule.csv'):
             self.assertFalse(os.path.exists(self.path(name)), name)
 
     def test_imports_first_round_with_answers_session_and_schedule(self):
-        self.write_answer(1, minutes=95)
-        code, out, err = self.lms()
+        code, out, err = self.imp_set('--date', '2026-12-01')
         self.assertEqual(code, 0, err)
         rows = self.attempts()
         self.assertEqual(len(rows), 12)
         self.assertEqual([r['question_ref'] for r in rows if r['correct'] == '0'],
                          ['domain-people-Q4', 'domain-people-Q8', 'domain-people-Q12'])
-        self.assertEqual({(r['source'], r['round'], r['first_attempt'], r['domain'], r['session_id'], r['set_type'], r['date'])
-                          for r in rows}, {('lms', '1', '1', 'people', 'domain-people-r1', 'practice', '2026-12-01')})
-        self.assertEqual([rows[i]['answer'] for i in (0, 1, 3)], ['A', 'B;D', 'C'])     # dap an da chon duoc luu
-        self.assertEqual(rows[1]['item_type'], 'multi')
+        self.assertEqual({(r['round'], r['first_attempt'], r['session_id'], r['date']) for r in rows},
+                         {('1', '1', 'domain-people-r1', '2026-12-01')})
+        self.assertEqual([rows[i]['answer'] for i in (0, 1, 3)], ['A', 'B;D', 'C'])     # đáp án đã chọn được lưu
+        self.assertEqual(rows[1]['item_type'], 'multi')                                # theo select_n của questions.csv
+        with open(self.path('attempts'), encoding='utf-8-sig') as f:
+            self.assertEqual(f.readline().strip(), ','.join(FIELDS))                   # domain, task nằm ở questions.csv
         s = self.rows('review_sessions')[0]
-        self.assertEqual((s['session_id'], s['n_questions'], s['n_correct'], s['date'], s['minutes']),
-                         ('domain-people-r1', '12', '9', '2026-12-01', '95'))
+        self.assertEqual((s['session_id'], s['n_questions'], s['n_correct'], s['date'], s['scope']),
+                         ('domain-people-r1', '12', '9', '2026-12-01', 'full'))
         self.assertEqual(len(self.rows('review_schedule')), 1)
         self.assertIn('9 đúng, 3 sai trên 12 câu', out)
+        self.assertFalse(os.path.exists(self.sheet(1)))                                # file tạm đã chuyển vào data/backup/
 
-    def test_header_date_can_be_overridden_and_a_future_date_is_refused(self):
-        self.write_answer(1, date='2027-01-01')
-        code, out, err = self.lms()
+    def test_date_defaults_to_today_and_a_future_date_is_refused(self):
+        code, out, err = self.imp_set('--date', '2027-01-01')
         self.assertEqual(code, 1)
         self.assertIn('tương lai', err)
         self.no_data_written()
-        code, out, err = self.lms('--date', '2026-12-02')
+        code, out, err = self.imp_set()
         self.assertEqual(code, 0, err)
-        self.assertIn('dùng --date', out)
-        self.assertEqual({r['date'] for r in self.attempts()}, {'2026-12-02'})
+        self.assertEqual({r['date'] for r in self.attempts()}, {TODAY})
+        self.assertEqual(self.rows('review_sessions')[0]['date'], TODAY)
 
     def test_same_round_is_not_imported_twice_and_rounds_cannot_be_skipped(self):
-        self.assertEqual(self.lms()[0], 0)
-        code, out, err = self.lms()                                   # luot ke tiep la 2 nhung chua co answer-v2.md
+        self.assertEqual(self.imp_set('--date', '2026-12-01')[0], 0)
+        code, out, err = self.imp_set()                               # lượt kế tiếp là 2 nhưng chưa có answer-v2.md
         self.assertEqual(code, 1)
         self.assertIn('answer-v2.md', err)
         self.assertIn('--answer-template', err)
-        code, out, err = self.lms('--round', '1')
+        code, out, err = self.imp_set('--round', '1')
         self.assertEqual(code, 1)
         self.assertIn('đã có 12 dòng của lượt 1', err)
-        code, out, err = self.lms('--round', '3')
+        code, out, err = self.imp_set('--round', '3')
         self.assertEqual(code, 1)
         self.assertIn('nhảy cóc', err)
         self.assertEqual(len(self.attempts()), 12)
 
     def test_uses_existing_session_when_consistent(self):
         self.run_cli('review', '--set', 'domain-people', '--correct', '9', '--n', '12', '--date', '2026-12-01', '--force')
-        code, out, err = self.lms()
+        code, out, err = self.imp_set('--date', '2026-12-01')
         self.assertEqual(code, 0, err)
-        self.assertEqual(len(self.rows('review_sessions')), 1)        # khong tao session thu hai
+        self.assertEqual(len(self.rows('review_sessions')), 1)        # không tạo session thứ hai
         self.assertNotIn('đã ghi ngày', out)
 
     def test_existing_session_with_another_date_only_warns(self):
         self.run_cli('review', '--set', 'domain-people', '--correct', '9', '--n', '12', '--date', '2026-12-02', '--force')
-        code, out, err = self.lms()
+        code, out, err = self.imp_set('--date', '2026-12-01')
         self.assertEqual(code, 0, err)
         self.assertIn('đã ghi ngày 02/12/2026', out)
         self.assertEqual({r['date'] for r in self.attempts()}, {'2026-12-01'})
 
     def test_inconsistent_existing_session_is_refused_unless_forced(self):
         self.run_cli('review', '--set', 'domain-people', '--correct', '7', '--n', '12', '--date', '2026-12-01', '--force')
-        code, out, err = self.lms()
+        code, out, err = self.imp_set('--date', '2026-12-01')
         self.assertEqual(code, 1)
         self.assertIn('7/12', err)
         self.assertFalse(os.path.exists(self.path('attempts.csv')))
-        self.assertEqual(self.lms('--force')[0], 0)
+        self.assertEqual(self.imp_set('--date', '2026-12-01', '--force')[0], 0)
 
     def test_dry_run_writes_nothing(self):
-        code, out, err = self.lms('--dry-run')
+        code, out, err = self.imp_set('--dry-run')
         self.assertEqual(code, 0, err)
         self.assertIn('[dry-run]', out)
         self.no_data_written()
+        self.assertTrue(os.path.isfile(self.sheet(1)))
 
     def test_unknown_set_and_missing_files(self):
-        code, out, err = self.run_cli('import', '--lms', 'nope')
+        code, out, err = self.run_cli('import', '--set', 'nope')
         self.assertEqual(code, 1)
         self.assertIn('sets scan', err)
-        os.remove(os.path.join(self.base, 'answer-v1.md'))
-        code, out, err = self.lms()
+        os.remove(self.sheet(1))
+        code, out, err = self.imp_set()
         self.assertEqual(code, 1)
         self.assertIn('--answer-template', err)
         os.remove(os.path.join(self.base, 'question.md'))
-        code, out, err = self.lms()
+        code, out, err = self.imp_set()
         self.assertEqual(code, 1)
         self.assertIn('file đề', err)
 
     def test_answer_file_problems_are_reported_and_nothing_is_written(self):
-        base = self.read_file('answer-v1.md')
         cases = [
-            (lambda: self.write_answer(1, mine={3: ''}), 'chưa điền My Answer'),
-            (lambda: self.write_answer(1, mine={5: 'E'}), 'không có trong các lựa chọn'),
-            (lambda: self.write_file('answer-v1.md', base.replace('Set: domain-people', 'Set: lms-process')), 'lms-process'),
-            (lambda: self.write_file('answer-v1.md', base.replace('Round: 1', 'Round: 2')), 'Round: 2'),
-            (lambda: self.write_answer(1, extra='\n## Question 13\n\n- Correct Answer: A\n- My Answer: A\n'), 'ngoài khoảng'),
-            (lambda: self.write_file('answer-v1.md', base.split('## Question 12')[0]), 'câu 12'),
+            ({3: ''}, '', 'câu 3: chưa điền đáp án'),
+            ({5: 'E'}, '', 'không có trong các lựa chọn'),
+            ({1: 'A, B'}, '', 'chỉ cho chọn 1'),
+            ({12: None}, '', 'câu 12'),
+            (None, '\n## Question 13\n\n- My Answer: A\n', 'ngoài khoảng'),
         ]
-        for setup, needle in cases:
-            setup()
-            code, out, err = self.lms()
+        for mine, extra, needle in cases:
+            self.write_sheet(1, mine=mine, extra=extra)
+            code, out, err = self.imp_set()
             self.assertEqual(code, 1, needle)
             self.assertIn(needle, err)
             self.assertIn('answer-v1.md', err)
             self.no_data_written()
+            self.assertTrue(os.path.isfile(self.sheet(1)))                # file tạm giữ nguyên để sửa
 
-    def test_question_file_problems_stop_the_import(self):
+    def test_question_bank_problems_stop_the_import(self):
         text = self.read_file('question.md')
-        self.write_file('question.md', text.replace('- Select: 1\n', '', 1))
-        code, out, err = self.lms()
+        self.write_file('question.md', text.replace('Text 3\n', '- Select: 1\n\nText 3\n', 1))
+        code, out, err = self.imp_set()
         self.assertEqual(code, 1)
-        self.assertIn('question.md', err)
-        self.assertIn('Select', err)
+        self.assertIn('question-bank/domain-people/question.md', err)
+        self.assertIn('dòng "Select" là metadata', err)
+        self.no_data_written()
+        self.write_file('question.md', text)
+        self.fill_questions({3: {'select_n': ''}})
+        code, out, err = self.imp_set()
+        self.assertEqual(code, 1)
+        self.assertIn('câu 3: chưa điền select_n trong questions.csv', err)
         self.no_data_written()
 
     def test_tag_template_then_update_tasks(self):
-        code, out, err = self.lms('--tag-template')
+        code, out, err = self.imp_set('--tag-template')
         self.assertEqual(code, 0, err)
         tags = self.rows('tag_map')
         self.assertEqual(sorted(t['tag'] for t in tags), ['Risk Register & Prompt Lists', 'Stakeholder (Bên liên quan)'])
         self.assertTrue(all(t['task_code'] == '' for t in tags))
-        self.lms()
-        self.assertEqual({r['task_code'] for r in self.attempts()}, {''})
-        code, out, err = self.lms('--update-tasks')
-        self.assertEqual(code, 1)                          # chua dien task nao
+        self.assertEqual(self.imp_set('--date', '2026-12-01')[0], 0)
+        self.assertEqual({r['task_code'] for r in self.rows('questions')}, {''})
+        code, out, err = self.imp_set('--update-tasks')
+        self.assertEqual(code, 1)                          # chưa điền task nào
         self.assertIn('task_code', err)
         for t in tags:
             t['task_code'] = 'PE4' if t['tag'].startswith('Stakeholder') else 'BE5'
@@ -814,97 +830,83 @@ class ImportLmsTests(ImportCliCase):
             w = csv.DictWriter(f, fieldnames=['tag', 'task_code'], lineterminator='\n')
             w.writeheader()
             w.writerows(tags)
-        code, out, err = self.lms('--update-tasks')
+        code, out, err = self.imp_set('--update-tasks')
         self.assertEqual(code, 0, err)
         self.assertIn('12 câu', out)
-        rows = self.attempts()
-        self.assertEqual([(r['task_code'], r['domain']) for r in rows[:1] + rows[-1:]], [('PE4', 'people'), ('BE5', 'be')])
-        self.assertEqual(rows[1]['answer'], 'B;D')           # gan task khong lam mat dap an da luu
-        self.assertTrue(os.path.exists(os.path.join(self.tmp, 'data', 'backup', TODAY, 'attempts.csv')))
-        self.assertIn('Không có câu nào cần cập nhật', self.lms('--update-tasks')[1])
+        qs = dict((r['q_no'], r) for r in self.rows('questions'))           # task của câu nằm ở questions.csv
+        self.assertEqual([(qs[q]['task_code'], qs[q]['domain']) for q in ('1', '12')], [('PE4', 'people'), ('BE5', 'be')])
+        self.assertEqual(self.attempts()[1]['answer'], 'B;D')                # gán task không đụng attempts.csv
+        self.assertTrue(os.path.exists(os.path.join(self.tmp, 'data', 'backup', TODAY, 'questions.csv')))
+        self.assertIn('Không có câu nào cần cập nhật', self.imp_set('--update-tasks')[1])
 
     def test_tag_template_merges_and_keeps_existing_mapping(self):
-        self.lms('--tag-template')
+        self.imp_set('--tag-template')
         tags = self.rows('tag_map')
         tags[0]['task_code'] = 'PE4'
         with open(self.path('tag_map.csv'), 'w', encoding='utf-8-sig', newline='') as f:
             w = csv.DictWriter(f, fieldnames=['tag', 'task_code'], lineterminator='\n')
             w.writeheader()
             w.writerows(tags)
-        code, out, err = self.lms('--tag-template')
+        code, out, err = self.imp_set('--tag-template')
         self.assertIn('0 tag mới', out)
         self.assertEqual(self.rows('tag_map')[0]['task_code'], 'PE4')
 
-    def test_import_with_tag_map_present_sets_tasks_immediately(self):
+    def test_import_with_tag_map_present_feeds_tasks_to_the_heatmap(self):
+        """DATABASE.md mục 4.15: `task_code` lấy từ questions.task_code, nếu trống thì từ tag đầu tiên có trong tag_map.csv.
+
+        BUG CHỜ ANH QUYẾT (test này đang hỏng có chủ ý): `import --set` dùng tag_map để kiểm tra domain nhưng không ghi
+        task vào đâu (attempts.csv không còn cột task_code), còn `report` chỉ đọc questions.task_code. Kết quả: 6 câu
+        Stakeholder không vào heatmap PE4 cho tới khi anh chạy `--update-tasks`. Cách sửa (ghi task vào questions.csv khi
+        nhập, hay để report tự tra tag_map) là việc anh quyết; test chỉ kiểm tra kết quả nhìn thấy được ở heatmap."""
         with open(self.path('tag_map.csv'), 'w', encoding='utf-8-sig', newline='') as f:
             f.write('tag,task_code\nStakeholder (Bên liên quan),PE4\n')
-        self.lms()
-        rows = self.attempts()
-        self.assertEqual({r['task_code'] for r in rows[:6]}, {'PE4'})
-        self.assertEqual({r['task_code'] for r in rows[6:]}, {''})
+        self.assertEqual(self.imp_set('--date', '2026-12-01')[0], 0)
+        code, out, err = self.run_cli('report', '--json')
+        self.assertEqual(code, 0, err)
+        with open(os.path.join(self.tmp, 'out', 'report.json'), encoding='utf-8') as f:
+            heat = dict((t['task_code'], t) for t in json.load(f)['heatmap']['tasks'])
+        self.assertEqual((heat['PE4']['n_all'], heat['BE5']['n_all']), (6, 0))
 
     def test_invalid_tag_map_is_reported(self):
         with open(self.path('tag_map.csv'), 'w', encoding='utf-8-sig', newline='') as f:
             f.write('tag,task_code\nStakeholder (Bên liên quan),ZZ9\n')
-        code, out, err = self.lms()
+        code, out, err = self.imp_set()
         self.assertEqual(code, 1)
         self.assertIn('ZZ9', err)
 
-    # ---- luot 2 tro di
-    def test_template_for_a_new_set_leaves_the_key_blank(self):
-        os.remove(os.path.join(self.base, 'answer-v1.md'))
-        code, out, err = self.lms('--answer-template', '--date', '2026-12-01')
-        self.assertEqual(code, 0, err)
-        head, answers, errs = imp.parse_answer_file(self.read_file('answer-v1.md'))
-        self.assertEqual((head['round'], head['date'], answers), (1, '2026-12-01', {}))
-        self.assertIn('đáp án đúng đang để trống', ' '.join(m for _, m in errs))
-        self.assertIn('điền theo kết quả LMS', out)
-
+    # ---- lượt 2 trở đi
     def test_second_round_template_fill_import_and_comparison_with_round_one(self):
-        self.assertEqual(self.lms()[0], 0)
-        code, out, err = self.lms('--answer-template', '--date', '2026-12-05')
+        self.assertEqual(self.imp_set('--date', '2026-12-01')[0], 0)
+        code, out, err = self.imp_set('--answer-template', '--date', '2026-12-08')
         self.assertEqual(code, 0, err)
-        text = self.read_file('answer-v2.md')
-        self.assertIn('- Round: 2', text)
-        self.assertIn('- Date: 2026-12-05', text)
-        self.assertIn('- Correct Answer: B, D\n- My Answer:\n', text)             # dap an dung chep tu answer-v1.md
-        self.assertIn('Correct Answer chép từ answer-v1.md', out)
-        code, out, err = self.lms('--answer-template')                            # khong ghi de file da co
+        self.assertEqual(self.read_file('answer-v2.md').count('- My Answer: \n'), 12)  # mẫu lượt kế tiếp, chưa điền
+        code, out, err = self.imp_set('--answer-template')                            # không ghi đè file đã có
         self.assertEqual(code, 1)
         self.assertIn('không ghi đè', err)
-        code, out, err = self.lms()                                               # mau chua dien khong nhap duoc
+        code, out, err = self.imp_set()                                               # mẫu chưa điền không nhập được
         self.assertEqual(code, 1)
-        self.assertIn('chưa điền My Answer', err)
+        self.assertIn('chưa điền', err)
         self.assertEqual(len(self.attempts()), 12)
 
-        # Q4 sua dung (A); Q8 van sai va chon lai dung dap an sai cu (C); Q12 van sai nhung doi dap an sai (D)
-        self.write_answer(2, mine={4: 'A', 8: 'C', 12: 'D'}, date='2026-12-05', minutes=88)
-        code, out, err = self.lms()
+        # Q4 sửa đúng (A); Q8 vẫn sai và chọn lại đúng đáp án sai cũ (C); Q12 vẫn sai nhưng đổi đáp án sai (D)
+        self.write_sheet(2, mine={4: 'A', 8: 'C', 12: 'D'})
+        code, out, err = self.imp_set('--date', '2026-12-08')
         self.assertEqual(code, 0, err)
         r2 = [r for r in self.attempts() if r['round'] == '2']
         self.assertEqual(len(r2), 12)
-        self.assertEqual({(r['set_type'], r['first_attempt'], r['session_id'], r['date']) for r in r2},
-                         {('review', '0', 'domain-people-r2', '2026-12-05')})        # luot lam lai khong phai lan dau
+        self.assertEqual({(r['first_attempt'], r['session_id'], r['date']) for r in r2},
+                         {('0', 'domain-people-r2', '2026-12-08')})                   # lượt làm lại không phải lần đầu
         by = dict((r['question_ref'], r) for r in r2)
         self.assertEqual([(by['domain-people-Q%d' % q]['answer'], by['domain-people-Q%d' % q]['correct']) for q in (4, 8, 12)],
                          [('A', '1'), ('C', '0'), ('D', '0')])
         self.assertIn('So với lượt 1: sai→đúng 1 câu, đúng→sai 0 câu, vẫn sai 2 câu (chọn lại đúng đáp án sai cũ ở 1 câu).', out)
         sessions = dict((s['session_id'], s) for s in self.rows('review_sessions'))
-        self.assertEqual((sessions['domain-people-r2']['n_correct'], sessions['domain-people-r2']['minutes']), ('10', '88'))
+        self.assertEqual(sessions['domain-people-r2']['n_correct'], '10')
         sched = dict((int(r['round']), r) for r in self.rows('review_schedule'))
         self.assertEqual((sched[2]['status'], sched[2]['session_id'], sched[3]['status']), ('done', 'domain-people-r2', 'pending'))
         self.assertEqual(len(self.attempts()), 24)
-        # luot 1 van la nguon cua RI: chi dong first_attempt = 1 duoc tinh
+        # lượt 1 vẫn là nguồn của RI: chỉ dòng first_attempt = 1 được tính
         self.assertEqual(sum(1 for r in self.attempts() if r['first_attempt'] == '1'), 12)
-
-    def test_changed_key_between_rounds_is_refused_unless_forced(self):
-        self.lms()
-        self.write_answer(2, keys={1: 'B'}, mine={1: 'B'}, date='2026-12-05')
-        code, out, err = self.lms()
-        self.assertEqual(code, 1)
-        self.assertIn('câu 1 là A ở answer-v1.md nhưng B ở answer-v2.md', err)
-        self.assertEqual(len(self.attempts()), 12)
-        self.assertEqual(self.lms('--force')[0], 0)
 
     # ---- sets check
     def check(self):
@@ -913,37 +915,37 @@ class ImportLmsTests(ImportCliCase):
     def test_check_before_and_after_import(self):
         code, out, err = self.check()
         self.assertEqual(code, 0, err)
-        self.assertIn('question.md: 12 câu, đúng mẫu', out)
-        self.assertIn('lượt 1, 01/12/2026, 9/12 đúng; chưa nhập vào attempts.csv', out)
-        self.lms()
+        self.assertIn('question.md: 12 câu, khớp questions.csv', out)
+        self.assertIn('answer-v1.md: file đáp án tạm lượt 1, đã điền đủ', out)
+        self.imp_set('--date', '2026-12-01')
         code, out, err = self.check()
         self.assertEqual(code, 0, err)
-        self.assertIn('attempts.csv khớp 12 dòng', out)
+        self.assertIn('lượt 1: 9/12 đúng; attempts.csv khớp 12 dòng', out)
         self.assertIn('Không thấy vấn đề nào', out)
 
-    def test_check_detects_an_answer_file_edited_after_import(self):
-        self.lms()
-        self.write_answer(1, mine={1: 'B'})                           # sua Q1 trong file, attempts.csv van la A
+    def test_check_detects_a_key_edited_after_import(self):
+        """Đáp án đúng chỉ còn ở questions.csv (#34-#35), nên thay cho việc so `Correct Answer` giữa các file của từng lượt,
+        `sets check` phát hiện correct_answer bị sửa sau khi nhập (attempts.correct không còn khớp)."""
+        self.imp_set('--date', '2026-12-01')
+        self.fill_questions({1: {'correct_answer': 'B'}})
         code, out, err = self.check()
         self.assertEqual(code, 1)
-        self.assertIn('khác file ở 1/12 dòng', out)
+        self.assertIn('correct lệch đáp án đúng trong questions.csv ở 1/12 dòng', out)
 
-    def test_check_reports_format_errors_and_set_count_mismatch(self):
-        self.write_answer(1, mine={3: ''})
+    def test_check_reports_unfilled_sheet_format_errors_and_set_count_mismatch(self):
+        self.write_sheet(1, mine={3: ''})
+        code, out, err = self.check()
+        self.assertEqual(code, 0, err)                     # file tạm chưa điền xong chỉ được báo, không tính là lỗi
+        self.assertIn('answer-v1.md: file đáp án tạm lượt 1, còn 1 câu chưa điền', out)
+        text = self.read_file('question.md')
+        self.write_file('question.md', text.replace('Text 3\n', '- Tags: `x`\n\nText 3\n', 1))
         code, out, err = self.check()
         self.assertEqual(code, 1)
-        self.assertIn('chưa điền My Answer', err)
-        self.write_answer(1)
-        self.write_file('question.md', self.read_file('question.md').split('## Question 12')[0])
+        self.assertIn('dòng "Tags" là metadata', err)
+        self.write_file('question.md', text.split('## Question 12')[0])
         code, out, err = self.check()
         self.assertEqual(code, 1)
-        self.assertIn('có 11 câu nhưng sets.csv ghi 12', err)
-
-    def test_check_reports_key_changes_between_rounds(self):
-        self.write_answer(2, keys={1: 'B'}, mine={1: 'B'}, date='2026-12-05')
-        code, out, err = self.check()
-        self.assertEqual(code, 1)
-        self.assertIn('câu 1: đáp án đúng là A ở answer-v1.md nhưng B ở answer-v2.md', err)
+        self.assertIn('question.md có 11 câu nhưng sets.csv ghi 12', err)
 
     def test_check_without_sets(self):
         os.remove(self.path('sets.csv'))
@@ -952,26 +954,21 @@ class ImportLmsTests(ImportCliCase):
 
 class FileHygieneTests(unittest.TestCase):
     def test_real_question_bank_follows_the_documented_format(self):
-        """question.md va answer-v1.md that phai dung mau (mau CU truoc DATABASE.md muc 4.15; chua chuyen) va khop nhau tung cau."""
+        """question.md thật của mọi bài test phải đúng mẫu DATABASE.md mục 4.15: tên thư mục là tên bài test hợp lệ,
+        không có dòng metadata, câu liền từ 1, lựa chọn liên tiếp từ A. Chỉ đọc question-bank/, không đọc data/."""
         folder = os.path.join(ROOT, 'question-bank')
         seen = 0
         for d in sorted(os.listdir(folder)):
-            m = re.match(r'^(?:lms-)?domain-(.+)$', d)
-            if not m or not os.path.isdir(os.path.join(folder, d)):
+            qpath = os.path.join(folder, d, 'question.md')
+            if not os.path.isfile(qpath):
                 continue
-            sid = 'lms-' + m.group(1)
-            with io.open(os.path.join(folder, d, 'question.md'), encoding='utf-8') as f:
-                qhead, qs, qerrs = imp.parse_question_file(f.read())
-            with io.open(os.path.join(folder, d, 'answer-v1.md'), encoding='utf-8') as f:
-                ahead, an, aerrs = imp.parse_answer_file(f.read())
-            self.assertEqual((qerrs, aerrs), ([], []), d)
-            self.assertEqual((qhead['set'], ahead['set'], ahead['round']), (sid, sid, 1), d)
-            self.assertEqual((sorted(qs), sorted(an)), (list(range(1, 81)),) * 2, d)
-            rows, errors, _ = imp.lms_rows({'set_id': sid, 'n_questions': '80', 'domain_focus': 'people'}, qs, an, {},
-                                           {'date': date(2026, 11, 20), 'round': 1, 'task_domain': TASK_DOMAIN}, FIELDS)
-            self.assertEqual((errors, len(rows)), ([], 80), d)
+            self.assertEqual(pmp.p_set_id(None, d), d)
+            with io.open(qpath, encoding='utf-8') as f:
+                qs, errs = imp.parse_question_file(f.read())
+            self.assertEqual(errs, [], d)
+            self.assertEqual(sorted(qs), list(range(1, len(qs) + 1)), d)
             seen += 1
-        self.assertEqual(seen, 3)
+        self.assertGreaterEqual(seen, 3)
 
 
 if __name__ == '__main__':
