@@ -1123,6 +1123,24 @@ def round_change_summary(old_rows, new_rows, round_no):
             % (round_no - 1, learned, regressed, still, same_wrong))
 
 
+def assign_tasks_from_tag_map(ctx, imp, sid, tags, tag_map, qrows):
+    """Gan task cho cac cau cua bai test `sid` con trong task_code trong questions.csv: task cua tag dau tien co trong
+    tag_map.csv (DATABASE.md muc 4.15), domain theo domain cua task (hai cot luon khop nhau, muc 4.16).
+    Sua tai cho qrows (cac dong questions.csv), tra ve so cau da gan; khong ghi file."""
+    changed = 0
+    for r in qrows:
+        if r['set_id'] != sid or r['task_code']:
+            continue
+        for t in tags.get(int(r['q_no'] or 0), []):
+            code = tag_map.get(imp.tag_key(t))
+            if code:
+                r['task_code'] = code
+                r['domain'] = ctx.tasks[code]['domain']
+                changed += 1
+                break
+    return changed
+
+
 def import_set(ctx, ns, imp):
     sid = ns.set.strip().lower()
     sets = ctx.table('sets')
@@ -1164,18 +1182,8 @@ def import_set(ctx, ns, imp):
         if not tag_map:
             return fail(['%s chưa có tag nào được gán task; chạy `import --set %s --tag-template` rồi điền cột task_code.'
                          % (ctx.rel('tag_map'), sid)])
-        changed = 0
         qrows = ctx.table('questions')
-        for r in qrows:
-            if r['set_id'] != sid or r['task_code']:
-                continue
-            for t in tags.get(int(r['q_no'] or 0), []):
-                code = tag_map.get(imp.tag_key(t))
-                if code:
-                    r['task_code'] = code
-                    r['domain'] = ctx.tasks[code]['domain']
-                    changed += 1
-                    break
+        changed = assign_tasks_from_tag_map(ctx, imp, sid, tags, tag_map, qrows)
         if not changed:
             print('Không có câu nào cần cập nhật task.')
             return 0
@@ -1249,16 +1257,27 @@ def import_set(ctx, ns, imp):
         print(round_change_summary([r for r in mine if int(r['round'] or 1) == round_no - 1], out, round_no))
     if stats['tags_without_map']:
         print('%d câu có tag nhưng chưa gán task (dùng --tag-template rồi --update-tasks để gán sau).' % stats['tags_without_map'])
+    # task lay tu tag_map duoc ghi vao questions.csv ngay luc nhap (attempts.csv khong co cot task_code, report chi doc
+    # questions.csv), de heatmap va R2 tinh duoc cac cau nay ma khong phai chay --update-tasks
+    qrows = ctx.table('questions')
+    assigned = assign_tasks_from_tag_map(ctx, imp, sid, tags, tag_map, qrows) if tag_map else 0
     if sess is None:
         rc = record_set_round(ctx, s, sets, 'full', correct, n, d)
         if rc:
             return rc
     if ctx.dry_run:
         import_summary(ctx, out, stats, '[dry-run] Sẽ ghi')
+        if assigned:
+            print('[dry-run] Sẽ ghi task theo %s cho %d câu chưa có task_code vào %s.'
+                  % (ctx.rel('tag_map'), assigned, ctx.rel('questions')))
         return 0
     backup_file(ctx, ctx.path('attempts'))
     append_rows(ctx.path('attempts'), SCHEMAS['attempts'], out)
     import_summary(ctx, out, stats, 'Đã ghi')
+    if assigned:
+        rewrite_rows(ctx, ctx.path('questions'), SCHEMAS['questions'], qrows)
+        print('Đã ghi task theo %s cho %d câu chưa có task_code vào %s (có sao lưu).'
+              % (ctx.rel('tag_map'), assigned, ctx.rel('questions')))
     if is_sheet and os.path.normcase(apath) == os.path.normcase(default_sheet):
         # file tam chua "My Answer" (metadata): luu ban sao vao data/backup roi go khoi question-bank/
         folder = os.path.join(ctx.data, 'backup', ctx.today.isoformat())

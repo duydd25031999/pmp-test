@@ -851,21 +851,37 @@ class ImportSetTests(ImportCliCase):
         self.assertIn('0 tag mới', out)
         self.assertEqual(self.rows('tag_map')[0]['task_code'], 'PE4')
 
-    def test_import_with_tag_map_present_feeds_tasks_to_the_heatmap(self):
+    def test_import_with_tag_map_present_writes_tasks_to_questions_and_feeds_the_heatmap(self):
         """DATABASE.md mục 4.15: `task_code` lấy từ questions.task_code, nếu trống thì từ tag đầu tiên có trong tag_map.csv.
-
-        BUG CHỜ ANH QUYẾT (test này đang hỏng có chủ ý): `import --set` dùng tag_map để kiểm tra domain nhưng không ghi
-        task vào đâu (attempts.csv không còn cột task_code), còn `report` chỉ đọc questions.task_code. Kết quả: 6 câu
-        Stakeholder không vào heatmap PE4 cho tới khi anh chạy `--update-tasks`. Cách sửa (ghi task vào questions.csv khi
-        nhập, hay để report tự tra tag_map) là việc anh quyết; test chỉ kiểm tra kết quả nhìn thấy được ở heatmap."""
+        attempts.csv không có cột task_code và `report` chỉ đọc questions.csv, nên `import --set` ghi task (và domain của
+        task) vào questions.csv ngay lúc nhập (anh chọn 19/12/2026), không phải chờ `--update-tasks`. Câu đã có
+        task_code thì giữ nguyên."""
         with open(self.path('tag_map.csv'), 'w', encoding='utf-8-sig', newline='') as f:
             f.write('tag,task_code\nStakeholder (Bên liên quan),PE4\n')
-        self.assertEqual(self.imp_set('--date', '2026-12-01')[0], 0)
+        self.fill_questions({1: {'task_code': 'PE2'}})
+        before = self.rows('questions')
+        code, out, err = self.imp_set('--date', '2026-12-01', '--dry-run')
+        self.assertEqual(code, 0, err)
+        self.assertIn('[dry-run] Sẽ ghi task theo data/tag_map.csv cho 5 câu', out)
+        self.assertEqual(self.rows('questions'), before)                    # dry-run không ghi questions.csv
+        self.no_data_written()
+
+        code, out, err = self.imp_set('--date', '2026-12-01')
+        self.assertEqual(code, 0, err)
+        self.assertIn('Đã ghi task theo data/tag_map.csv cho 5 câu chưa có task_code', out)
+        qs = dict((int(r['q_no']), r) for r in self.rows('questions'))
+        self.assertEqual([(qs[q]['task_code'], qs[q]['domain']) for q in range(1, 13)],
+                         [('PE2', 'people')] + [('PE4', 'people')] * 5 + [('', 'people')] * 6)
+        self.assertTrue(os.path.exists(os.path.join(self.tmp, 'data', 'backup', TODAY, 'questions.csv')))
+        self.assertIn('6 câu có tag nhưng chưa gán task', out)               # tag Risk chưa có trong tag_map
+        self.assertEqual(self.run_cli('sets', 'check')[0], 0)                # questions.csv vẫn khớp attempts.csv
+
         code, out, err = self.run_cli('report', '--json')
         self.assertEqual(code, 0, err)
         with open(os.path.join(self.tmp, 'out', 'report.json'), encoding='utf-8') as f:
             heat = dict((t['task_code'], t) for t in json.load(f)['heatmap']['tasks'])
-        self.assertEqual((heat['PE4']['n_all'], heat['BE5']['n_all']), (6, 0))
+        self.assertEqual([heat[t]['n_all'] for t in ('PE2', 'PE4', 'BE5')], [1, 5, 0])
+        self.assertIn('Không có câu nào cần cập nhật', self.imp_set('--update-tasks')[1])
 
     def test_invalid_tag_map_is_reported(self):
         with open(self.path('tag_map.csv'), 'w', encoding='utf-8-sig', newline='') as f:
