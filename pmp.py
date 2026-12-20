@@ -21,6 +21,8 @@ Buoc 4: ON TAP NGAT QUANG (quy tac lap lich nam o pmp_sr.py).
     plan     --show N: xem N ngay toi va viec den han (chi doc)
     tags     on tap KIEN THUC theo tag (hop Leitner, logic o pmp_tags.py): list, due, learn, review, quiz, check
              -> data/tags.csv (danh muc), data/tag_reviews.csv (lich su on)
+    terms    on THUAT NGU PMP (logic o pmp_terms.py; tang trung gian cua 2 Skill pmp-terms-setup / pmp-terms-review):
+             add, due [--json], commit, list, edit, check -> data/terms.csv (tinh), data/term_reviews.csv (lich)
 
 Buoc 5: DASHBOARD (logic ve nam o pmp_dashboard.py).
 
@@ -60,6 +62,7 @@ if ROOT_DEFAULT not in sys.path:  # de `python -I pmp.py` van tim thay pmp_repor
 import pmp_report  # noqa: E402
 import pmp_sr  # noqa: E402
 import pmp_tags  # noqa: E402
+import pmp_terms  # noqa: E402
 
 # Thu tu cot theo DATABASE.md muc 4.
 SCHEMAS = {
@@ -79,6 +82,10 @@ SCHEMAS = {
     # ngay hoc lan 1 = `date` cua dong hoc lan 1
     'tags': ['tag_id', 'keyword', 'file', 'audio', 'qtags'],
     'tag_reviews': ['tag_id', 'learned', 'date', 'grade', 'next_date'],
+    # On thuat ngu PMP (DATABASE.md muc 4.20-4.21): terms = tu dien + ghi chu (tinh, anh sua tay thoai mai);
+    # term_reviews = MOT dong moi term (moc dang cho, lan on gan nhat, han ke tiep, ket qua tung lan), chi lenh `terms` ghi
+    'terms': ['term_id', 'term', 'vietnamese', 'context'],
+    'term_reviews': ['term_id', 'stage', 'last_reviewed_at', 'next_review_at', 'results'],
 }
 TABLE_FILES = {
     'attempts': 'attempts.csv',
@@ -92,6 +99,8 @@ TABLE_FILES = {
     'todo': 'todo.csv',
     'tags': 'tags.csv',
     'tag_reviews': 'tag_reviews.csv',
+    'terms': 'terms.csv',
+    'term_reviews': 'term_reviews.csv',
 }
 
 TRAP_CODES = pmp_report.TRAP_CODES  # R1-R5: nguyên nhân trả lời sai, lưu ở attempts.trap_type
@@ -1967,6 +1976,305 @@ def cmd_tags(ctx, ns):
     raise CliError('Lệnh con không hợp lệ: %s' % action)
 
 
+# ------------------------------------------------------------- terms (thuat ngu)
+# Tang trung gian giua AI (Skill pmp-terms-setup, pmp-terms-review) va data/terms.csv, data/term_reviews.csv:
+# AI khong doc/ghi hai file nay truc tiep, chi goi `python pmp.py terms ...`. Logic tinh o pmp_terms.py.
+def read_term_items(raw_path):
+    """Danh sach term tu file .json (list {term, vietnamese, context} hoac {"terms": [...]}), .csv (cot term,
+    vietnamese, context) hoac '-' (JSON tu stdin). Doc theo byte roi giai ma UTF-8 de giu dau tieng Viet tren Windows."""
+    if raw_path == '-':
+        data = sys.stdin.buffer.read() if hasattr(sys.stdin, 'buffer') else sys.stdin.read()
+        kind = 'json'
+    else:
+        if not os.path.exists(raw_path):
+            raise CliError('Không thấy file %s' % raw_path)
+        with open(raw_path, 'rb') as f:
+            data = f.read()
+        kind = 'csv' if raw_path.lower().endswith('.csv') else 'json'
+    text = data.decode('utf-8-sig') if isinstance(data, bytes) else data.lstrip('\ufeff')
+    if kind == 'csv':
+        reader = csv.DictReader(io.StringIO(text))
+        if 'term' not in [(h or '').strip() for h in (reader.fieldnames or [])]:
+            raise CliError('File CSV cần dòng tiêu đề có cột term (và tùy chọn vietnamese, context).')
+        items = []
+        for i, r in enumerate(reader, 2):
+            if None in r:
+                raise CliError('Dòng %d của file CSV có nhiều ô hơn tiêu đề (thiếu dấu "" quanh ô có dấu phẩy?).' % i)
+            items.append(dict((k.strip(), v) for k, v in r.items() if k and k.strip()))
+        return items
+    try:
+        obj = json.loads(text)
+    except ValueError as e:
+        raise CliError('JSON không hợp lệ: %s' % e)
+    if isinstance(obj, dict):
+        obj = obj['terms'] if 'terms' in obj else [obj]
+    if not isinstance(obj, list):
+        raise CliError('JSON phải là danh sách [{"term": ..., "vietnamese": ..., "context": ...}, ...].')
+    return obj
+
+
+def term_label(t):
+    return '%s — %s%s' % (t['term_id'], t['term'], ' (%s)' % t['vietnamese'] if t.get('vietnamese') else '')
+
+
+def term_results_text(results):
+    return 'đạt %d/%d lần' % (sum(results), len(results)) if results else ''
+
+
+def term_state_text(st, today):
+    if st['finished']:
+        text = 'hết lịch, đã ôn %d lần' % len(st['results'])
+    elif st['new']:
+        text = 'mốc 1 · chưa ôn lần nào'
+    elif st['due']:
+        text = 'mốc %d · %s' % (st['stage'], 'quá hạn %d ngày' % st['overdue_days'] if st['overdue_days']
+                                else 'đến hạn hôm nay')
+    else:
+        text = 'mốc %d · ôn %s' % (st['stage'], vn(st['next']))
+    res = term_results_text(st['results'])
+    return text + (' · ' + res if res else '')
+
+
+def term_pick(terms, ids):
+    if not ids:
+        raise CliError('Thiếu mã term. Ví dụ: python pmp.py terms commit servant-leadership --passed 1 '
+                       '(mã xem ở `terms due` hoặc `terms list`).')
+    out = []
+    for token in ids:
+        try:
+            t = pmp_terms.resolve_term(terms, token)
+        except ValueError as e:
+            raise CliError(str(e))
+        if t not in out:
+            out.append(t)
+    return out
+
+
+def rewrite_rows_daily_backup(ctx, path, fields, rows):
+    """Nhu rewrite_rows, nhung chi sao luu lan sua DAU TIEN trong ngay vao data/backup/<ngay>/ (mot phien on goi
+    `terms commit` nhieu lan; ban dau ngay la du de khoi phuc, git giu cac ngay truoc)."""
+    folder = os.path.join(ctx.data, 'backup', ctx.today.isoformat())
+    target = os.path.join(folder, os.path.basename(path))
+    if os.path.exists(path) and not os.path.exists(target):
+        os.makedirs(folder, exist_ok=True)
+        shutil.copy2(path, target)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8-sig', newline='') as f:
+        w = csv.writer(f, lineterminator='\n')
+        w.writerow(fields)
+        for r in rows:
+            w.writerow(['' if r.get(k) is None else r.get(k) for k in fields])
+    os.replace(tmp, path)
+
+
+def terms_add(ctx, ns, terms):
+    if ns.ids:
+        raise CliError('`terms add` không nhận mã term; dùng --term "..." (một term) hoặc --file FILE (nhiều term).')
+    if ns.file and ns.term:
+        raise CliError('Chọn một trong hai: --file hoặc --term.')
+    if ns.file:
+        items = read_term_items(ns.file)
+    elif ns.term:
+        items = [{'term': ns.term, 'vietnamese': ns.vi or '', 'context': ns.context or ''}]
+    else:
+        raise CliError('Thiếu term. Ví dụ: python pmp.py terms add --term "Servant leadership" --vi "Lãnh đạo phục vụ" '
+                       '--context "..."; nhiều term: --file terms.json (hoặc --file - để đọc JSON từ stdin).')
+    if not items:
+        raise CliError('Không có term nào trong dữ liệu nhập.')
+    d = tags_date(ctx, ns.date)
+    new_terms, new_reviews, skipped, errors = pmp_terms.plan_add(terms, items, d)
+    if errors:
+        raise CliError('Không ghi gì vì có %d lỗi:\n  %s' % (len(errors), '\n  '.join(errors[:25])))
+    if new_terms and not ctx.dry_run:
+        append_rows(ctx.path('terms'), SCHEMAS['terms'], new_terms)
+        append_rows(ctx.path('term_reviews'), SCHEMAS['term_reviews'], new_reviews)
+    if new_terms:
+        print('%s %d term vào %s (mốc 1, đến hạn ôn từ %s):' % (
+            '[dry-run] Sẽ thêm' if ctx.dry_run else 'Đã thêm', len(new_terms), ctx.rel('terms'), vn(d)))
+        for t in new_terms:
+            print('  + %s%s' % (term_label(t), '' if t['context'] else '   [chưa có context]'))
+    else:
+        print('Không có term mới nào để thêm.')
+    if skipped:
+        print('Bỏ qua %d term đã có (không phân biệt hoa thường):' % len(skipped))
+        for term, tid in skipped:
+            print('  = "%s" (đã có: %s)' % (term, tid))
+    return 0
+
+
+def terms_due(ctx, ns, terms, reviews, gaps, session_max):
+    limit = ns.limit if ns.limit and ns.limit > 0 else session_max
+    items, bad = pmp_terms.due_terms(terms, reviews, ctx.today, gaps)
+    shown = items[:limit]
+    if ns.json:
+        iso = lambda d: d.isoformat() if d else None
+        print(json.dumps({
+            'date': ctx.today.isoformat(), 'total_terms': len(terms), 'due_total': len(items), 'limit': limit,
+            'hidden': max(0, len(items) - limit),
+            'terms': [{'term_id': t['term_id'], 'term': t['term'], 'vietnamese': t['vietnamese'],
+                       'context': t['context'], 'stage': st['stage'], 'last_reviewed_at': iso(st['last']),
+                       'next_review_at': iso(st['next']), 'overdue_days': st['overdue_days'],
+                       'results': st['results']} for t, st in shown],
+            'bad_rows': [{'term_id': tid, 'error': err} for tid, err in bad]}, ensure_ascii=False, indent=1))
+        return 0
+    for tid, err in bad:
+        warn('%s: dòng term_reviews.csv sai mẫu (%s), bỏ qua; chạy `python pmp.py terms check`.' % (tid, err))
+    if not terms:
+        print('Chưa có term nào. Thêm bằng: python pmp.py terms add --term "..." --vi "..." --context "..."')
+        return 0
+    overdue = sum(1 for _, st in items if st['overdue_days'])
+    print('Hôm nay %s · %d term · %d đến hạn ôn (%d quá hạn)' % (vn(ctx.today), len(terms), len(items), overdue))
+    if not items:
+        print('Không có term nào đến hạn hôm nay.')
+        return 0
+    print('Phiên này (tối đa %d, quá hạn lâu nhất trước):' % limit)
+    for i, (t, st) in enumerate(shown, 1):
+        print('  %2d. %s   [%s]' % (i, term_label(t), term_state_text(st, ctx.today)))
+        if t['context']:
+            ctx_line = one_line(t['context'])
+            print('      context: %s' % (ctx_line if len(ctx_line) <= 160 else ctx_line[:157] + '…'))
+    if len(items) > limit:
+        print('  … còn %d term đến hạn để phiên sau (--limit N để xem thêm).' % (len(items) - limit))
+    print('Ghi kết quả từng term sau khi anh xác nhận: python pmp.py terms commit <mã> --passed 1|0')
+    return 0
+
+
+def terms_list(ctx, terms, reviews, gaps):
+    by_id = dict((r['term_id'], r) for r in reviews)
+    counts = {'new': 0, 'due': 0, 'finished': 0}
+    lines = []
+    for t in terms:
+        try:
+            st = pmp_terms.term_status(by_id.get(t['term_id']), ctx.today, gaps)
+        except ValueError as e:
+            lines.append('  %s   [lỗi dữ liệu: %s]' % (term_label(t), e))
+            continue
+        for k in counts:
+            counts[k] += 1 if st[k] else 0
+        lines.append('  %s   [%s]' % (term_label(t), term_state_text(st, ctx.today)))
+    print('%d term · %d chưa ôn lần nào · %d đến hạn hôm nay · %d hết lịch' % (
+        len(terms), counts['new'], counts['due'], counts['finished']))
+    for line in lines:
+        print(line)
+    return 0
+
+
+def terms_commit(ctx, ns, terms, reviews, gaps, cutoff):
+    if ns.passed not in ('0', '1'):
+        raise CliError('Thiếu hoặc sai --passed: 1 (đạt) hoặc 0 (chưa đạt), theo kết quả anh đã xác nhận.')
+    passed = ns.passed == '1'
+    picked = term_pick(terms, ns.ids)
+    d = tags_date(ctx, ns.date)
+    by_id = dict((r['term_id'], r) for r in reviews)
+    updates, msgs = {}, []
+    for t in picked:
+        tid = t['term_id']
+        old = by_id.get(tid)
+        try:
+            st = pmp_terms.term_status(old, d, gaps)
+        except ValueError as e:
+            raise CliError('%s: dòng term_reviews.csv sai mẫu (%s); chạy `python pmp.py terms check`.' % (tid, e))
+        if st['last'] == d and not ctx.force:
+            raise CliError('%s đã ghi kết quả ôn ngày %s rồi; thêm --force nếu muốn ghi thêm một lần.' % (tid, vn(d)))
+        if st['finished'] and not ctx.force:
+            raise CliError('%s đã hết lịch (đã ôn %d lần). Ôn thêm là anh tự quyết: thêm --force để ghi lần này.'
+                           % (tid, len(st['results'])))
+        try:
+            row, info = pmp_terms.apply_review(old, tid, passed, d, gaps, cutoff)
+        except ValueError as e:
+            raise CliError('%s: %s' % (tid, e))
+        if info['early_days']:
+            warn('%s: ôn sớm %d ngày so với hạn %s; vẫn ghi, mốc sau tính từ ngày ôn này.'
+                 % (tid, info['early_days'], vn(st['next'])))
+        updates[tid] = row
+        label = pmp_terms.RESULT_LABELS[1 if passed else 0]
+        if info['extra']:
+            step = 'lần ôn thêm (đã hết lịch), không xếp lịch mới'
+        elif info['next']:
+            step = 'mốc %d → mốc %d, ôn tiếp %s' % (info['old_stage'], info['stage'], vn(info['next']))
+        elif info['old_stage'] >= pmp_terms.max_stage(gaps):
+            step = 'xong mốc %d → hết lịch' % info['old_stage']
+        else:
+            step = 'xong mốc %d → hết lịch (đã tới hạn chót ôn %s)' % (info['old_stage'], vn(cutoff))
+        res = pmp_terms.parse_results(row['results'])
+        msgs.append('%s: %s · %s · %s' % (tid, label, step, term_results_text(res)))
+    if ctx.dry_run:
+        for m in msgs:
+            print('[dry-run] Sẽ ghi vào %s: %s' % (ctx.rel('term_reviews'), m))
+        return 0
+    rows = [updates.get(r['term_id'], r) for r in reviews]
+    rows += [row for tid, row in updates.items() if tid not in by_id]
+    rewrite_rows_daily_backup(ctx, ctx.path('term_reviews'), SCHEMAS['term_reviews'], rows)
+    for m in msgs:
+        print('Đã ghi: ' + m)
+    return 0
+
+
+def terms_edit(ctx, ns, terms):
+    if len(ns.ids) != 1:
+        raise CliError('`terms edit` cần đúng một mã term. Ví dụ: python pmp.py terms edit servant-leadership --context "..."')
+    t = term_pick(terms, ns.ids)[0]
+    changes = {}
+    if ns.term is not None:
+        new = pmp_terms.one_line(ns.term)
+        if not new:
+            raise CliError('--term không được để trống.')
+        dup = pmp_terms.find_duplicate(terms, new, t['term_id'])
+        if dup:
+            raise CliError('Đã có term "%s" (%s).' % (new, dup))
+        changes['term'] = new
+    if ns.vi is not None:
+        changes['vietnamese'] = pmp_terms.one_line(ns.vi)
+    if ns.context is not None:
+        changes['context'] = ns.context.replace('\r\n', '\n').replace('\r', '\n').strip()
+    changes = dict((k, v) for k, v in changes.items() if v != t[k])
+    if not changes:
+        raise CliError('Không có gì thay đổi: dùng --term, --vi hoặc --context với nội dung mới.')
+    head = '[dry-run] Sẽ sửa' if ctx.dry_run else 'Đã sửa'
+    print('%s %s trong %s (term_id giữ nguyên):' % (head, t['term_id'], ctx.rel('terms')))
+    for k, v in changes.items():
+        print('  %s: "%s" → "%s"' % (k, one_line(t[k]), one_line(v)))
+    if ctx.dry_run:
+        return 0
+    rows = [dict(r, **changes) if r['term_id'] == t['term_id'] else r for r in terms]
+    rewrite_rows(ctx, ctx.path('terms'), SCHEMAS['terms'], rows)
+    return 0
+
+
+def terms_check(ctx, terms, reviews, gaps):
+    if not terms and not reviews:
+        print('Chưa có %s và %s; thêm term đầu tiên bằng `python pmp.py terms add`.' % (ctx.rel('terms'), ctx.rel('term_reviews')))
+        return 0
+    errors, warnings = pmp_terms.check(terms, reviews, ctx.today, gaps)
+    for e in errors:
+        print('LỖI  ' + e)
+    for w in warnings:
+        print('lưu ý  ' + w)
+    print('%d term, %d dòng theo dõi: %d lỗi, %d lưu ý.' % (len(terms), len(reviews), len(errors), len(warnings)))
+    return 1 if errors else 0
+
+
+def cmd_terms(ctx, ns):
+    terms = read_rows(ctx.path('terms'), SCHEMAS['terms'])
+    reviews = read_rows(ctx.path('term_reviews'), SCHEMAS['term_reviews'])
+    gaps, cutoff, session_max = pmp_terms.settings(ctx.cfg)
+    action = ns.action or 'due'
+    if action == 'add':
+        return terms_add(ctx, ns, terms)
+    if action == 'due':
+        return terms_due(ctx, ns, terms, reviews, gaps, session_max)
+    if action == 'list':
+        return terms_list(ctx, terms, reviews, gaps)
+    if action == 'commit':
+        return terms_commit(ctx, ns, terms, reviews, gaps, cutoff)
+    if action == 'edit':
+        return terms_edit(ctx, ns, terms)
+    if action == 'check':
+        return terms_check(ctx, terms, reviews, gaps)
+    raise CliError('Lệnh con không hợp lệ: %s' % action)
+
+
 # ------------------------------------------------------------------ dashboard
 def cmd_dashboard(ctx, ns):
     """Sinh out/dashboard.md (mot file Markdown). Chi doc data/, tru mot viec: cac dau tich anh go trong dashboard.md cu
@@ -2050,6 +2358,25 @@ def build_parser():
     sp.add_argument('--date', help='learn/review: ngày (YYYY-MM-DD; mặc định hôm nay)')
     sp.add_argument('--limit', type=int, metavar='N', help='due/quiz: số tag tối đa (mặc định tag_daily_max trong config.json)')
     sp.set_defaults(func=cmd_tags)
+
+    sp = sub.add_parser('terms', parents=[common],
+                        help='ôn thuật ngữ PMP (add, due, commit, list, edit, check): tầng trung gian cho Skill ôn thuật ngữ')
+    sp.add_argument('action', nargs='?', choices=['due', 'add', 'commit', 'list', 'edit', 'check'],
+                    help='due: term đến hạn hôm nay (mặc định) · add: thêm một hoặc nhiều term · commit: ghi kết quả '
+                         'ôn đã xác nhận và xếp mốc sau · list: mọi term · edit: sửa term/nghĩa/context · check: kiểm tra dữ liệu')
+    sp.add_argument('ids', nargs='*', metavar='MÃ_TERM', help='commit/edit: mã term (term_id hoặc một phần tên)')
+    sp.add_argument('--file', metavar='FILE',
+                    help='add: nhiều term cùng lúc: .json (danh sách {"term", "vietnamese", "context"}) hoặc .csv '
+                         '(cột term,vietnamese,context); "-" = JSON từ stdin')
+    sp.add_argument('--term', help='add: một term (tiếng Anh) · edit: đổi tên term')
+    sp.add_argument('--vi', help='add/edit: nghĩa tiếng Việt')
+    sp.add_argument('--context', help='add/edit: ghi chú cá nhân (móc neo để AI đặt câu hỏi)')
+    sp.add_argument('--passed', metavar='1|0', help='commit: 1 đạt, 0 chưa đạt (anh đã xác nhận); chỉ ghi nhận, không đổi lịch')
+    sp.add_argument('--date', help='add/commit: ngày (YYYY-MM-DD; mặc định hôm nay)')
+    sp.add_argument('--limit', type=int, metavar='N',
+                    help='due: số term tối đa của một phiên (mặc định term_session_max trong config.json)')
+    sp.add_argument('--json', action='store_true', help='due: in JSON ra màn hình (cho Skill ôn tập đọc)')
+    sp.set_defaults(func=cmd_terms)
 
     sp = sub.add_parser('import', parents=[common],
                         help='nhập kết quả từng câu: file CSV từ nền tảng luyện đề, hoặc --set một lượt làm bài test trong question-bank/')

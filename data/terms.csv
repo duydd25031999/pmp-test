@@ -1,0 +1,60 @@
+﻿term_id,term,vietnamese,context
+procurement,Procurement,Mua sắm,
+statement-of-work,Statement of Work,Bản mô tả công việc (SOW),"Làm cái gì, tiêu chuẩn chất lượng, thời hạn, địa điểm, cách nghiệm thu."
+terms-of-reference,Terms of Reference,Điều khoản tham chiếu (TOR),"SOW dành cho mua ""dịch vụ"""
+fixed-price,Fixed-Price,Hợp đồng giá cố định,Giá của toàn bộ được chốt từ đầu
+cost-reimbursable,Cost-Reimbursable,Hợp đồng hoàn trả chi phí,Người mua hoàn lại mọi chi phí thực tế hợp lệ cho người bán kèm theo % lợi nhuận
+time-material,Time & Material,Hợp đồng theo thời gian và vật tư (T&M),"bổ sung nhân sự gấp, chưa rõ khối lượng việc"
+negotiation,Negotiation,Thương lượng,
+mediation,Mediation,Hòa giải,
+arbitration,Arbitration,Trọng tài,chưa đến mức ra tòa
+litigation,Litigation,Kiện tụng ra tòa,
+master-services-agreement,Master Services Agreement,Hợp đồng khung dịch vụ (MSA),"hợp đồng ""mẹ"", ghi các điều khoản dùng chung và ít đổi"
+multi-tiered-structure,Multi-tiered Structure,Cấu trúc hợp đồng nhiều tầng,hợp đồng được chia tầng theo mức độ hay thay đổi
+walkthrough,Walkthrough,Cùng rà soát trực tiếp,Người mua và người bán cùng xem trực tiếp công việc đang làm
+incentive,Incentive,Biện pháp khuyến khích,
+penalty,Penalty,Biện pháp trừng phạt,
+team-augmentation,Team augmentation,Tăng cường đội ngũ,
+discuss-regarding,Discuss ... regarding,Thảo luận về ...,
+contractual-implication,Contractual implication,Ý nghĩa hợp đồng,
+fixed-price-microdeliverables,Fixed-price microdeliverables,Giá cố định theo từng phần giao nhỏ,"Chia công việc thành nhiều phần giao nhỏ, mỗi phần có giá cố định"
+fixed-price-with-economic-price-adjustme,Fixed price with economic price adjustment,Giá cố định có điều chỉnh theo biến động kinh tế (FPEPA),"FPEPA dùng cho hợp đồng dài nhiều năm, điều chỉnh giá theo lạm phát, tỷ giá"
+periodic,Periodic,Định kỳ,
+withhold,Withhold,Giữ lại,
+up-front,Up-front,Ngay từ đầu,
+obligation,Obligation,Nghĩa vụ,
+insist,Insist,(v) Khăng khăng,
+capture,Capture,(v) Ghi rõ,
+agile-manifesto,Agile Manifesto,Tuyên ngôn Agile,hợp đồng phải chừa chỗ cho cộng tác và thay đổi
+contractual-procedure,Contractual procedure,Thủ tục theo hợp đồng,
+contract-clause,Contract clause,Điều khoản hợp đồng,
+evaluation,Evaluation,Sự đánh giá,
+orientation-meeting,Orientation meeting,Cuộc họp định hướng,
+stakeholder-engagement-plan,Stakeholder Engagement Plan,Kế hoạch gắn kết các bên liên quan,"quyết định gắn kết Stakeholder nào, ở mức nào"
+communications-management-plan,Communications Management Plan,Kế hoạch quản lý truyền thông,"quyết định gửi thông tin gì, cho ai, khi nào, qua kênh nào"
+power-interest-grid,Power/Interest Grid,Lưới Quyền lực/Mối quan tâm,Quyết định mức độ giao tiếp với từng nhóm
+power-influence-grid,Power/Influence Grid,Lưới Quyền lực/Ảnh hưởng,Xác định ai có quyền và đang tích cực tác động
+impact-influence-grid,Impact/Influence Grid,Lưới Tác động/Ảnh hưởng,Xác định ai có thể làm thay đổi kế hoạch hoặc cách thực hiện
+stakeholder-cube,Stakeholder Cube,Khối lập phương các bên liên quan,Kết hợp của Power/Interest/Impact
+outward,Outward,Hướng ra ngoài,Nằm bên ngoài tổ chức
+sideward,Sideward,Hướng ngang hàng,"Người đồng cấp, quyền lực ngang nhau"
+salience-model,Salience Model,Mô hình mức độ nổi bật,"Quyền lực, Tính cấp thiết, Tính chính đáng"
+stakeholder-engagement-assessment-matrix,Stakeholder Engagement Assessment Matrix,Ma trận đánh giá mức độ gắn kết các bên liên quan,so sánh mức độ gắn kết hiện tại với mong muốn
+cause-and-effect-diagram,Cause-and-Effect Diagram,Biểu đồ nhân quả,"Ishikawa, Fishbone; Truy nguyên nhân có nhiều nhóm, chia nguyên nhân thành các nhánh"
+raci-matrix,RACI matrix,Ma trận phân công trách nhiệm RACI,"Responsible, Accountable, Consulted, Informed"
+consulted,Consulted,Được tham vấn,Expert
+facilitate,Facilitate,"điều phối, tạo điều kiện",
+align,Align,Căn chỉnh,
+campaign,Campaign,Chiến dịch,
+significantly,Significantly,Đáng kể,
+transparency,Transparency,Minh bạch,
+adjust,Adjust,Điều chỉnh,
+discrepancy,Discrepancy,(n) Sự chênh lệch,
+delegate,Delegate,(v) Giao phó,
+resistance,Resistance,(n) Sự phản đối,
+reinforce,Reinforce,(v) Củng cố,
+tolerance,Tolerance,"(n) Dung sai, sức chịu đựng",
+governance,Governance,"(n) Sự quản trị, sự cai trị",
+comprehensive,Comprehensive,(adj) Toàn diện,
+steering-committee,Steering committee,Ủy ban điều hành,
+perspective,Perspective,(n) Quan điểm,

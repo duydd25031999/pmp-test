@@ -704,3 +704,178 @@ mini-cute-02-Q7,mini-cute-02,7,1,B,Procurement Strategy & Contract Types,process
 mini-cute-02-Q8,mini-cute-02,8,1,B,"Agile Coaching, Mentoring & Facilitation",people,PE3
 mini-cute-02-Q9,mini-cute-02,9,1,A,Quality Assurance vs. Quality Control,process,PR7
 mini-cute-02-Q10,mini-cute-02,10,1,B,Cost Baseline,process,PR6
+final-test-01-Q1,final-test-01,1,1,A,Stakeholder (Bên liên quan),people,PE8
+final-test-01-Q2,final-test-01,2,1,A,Agile Metrics,process,PR9
+final-test-01-Q3,final-test-01,3,1,D,Product Backlog & Scrum Artifacts,process,PR2
+final-test-01-Q4,final-test-01,4,1,C,Agile Metrics,process,PR9
+final-test-01-Q5,final-test-01,5,3,A;C;E,Business Value & Project Selection Metrics,process,PR3
+final-test-01-Q6,final-test-01,6,1,A,Work Performance Data,process,PR9
+final-test-01-Q7,final-test-01,7,1,C,Project Constraints,process,PR8
+final-test-01-Q8,final-test-01,8,1,C,Kanban Method & Workflow Visualization,people,PE8
+final-test-01-Q9,final-test-01,9,1,B,Empowerment & High-Performing Teams,people,PE3
+final-test-01-Q10,final-test-01,10,1,B,Servant Leadership,people,PE3
+final-test-01-Q11,final-test-01,11,1,A,Team Formation & Team Charter,people,PE3
+final-test-01-Q12,final-test-01,12,1,C,Empowerment & High-Performing Teams,people,PE3
+final-test-01-Q13,final-test-01,13,3,A;C;E,Work Performance Data,process,PR9
+final-test-01-Q14,final-test-01,14,3,A;C;E,Project Management Office,people,PE7
+final-test-01-Q15,final-test-01,15,1,B,Risk Appetite & Thresholds,be,BE4
+final-test-01-Q16,final-test-01,16,1,B,Benefits Management Plan & Realization,process,PR3
+final-test-01-Q17,final-test-01,17,1,A,Sprint Retrospective & Kaizen,be,BE6
+final-test-01-Q18,final-test-01,18,1,C,Organizational Change Management Models,be,BE7
+final-test-01-Q19,final-test-01,19,1,C,"Agile Coaching, Mentoring & Facilitation",people,PE3
+final-test-01-Q20,final-test-01,20,1,D,Team Formation & Team Charter,people,PE3
+final-test-01-Q21,final-test-01,21,1,D,Iterative & Incremental Delivery,people,PE3
+final-test-01-Q22,final-test-01,22,1,A,Resource Allocation,process,PR4
+final-test-01-Q23,final-test-01,23,1,C,"Agile Coaching, Mentoring & Facilitation",people,PE3
+final-test-01-Q24,final-test-01,24,2,C;E,"Agile Coaching, Mentoring & Facilitation",people,PE3
+final-test-01-Q25,final-test-01,25,1,B,"Agile Coaching, Mentoring & Facilitation",people,PE7
+final-test-01-Q26,final-test-01,26,1,D,Resource Allocation,process,PR4
+final-test-01-Q27,final-test-01,27,1,D,Resource Allocation,process,PR4
+final-test-01-Q28,final-test-01,28,1,B,Conflict Management,people,PE2
+final-test-01-Q29,final-test-01,29,1,B,Empowerment & High-Performing Teams,people,PE7
+final-test-01-Q30,final-test-01,30,1,C,Team Formation & Team Charter,people,PE3
+final-test-01-Q31,final-test-01,31,1,A,Conflict Management,people,PE2
+final-test-01-Q32,final-test-01,32,1,B,Conflict Management,people,PE2
+final-test-01-Q33,final-test-01,33,1,B,Stakeholder (Bên liên quan),people,PE6
+final-test-01-Q34,final-test-01,34,1,D,Conflict Management,people,PE2
+final-test-01-Q35,final-test-01,35,2,C;D,Stakeholder (Bên liên quan),people,PE6
+final-test-01-Q36,final-test-01,36,1,C,Product Backlog & Scrum Artifacts,process,PR2
+final-test-01-Q37,final-test-01,37,1,B,"Agile Coaching, Mentoring & Facilitation",people,PE3
+final-test-01-Q38,final-test-01,38,1,B,Servant Leadership,people,PE3
+final-test-01-Q39,final-test-01,39,1,B,Stakeholder (Bên liên quan),people,PE6
+final-test-01-Q40,final-test-01,40,1,C,Political & Cultural Awareness & Influencing,process,PR4
+final-test-01-Q41,final-test-01,41,1,D,Servant Leadership,people,PE3
+final-test-01-Q42,final-test-01,42,2,D;E,Stakeholder (Bên liên quan),people,PE4
+final-test-01-Q43,final-test-01,43,1,C,Stakeholder (Bên liên quan),people,PE6
+final-test-01-Q44,final-test-01,44,2,C;E,Resource Allocation,process,PR4
+final-test-01-Q45,final-test-01,45,1,A,Quality Assurance vs. Quality Control,process,PR7
+final-test-01-Q46,final-test-01,46,2,A;B,Iterative & Incremental Delivery,process,PR3
+final-test-01-Q47,final-test-01,47,1,B,Iterative & Incremental Delivery,process,PR3
+final-test-01-Q48,final-test-01,48,1,C,Qualitative Risk Analysis,be,BE5
+final-test-01-Q49,final-test-01,49,2,D;E,Agile Quality & Engineering Practices,process,PR7
+final-test-01-Q50,final-test-01,50,1,D,Iterative & Incremental Delivery,process,PR3
+final-test-01-Q51,final-test-01,51,1,D,Business Value & Project Selection Metrics,be,BE1
+final-test-01-Q52,final-test-01,52,1,C,Risk Register & Prompt Lists,be,BE5
+final-test-01-Q53,final-test-01,53,1,D,Iterative & Incremental Delivery,process,PR3
+final-test-01-Q54,final-test-01,54,1,A,Product Backlog & Scrum Artifacts,process,PR3
+final-test-01-Q55,final-test-01,55,1,C,Change Request,be,BE3
+final-test-01-Q56,final-test-01,56,1,B,Integrated Change Control,be,BE3
+final-test-01-Q57,final-test-01,57,1,C,Integrated Change Control,be,BE3
+final-test-01-Q58,final-test-01,58,1,A,Scope Creep,process,PR2
+final-test-01-Q59,final-test-01,59,1,A,Critical Path Method,process,PR8
+final-test-01-Q60,final-test-01,60,1,A,Stakeholder (Bên liên quan),people,PE1
+final-test-01-Q61,final-test-01,61,1,C,Stakeholder (Bên liên quan),people,PE4
+final-test-01-Q62,final-test-01,62,1,A,Agile Suitability & Project Tailoring,process,PR1
+final-test-01-Q63,final-test-01,63,1,D,Integrated Change Control,be,BE3
+final-test-01-Q64,final-test-01,64,1,B,Benefits Management Plan & Realization,process,PR10
+final-test-01-Q65,final-test-01,65,1,D,Risk Register & Prompt Lists,be,BE5
+final-test-01-Q66,final-test-01,66,1,A,Stakeholder (Bên liên quan),people,PE8
+final-test-01-Q67,final-test-01,67,1,D,Procurement Strategy & Contract Types,process,PR5
+final-test-01-Q68,final-test-01,68,1,A,Product Backlog & Scrum Artifacts,process,PR3
+final-test-01-Q69,final-test-01,69,1,D,Procurement Strategy & Contract Types,process,PR5
+final-test-01-Q70,final-test-01,70,3,A;B;E,Stakeholder (Bên liên quan),process,PR2
+final-test-01-Q71,final-test-01,71,1,D,Predictive vs. Adaptive Delivery,process,PR1
+final-test-01-Q72,final-test-01,72,1,C,Agile Suitability & Project Tailoring,process,PR1
+final-test-01-Q73,final-test-01,73,1,A,Agile Suitability & Project Tailoring,process,PR1
+final-test-01-Q74,final-test-01,74,1,C,Kanban Method & Workflow Visualization,be,BE4
+final-test-01-Q75,final-test-01,75,1,C,Stakeholder (Bên liên quan),people,PE6
+final-test-01-Q76,final-test-01,76,1,D,Organizational Change Management Models,be,BE7
+final-test-01-Q77,final-test-01,77,1,B,Compliance & Compliance Audit,be,BE2
+final-test-01-Q78,final-test-01,78,2,A;C,Procurement Strategy & Contract Types,process,PR10
+final-test-01-Q79,final-test-01,79,1,C,Quality Assurance vs. Quality Control,process,PR7
+final-test-01-Q80,final-test-01,80,1,A,Project (Dự án),process,PR10
+final-test-01-Q81,final-test-01,81,1,A,Change Request,be,BE3
+final-test-01-Q82,final-test-01,82,1,D,Compliance & Compliance Audit,be,BE2
+final-test-01-Q83,final-test-01,83,1,A,"Stewardship, Governance & PMBOK 7th Principles",be,BE1
+final-test-01-Q84,final-test-01,84,1,C,Project Management Plan,be,BE4
+final-test-01-Q85,final-test-01,85,1,A,Team Formation & Team Charter,people,PE8
+final-test-01-Q86,final-test-01,86,1,B,Stakeholder (Bên liên quan),people,PE6
+final-test-01-Q87,final-test-01,87,1,A,Risk Response - Threats,be,BE5
+final-test-01-Q88,final-test-01,88,1,A,Qualitative Risk Analysis,be,BE5
+final-test-01-Q89,final-test-01,89,1,A,Risk Response - Threats,be,BE5
+final-test-01-Q90,final-test-01,90,1,A,Uncertainty & Agile Risk,be,BE8
+final-test-01-Q91,final-test-01,91,1,B,Risk Register & Prompt Lists,be,BE5
+final-test-01-Q92,final-test-01,92,1,C,Risk Appetite & Thresholds,be,BE5
+final-test-01-Q93,final-test-01,93,1,D,Resource Allocation,process,PR4
+final-test-01-Q94,final-test-01,94,1,C,Risk Register & Prompt Lists,be,BE6
+final-test-01-Q95,final-test-01,95,1,B,Risk Register & Prompt Lists,be,BE4
+final-test-01-Q96,final-test-01,96,1,A,Risk Register & Prompt Lists,be,BE5
+final-test-01-Q97,final-test-01,97,1,C,Risk Appetite & Thresholds,be,BE5
+final-test-01-Q98,final-test-01,98,1,A,Risk Register & Prompt Lists,be,BE5
+final-test-01-Q99,final-test-01,99,1,B,Risk Register & Prompt Lists,be,BE5
+final-test-01-Q100,final-test-01,100,1,A,Stakeholder (Bên liên quan),people,PE5
+final-test-01-Q101,final-test-01,101,1,A,Stakeholder (Bên liên quan),people,PE6
+final-test-01-Q102,final-test-01,102,1,A,Stakeholder (Bên liên quan),people,PE4
+final-test-01-Q103,final-test-01,103,1,B,Stakeholder (Bên liên quan),people,PE4
+final-test-01-Q104,final-test-01,104,1,B,Stakeholder (Bên liên quan),people,PE4
+final-test-01-Q105,final-test-01,105,1,A,Benefits Management Plan & Realization,process,PR6
+final-test-01-Q106,final-test-01,106,1,C,Sprint Retrospective & Kaizen,be,BE6
+final-test-01-Q107,final-test-01,107,3,A;C;E,Critical Path Method,process,PR8
+final-test-01-Q108,final-test-01,108,1,B,Business Value & Project Selection Metrics,process,PR6
+final-test-01-Q109,final-test-01,109,1,B,Critical Path Method,process,PR8
+final-test-01-Q110,final-test-01,110,1,C,Cost Baseline,process,PR6
+final-test-01-Q111,final-test-01,111,1,B,Critical Path Method,process,PR8
+final-test-01-Q112,final-test-01,112,1,B,Critical Path Method,process,PR8
+final-test-01-Q113,final-test-01,113,1,B,Critical Path Method,process,PR8
+final-test-01-Q114,final-test-01,114,1,D,Product Backlog & Scrum Artifacts,process,PR2
+final-test-01-Q115,final-test-01,115,1,A,Agile Metrics,process,PR9
+final-test-01-Q116,final-test-01,116,2,C;D,Risk Register & Prompt Lists,be,BE5
+final-test-01-Q117,final-test-01,117,1,A,Quality Assurance vs. Quality Control,process,PR7
+final-test-01-Q118,final-test-01,118,1,A,Business Value & Project Selection Metrics,process,PR3
+final-test-01-Q119,final-test-01,119,1,A,Uncertainty & Agile Risk,process,PR9
+final-test-01-Q120,final-test-01,120,1,D,Risk Appetite & Thresholds,be,BE5
+final-test-01-Q121,final-test-01,121,1,C,"Stewardship, Governance & PMBOK 7th Principles",process,PR9
+final-test-01-Q122,final-test-01,122,1,A,Business Value & Project Selection Metrics,process,PR3
+final-test-01-Q123,final-test-01,123,1,D,Quality Assurance vs. Quality Control,process,PR7
+final-test-01-Q124,final-test-01,124,1,B,Quality Assurance vs. Quality Control,process,PR7
+final-test-01-Q125,final-test-01,125,1,C,Project Charter,process,PR7
+final-test-01-Q126,final-test-01,126,2,A;D,WBS,process,PR2
+final-test-01-Q127,final-test-01,127,2,D;E,Scope Creep,process,PR2
+final-test-01-Q128,final-test-01,128,1,D,Product Backlog & Scrum Artifacts,process,PR2
+final-test-01-Q129,final-test-01,129,1,A,Stakeholder (Bên liên quan),people,PE4
+final-test-01-Q130,final-test-01,130,1,B,Product Backlog & Scrum Artifacts,process,PR2
+final-test-01-Q131,final-test-01,131,1,B,Baseline,process,PR2
+final-test-01-Q132,final-test-01,132,1,A,Change Request,be,BE3
+final-test-01-Q133,final-test-01,133,1,C,Product Backlog & Scrum Artifacts,process,PR2
+final-test-01-Q134,final-test-01,134,1,C,Product Backlog & Scrum Artifacts,process,PR2
+final-test-01-Q135,final-test-01,135,3,C;D;E,Compliance & Compliance Audit,be,BE2
+final-test-01-Q136,final-test-01,136,1,A,Compliance & Compliance Audit,be,BE8
+final-test-01-Q137,final-test-01,137,1,D,Compliance & Compliance Audit,be,BE2
+final-test-01-Q138,final-test-01,138,1,A,Compliance & Compliance Audit,be,BE2
+final-test-01-Q139,final-test-01,139,1,B,Compliance & Compliance Audit,be,BE2
+final-test-01-Q140,final-test-01,140,1,A,Business Value & Project Selection Metrics,process,PR1
+final-test-01-Q141,final-test-01,141,1,D,Risk Register & Prompt Lists,be,BE5
+final-test-01-Q142,final-test-01,142,1,D,Agile Quality & Engineering Practices,process,PR7
+final-test-01-Q143,final-test-01,143,1,B,Predictive vs. Adaptive Delivery,process,PR1
+final-test-01-Q144,final-test-01,144,1,D,Business Value & Project Selection Metrics,process,PR3
+final-test-01-Q145,final-test-01,145,1,D,Business Value & Project Selection Metrics,be,BE8
+final-test-01-Q146,final-test-01,146,1,D,Business Value & Project Selection Metrics,process,PR6
+final-test-01-Q147,final-test-01,147,1,A,Uncertainty & Agile Risk,be,BE8
+final-test-01-Q148,final-test-01,148,1,B,Organizational Change Management Models,be,BE7
+final-test-01-Q149,final-test-01,149,1,C,Organizational Change Management Models,be,BE7
+final-test-01-Q150,final-test-01,150,1,C,"Agile Coaching, Mentoring & Facilitation",people,PE3
+final-test-01-Q151,final-test-01,151,2,A;D,"Agile Coaching, Mentoring & Facilitation",people,PE7
+final-test-01-Q152,final-test-01,152,2,B;D,Product Backlog & Scrum Artifacts,process,PR2
+final-test-01-Q153,final-test-01,153,1,B,Servant Leadership,people,PE3
+final-test-01-Q154,final-test-01,154,1,A,Integrated Change Control,be,BE3
+final-test-01-Q155,final-test-01,155,1,A,Conflict Management,people,PE5
+final-test-01-Q156,final-test-01,156,1,A,Change Request,be,BE3
+final-test-01-Q157,final-test-01,157,1,C,Resource Allocation,process,PR4
+final-test-01-Q158,final-test-01,158,1,D,Product Backlog & Scrum Artifacts,process,PR2
+final-test-01-Q159,final-test-01,159,1,D,Resource Allocation,process,PR4
+final-test-01-Q160,final-test-01,160,1,C,Procurement Strategy & Contract Types,process,PR5
+final-test-01-Q161,final-test-01,161,3,A;C;E,Project Constraints,process,PR8
+final-test-01-Q162,final-test-01,162,1,D,Predictive vs. Adaptive Delivery,process,PR1
+final-test-01-Q163,final-test-01,163,1,C,Resource Allocation,process,PR4
+final-test-01-Q164,final-test-01,164,3,B;D;E,Resource Allocation,process,PR4
+final-test-01-Q165,final-test-01,165,2,A;D,Agile Quality & Engineering Practices,be,BE4
+final-test-01-Q166,final-test-01,166,1,B,Procurement Strategy & Contract Types,process,PR5
+final-test-01-Q167,final-test-01,167,2,C;E,Kanban Method & Workflow Visualization,process,PR8
+final-test-01-Q168,final-test-01,168,1,A,Procurement Strategy & Contract Types,process,PR5
+final-test-01-Q169,final-test-01,169,1,A,Project Management Plan,process,PR10
+final-test-01-Q170,final-test-01,170,2,C;E,Business Value & Project Selection Metrics,be,BE8
+final-test-01-Q171,final-test-01,171,1,A,Agile Quality & Engineering Practices,process,PR7
+final-test-01-Q172,final-test-01,172,1,A,Compliance & Compliance Audit,be,BE8
+final-test-01-Q173,final-test-01,173,1,D,Risk Register & Prompt Lists,be,BE5
+final-test-01-Q174,final-test-01,174,1,C,Stakeholder (Bên liên quan),process,PR2
+final-test-01-Q175,final-test-01,175,1,C,Cost Baseline,process,PR6

@@ -43,6 +43,8 @@
   "tag_review_gaps_days": [7, 14],
   "tag_daily_max": 10,
 
+  "term_review_gaps_days": [7, 14],
+  "term_session_max": 20,
 
   "rules": {
     "ri_green_min": 75,

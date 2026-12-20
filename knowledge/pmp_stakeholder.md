@@ -1281,7 +1281,7 @@ Bẫy **chữa bằng tài liệu và kiểm tra** (QA so với thiết kế cũ
 
 #### Đề
 
-The project manager schedules an iteration review and learns that a few key stakeholders do NOT approve of the development of a feature.What should the project manager do first to address this issue?
+The project manager schedules an iteration review and learns that a few key stakeholders do NOT approve of the development of a feature. What should the project manager do first to address this issue?
 
 - A. Determine the impact of the conflict by listing the pros and cons of the situation
 - B. Ask the project sponsor to act as a neutral party in negotiation with those stakeholders who are dissatisfied

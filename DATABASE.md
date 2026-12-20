@@ -40,6 +40,8 @@ pmp-test/
     todo.csv             # việc trong to-do ROADMAP anh đã tích (do lệnh `dashboard` ghi, mục 4.17)
     tags.csv             # danh mục tag kiến thức: file knowledge, audio, tag của câu hỏi (mục 4.18)
     tag_reviews.csv      # nhật ký học tag: mỗi dòng một lần học lần 1 hoặc một lần ôn, kèm ngày học, điểm tự chấm 0/1/2 và hạn ôn kế tiếp (mục 4.19)
+    terms.csv            # từ điển thuật ngữ PMP + ghi chú cá nhân (tĩnh, anh sửa tay thoải mái; mục 4.20)
+    term_reviews.csv     # lịch ôn thuật ngữ: một dòng mỗi term (mốc đang chờ, lần ôn gần nhất, hạn kế tiếp, kết quả từng lần; mục 4.21)
     backup/              # bản chép trước khi sửa hàng loạt
   question-bank/         # mỗi thư mục con là MỘT BÀI TEST; tên thư mục = tên bài test = sets.set_id
     <tên-bài-test>/      # ví dụ domain-people; chỉ chứa nội dung đọc được (quy tắc ở "Quy tắc lưu một bài test")
@@ -61,7 +63,7 @@ Có **bốn loại** dữ liệu, xử lý khác nhau:
 | --- | --- | --- | --- |
 | Tham chiếu / cấu hình | `config.json`, `eco_tasks.csv` | Nhập một lần | Hiếm khi sửa; sửa `config.json` là cách duy nhất để đổi ngưỡng |
 | Sự kiện (thêm dòng, không sửa) | `attempts`, `review_sessions`, `tag_reviews` | `import` / `import-lms` / `review` / `tags review`, `tags quiz` | **Chỉ thêm dòng cuối.** Sửa chỉ để chữa lỗi nhập; ngoại lệ: ba cột cuối của `attempts` do lệnh `error` điền vào dòng của lượt sai |
-| Trạng thái (dòng được cập nhật) | `plan.csv`, `questions.csv`, `sets.csv`, `review_schedule.csv`, `tags.csv` | Anh và Claude; `tags` chỉ là danh mục, sửa tay (từ 29/11/2026 lệnh `tags learn` không còn sửa file này mà thêm dòng vào `tag_reviews.csv`); `sets`, `review_schedule` do lệnh `review` cập nhật; `todo` do lệnh `dashboard` ghi từ dấu tích anh gõ trong `out/dashboard.md` | Sửa tại chỗ; `plan` chỉ sửa qua `plan --apply` (chưa làm) hoặc sau khi anh duyệt |
+| Trạng thái (dòng được cập nhật) | `plan.csv`, `questions.csv`, `sets.csv`, `review_schedule.csv`, `tags.csv`, `terms.csv`, `term_reviews.csv` | Anh và Claude; `terms` do anh sửa tay hoặc lệnh `terms add`/`terms edit`; `term_reviews` chỉ lệnh `terms add`/`terms commit` ghi (mục 4.20–4.21); `tags` chỉ là danh mục, sửa tay (từ 29/11/2026 lệnh `tags learn` không còn sửa file này mà thêm dòng vào `tag_reviews.csv`); `sets`, `review_schedule` do lệnh `review` cập nhật; `todo` do lệnh `dashboard` ghi từ dấu tích anh gõ trong `out/dashboard.md` | Sửa tại chỗ; `plan` chỉ sửa qua `plan --apply` (chưa làm) hoặc sau khi anh duyệt |
 | Sinh ra | `out/*` | Script (`suggestion.md`: tác vụ Daily PMP) | Ghi đè mỗi lần chạy, không sửa tay. Ngoại lệ duy nhất: ô tích `[ ]` / `[x]` ở to-do của `dashboard.md`, được lệnh `dashboard` đọc lại (mục 4.17) |
 
 `question-bank/` không nằm trong bốn loại trên: đó là nội dung văn bản (đề và lời giải), còn mọi metadata của bài test nằm ở CSV theo quy tắc dưới đây. Lượt làm là sự kiện nên chỉ thêm, không sửa: mỗi lượt làm lại thêm một dòng `review_sessions`, một nhóm dòng `attempts` và một file `wrong-answer-v{x}.md` (chỉ các câu sai của lượt đó).
@@ -122,6 +124,8 @@ Hai khóa nối giữa Markdown và CSV: **`## Question N`** trong `question.md`
 | Làm lại đề (SR) | `set_review_overdue_warn_days` | `3` | Đề quá hạn quá số ngày này thì mục ôn tập ngắt quãng cảnh báo |
 | Ôn kiến thức (tag) | `tag_review_gaps_days` | `[7, 14]` | Số ngày tối thiểu giữa các lần học một tag (đổi ngày 08/12/2026 từ `[3, 7, 14]` kiểu hộp): lần 2 cách lần 1 ít nhất 7 ngày, lần 3 cách lần 2 ít nhất 14 ngày; đủ 3 lần thì hết lịch; mọi hạn bị chặn bởi `review_cutoff_date`. Bản cũ: `data/backup/2026-12-08/truoc-quy-tac-3-lan/` |
 | Ôn kiến thức (tag) | `tag_daily_max` | `10` | Số tag tối đa hiện trong hàng đợi một ngày (`tags due`, `tags quiz`); tag còn lại vẫn đến hạn và hiện ngày sau |
+| Ôn thuật ngữ | `term_review_gaps_days` | `[7, 14]` | Số ngày tối thiểu giữa các mốc ôn một term (term-practice-design.md mục 4): mốc 2 cách mốc 1 ít nhất 7 ngày, mốc 3 cách mốc 2 ít nhất 14 ngày; số mốc = số phần tử + 1 = 3; hạn cũng bị chặn bởi `review_cutoff_date` |
+| Ôn thuật ngữ | `term_session_max` | `20` | Số term tối đa của một phiên ôn với AI (`terms due`); anh chốt 10 ngày 19/12/2026, đổi lên 20 ngày 20/12/2026. Term còn lại vẫn đến hạn, để phiên sau |
 
 Các trường đã gỡ khỏi `config.json` ngày 22/11/2026 (`readiness_by_source`, `spi_warn`, `confidence_map`, `buffer_days`, nhóm Thẻ, các tham số R3/R5/R7/R8/R9...) và giá trị cũ của chúng nằm ở [BACKLOG.md](BACKLOG.md) mục B9.
 
@@ -427,6 +431,40 @@ project,1,2026-11-25,2,2026-12-02
 
 **Quy tắc lịch (`pmp_tags.py`):** mỗi tag học 3 lần. Lần 1 là ngày bất kỳ; lần 2 cách lần 1 ít nhất `gaps[0]` = 7 ngày; lần 3 cách lần 2 ít nhất `gaps[1]` = 14 ngày, tính từ ngày ôn thật và không vượt `review_cutoff_date`. Đủ 3 lần thì hết lịch (`next_date` trống); ôn thêm lần 4 là do anh chủ động. Ôn sớm hơn quy định thì cảnh báo nhưng vẫn ghi. Không ôn hai lần một tag trong một ngày trừ khi `--force`. Lệnh `tags learn <mã>` thêm dòng học lần 1; `tags learn <mã> --force --date D` đổi ngày học (sao lưu `tag_reviews.csv`, sửa `date` của dòng học lần 1 và tính lại `next_date` của cả tag, từ chối nếu đã có lần ôn trước ngày mới). `tags check` kiểm tra: mỗi tag có đúng một dòng học lần 1, không có lần ôn trước ngày học, `grade` và các ngày hợp lệ. Hàng đợi một ngày xếp **quá hạn lâu nhất trước**, hòa thì tag có nhiều câu sai lượt đầu hơn trước, và cắt ở `tag_daily_max`. Tag đã học nhưng chưa từng ôn tính hạn từ `learned_date`, nên một loạt tag học cùng ngày sẽ cùng quá hạn và được chia đều qua các ngày nhờ `tag_daily_max`. Danh sách "Chưa học" xếp theo số câu sai lượt đầu giảm dần: học cái đang làm anh sai nhiều trước.
 
+### 4.20 `terms.csv` — từ điển thuật ngữ PMP (tĩnh)
+
+**Vì sao có:** chức năng ôn thuật ngữ theo thiết kế `term-practice-design.md` (19/12/2026). Tách **dữ liệu tĩnh** (định nghĩa, ghi chú) khỏi **dữ liệu động** (lịch ôn, mục 4.21) để anh thoải mái thêm hoặc sửa ghi chú mà không đụng lịch sử ôn. Khác `tags.csv` (một dòng ứng với một file bài học trong `knowledge/`): mỗi dòng ở đây là một thuật ngữ lẻ, kèm "móc neo" để AI hỏi đúng trọng tâm. AI (Skill `pmp-terms-setup`, `pmp-terms-review`) **không đọc, không ghi trực tiếp** file này mà đi qua lệnh `python pmp.py terms` (logic ở `pmp_terms.py`).
+
+| Trường | Giá trị | Lý do lưu |
+| --- | --- | --- |
+| `term_id` | chữ thường, số, `-`, `_`; script sinh từ `term` (bỏ dấu, ví dụ `servant-leadership`, `earned-value-ev`), trùng thì thêm `-2`, `-3` | Khóa; gõ trong `terms commit`/`terms edit`. **Không đổi** khi sửa `term` để lịch ôn không lệch |
+| `term` | thuật ngữ PMP gốc tiếng Anh | Hiển thị và hỏi; so trùng không phân biệt hoa thường, gộp khoảng trắng |
+| `vietnamese` | nghĩa tiếng Việt, hoặc trống | Skill setup tự dịch khi anh không ghi; anh sửa được |
+| `context` | ghi chú cá nhân, ví dụ thực tế, liên hệ kiến thức do **anh** viết (được xuống dòng), hoặc trống | Bối cảnh gốc của phiên ôn: AI dựa vào đây để đặt câu hỏi. AI không tự bịa context; chỉ ghi khi anh duyệt |
+
+Thêm bằng `terms add` (một term `--term`, hoặc nhiều term `--file` JSON/CSV; **tất cả hoặc không gì**, bỏ qua term trùng). Sửa bằng `terms edit` (sao lưu `terms.csv` vào `data/backup/<ngày>/` trước) hoặc sửa tay rồi chạy `terms check`.
+
+### 4.21 `term_reviews.csv` — lịch ôn thuật ngữ (động)
+
+**Vì sao có:** giữ lịch Spaced Repetition 3 mốc của từng term. Theo thiết kế, **mỗi term đúng một dòng**, được cập nhật tại chỗ (không phải nhật ký như `tag_reviews.csv`), và **chỉ lệnh `terms` ghi** (`terms add` tạo dòng, `terms commit` cập nhật). Mỗi lần ghi viết ra file tạm rồi thay (không để file dở dang); lần sửa đầu tiên trong ngày sao lưu file vào `data/backup/<ngày>/term_reviews.csv` (một phiên ôn ghi nhiều lần, giữ bản đầu ngày là đủ; Git giữ các ngày trước).
+
+| Trường | Giá trị | Lý do lưu |
+| --- | --- | --- |
+| `term_id` | mã trong `terms.csv` | Khóa ngoại, mỗi term tối đa một dòng |
+| `stage` | `1` · `2` · `3` | **Mốc đang chờ** ôn. Term mới là `1`; ôn xong mốc 1 → `2`; xong mốc 2 → `3`; xong mốc 3 vẫn là `3` nhưng `next_review_at` trống (hết lịch) |
+| `last_reviewed_at` | `YYYY-MM-DD`, trống khi chưa ôn lần nào | Mốc tính hạn kế tiếp (tính từ ngày ôn **thật**) |
+| `next_review_at` | `YYYY-MM-DD`, trống khi hết lịch | Hạn ôn kế tiếp, script tính. Term mới: ngày thêm (đến hạn ngay). Anh sửa tay để dời hạn thì `terms due` làm theo |
+| `results` | kết quả từng lần ôn theo thứ tự, `1` đạt / `0` chưa đạt, cách nhau `;` (ví dụ `1;0;1`), trống khi chưa ôn | **Thêm ngoài thiết kế gốc** (19/12/2026): vì kết quả không đổi lịch, đây là chỗ duy nhất giữ lại kết quả để biết term nào hay quên và để anh quyết ôn thêm sau mốc 3 |
+
+Ví dụ (thêm 19/12, mốc 1 chưa đạt, mốc 2 đạt trễ 1 ngày):
+
+```
+term_id,stage,last_reviewed_at,next_review_at,results
+servant-leadership,3,2026-12-27,2027-01-10,0;1
+```
+
+**Quy tắc lịch (`pmp_terms.py`, term-practice-design.md mục 4):** mốc 1 là phiên đầu tiên (đến hạn ngay khi thêm); mốc 2 cách mốc 1 ít nhất `term_review_gaps_days[0]` = 7 ngày; mốc 3 cách mốc 2 ít nhất `[1]` = 14 ngày; hạn không vượt `review_cutoff_date`, ôn vào hoặc sau ngày đó là hết lịch. **Kết quả đạt/chưa đạt không đổi lịch** (anh chốt 19/12/2026, giống quy tắc ôn tag): `terms commit --passed 0` vẫn lên mốc sau, chỉ thêm `0` vào `results`. Hết lịch rồi mà muốn ôn thêm thì anh tự quyết: `terms commit --force` thêm kết quả, không xếp hạn mới. Một term không ghi hai lần trong một ngày trừ khi `--force`; ôn sớm hơn hạn thì cảnh báo nhưng vẫn ghi. `terms due` lấy term có `next_review_at <= hôm nay` hoặc chưa ôn lần nào (kể cả term chưa có dòng ở bảng này: coi là term mới, dòng được tạo ở lần commit đầu), xếp **quá hạn lâu nhất trước**, cắt ở `term_session_max`. `terms check` kiểm tra: tiêu đề cột, `term_id` hợp lệ và không trùng, dòng mồ côi, `stage`, ngày, `results` hợp lệ, `next_review_at` không trước `last_reviewed_at`, và số lần trong `results` khớp `stage` (lệch thì chỉ lưu ý).
+
 ## 5. Quan hệ giữa các bảng
 
 ```
@@ -446,6 +484,8 @@ plan.phase ─── ROADMAP (giai đoạn, mốc, việc hôm nay); plan.milest
 plan.date ─────────────────── todo.key = plan:<date> ──┐
 review_schedule.(set_id, round) ── todo.key = review:<set_id>:<round> ──┴─ to-do của ROADMAP (xong = có trong todo, hoặc review_schedule.status = done)
 out/suggestion.md ─── section "Gợi ý hôm nay" (không thuộc data/, do tác vụ Daily PMP ghi)
+
+terms.term_id ─── term_reviews.term_id (tối đa một dòng mỗi term; thiếu dòng = term mới, mốc 1)
 ```
 
 Các nối này là **khóa ngoại do script kiểm tra**, không phải do CSV ép buộc (mục 6).
@@ -473,6 +513,7 @@ Script từ chối dòng vi phạm và nói rõ dòng nào, vì sao.
 | `review_schedule`: mỗi (`set_id`, `round`) có tối đa một dòng `pending` hoặc `done`; dòng `done` phải có `session_id` tồn tại với `round` khớp; không có dòng `pending` quá `review_cutoff_date` | Giữ lịch không trùng, không mồ côi, không vượt hạn chót |
 | Chỉ thêm dòng cuối với bảng sự kiện; sửa hàng loạt phải sao lưu vào `data/backup/` trước | Bảo vệ dữ liệu, vì anh không có cách nhập lại lịch sử |
 | `todo.csv`: tiêu đề `key,done_date`; `key` theo mẫu `plan:<ngày>` hoặc `review:<set_id>:<round>`, không trùng nhau; chỉ lệnh `dashboard` ghi, và chỉ khi có dấu tích mới hoặc bỏ tích | Giữ một nguồn duy nhất cho dấu tích; `report` và `--dry-run` không ghi |
+| `terms.csv` / `term_reviews.csv`: `term_id` chỉ gồm chữ thường, số, `-`, `_`, không trùng; mỗi `term_reviews.term_id` có trong `terms.csv` và chỉ một dòng; `stage` 1–3; `results` chỉ gồm `0`/`1`; `terms add` tất cả hoặc không gì; chỉ lệnh `terms` ghi `term_reviews.csv` (AI không ghi trực tiếp) | Lịch ôn không mồ côi, không trùng; thiết kế tách tầng của term-practice-design.md: mọi thay đổi đi qua một cổng kiểm tra được |
 | `out/suggestion.md` (nếu có): dòng đầu `date: YYYY-MM-DD`, sau đó các mục `## Tiêu đề` và dòng `- ý`; chỉ hiện ở dashboard khi `date` bằng hôm nay, thiếu hoặc sai mẫu thì bỏ qua | File này do máy sinh, không phải dữ liệu của anh; ngày quá cũ không được giả làm gợi ý hôm nay |
 | Mã hóa UTF-8 **có BOM** (`utf-8-sig`), có tiêu đề cột, tên cột `snake_case` | Excel trên Windows chỉ nhận ra UTF-8 khi có BOM, không có thì tiếng Việt bị vỡ; script đọc bằng `utf-8-sig` nên đọc được cả file có và không có BOM |
 
@@ -491,6 +532,7 @@ Nếu một bảng cần cho module chưa có dòng nào thì module đó báo `
 | 7 Ôn kiến thức (tag) | `tags`, `tag_reviews`, `questions`, `attempts` (lượt đầu, để đếm câu sai theo tag), `config` | Khóa `tag_review`; chưa có `tags.csv` thì `insufficient_data`. Chỉ hiển thị: ghi kết quả ôn bằng `tags review`/`tags quiz` (mục 4.19) |
 | Gợi ý hôm nay | `out/suggestion.md` | Section riêng ở dashboard; chỉ hiện khi `date` bằng hôm nay; không có bảng |
 | Quy tắc R1, R2, G1, G2 | `attempts`, `questions`, `config` | G1/G2 dựa vào RI |
+| Ôn thuật ngữ (Skill, chưa vào dashboard) | `terms`, `term_reviews`, `config` | Chỉ lệnh `terms` và hai Skill `pmp-terms-setup`, `pmp-terms-review` dùng; `report` và `dashboard` chưa đọc hai bảng này |
 
 Các module cũ "Log mock", "Nhật ký học & sức khỏe" và "Calibration" nằm ở [BACKLOG.md](BACKLOG.md).
 
@@ -506,6 +548,7 @@ Các module cũ "Log mock", "Nhật ký học & sức khỏe" và "Calibration" 
 | `review_sessions` | khoảng 15–40 | Mỗi đề tối đa 4 lượt (1 lượt đầu + 3 lượt làm lại) |
 | `review_schedule` | khoảng 30–60 | Mỗi lượt một dòng, cộng thêm các dòng hoãn |
 | `plan` | 57 | Một dòng mỗi ngày |
+| `terms`, `term_reviews` | khoảng 50–300 mỗi bảng | Mỗi thuật ngữ một dòng ở mỗi bảng |
 | `todo` | khoảng 60–120 | Mỗi việc đã tích một dòng (57 ngày kế hoạch cộng các lượt làm lại đề tự được tích) |
 
 Tổng nhỏ hơn 2 MB, nên CSV đọc toàn bộ vào bộ nhớ mỗi lần chạy `report` là ổn, không cần chỉ mục.
@@ -613,6 +656,17 @@ Theo yêu cầu: chỉ giữ những gì dữ liệu hiện có (bài test từ 
 | 47 | Thêm `todo.csv` (`key`, `done_date`) và `config.todo_window_days` = 7; dấu tích gõ trong `dashboard.md`, lệnh `dashboard` đọc lại và ghi vào `todo.csv` | Cần chỗ nhớ dấu tích vì `dashboard.md` bị sinh lại; chọn CSV (không giữ trạng thái chỉ trong file sinh ra) để mất `out/` không mất dấu tích. Đánh đổi: `dashboard` không còn chỉ đọc `data/` |
 | 48 | Bỏ bảng `errors.csv`; thêm 3 cột `trap_type`, `key_phrase`, `why_best` vào cuối `attempts.csv` (nay 11 cột); `trap_type` nhận mã R1–R5 (nhiều mã cách nhau `;`) và chỉ có ở lượt sai. Gỡ lệnh `retest`; lệnh `error` đổi thành sửa tại chỗ dòng `attempts` (có sao lưu). Bỏ `root_cause`, `action`, `repeat`, `retest_d2`, `retest_d7` và hai khóa `repeat_error_max_pct`, `rules.mindset_share_pct` | Theo yêu cầu ngày 22/11/2026: chỉ tập trung dữ liệu vào `attempts.csv`, nguyên nhân sai theo hệ R1–R5 trong `pmp_experiement.md`. Chi tiết phần đã bỏ: BACKLOG.md mục B12 |
 | 49 | `import --set` ghi task lấy từ `tag_map.csv` vào `questions.task_code` (và `domain` theo task) của các câu còn trống ngay lúc nhập, có sao lưu; câu đã có `task_code` giữ nguyên | Anh chọn ngày 19/12/2026. `attempts.csv` không còn cột task (#48 và mục 4.6) và `report` chỉ đọc task từ `questions.csv`, nên trước đây câu chỉ có task qua `tag_map.csv` không vào heatmap và R2 cho tới khi chạy `--update-tasks`. Cách còn lại (để `report` tự tra `tag_map.csv`) không chọn vì thêm một nguồn task thứ hai cho `report` |
+
+### Quyết định khi cài đặt ôn thuật ngữ (19/12/2026, theo term-practice-design.md)
+
+| # | Thay đổi | Lý do |
+| --- | --- | --- |
+| 50 | Thêm `terms.csv` (tĩnh) và `term_reviews.csv` (động, một dòng mỗi term) cùng lệnh `terms` (`add`, `due`, `commit`, `list`, `edit`, `check`) và module thuần `pmp_terms.py`; ba hàm của thiết kế: `bulk_add_terms` → `terms add`, `get_due_terms` → `terms due --json`, `commit_review_result` → `terms commit` | Thiết kế term-practice-design.md: AI không chạm file dữ liệu, mọi thao tác qua tầng script |
+| 51 | Kết quả đạt/chưa đạt **không đổi lịch**; giới hạn **10 term/phiên** (`term_session_max`), đổi lên **20** ngày 20/12/2026 | Anh chốt 19/12/2026 (hai câu hỏi term-practice-design.md mục 4 để mở); anh đổi 20/12/2026 |
+| 52 | Thêm cột `results` vào `term_reviews.csv` (ngoài 4 trường của thiết kế gốc) | Kết quả không đổi lịch nên nếu không lưu thì mất; cần để biết term hay quên và để anh quyết ôn thêm sau mốc 3 |
+| 53 | `term_id` sinh từ tên term (slug), không dùng số tự tăng | Gõ được trong lệnh, đọc được trong CSV; trùng thì thêm hậu tố số |
+| 54 | Hạn ôn thuật ngữ cũng bị chặn bởi `review_cutoff_date`; `term_reviews.csv` sao lưu một lần mỗi ngày (lần sửa đầu) | Giống quy tắc ôn tag; một phiên commit nhiều lần, không cần một bản sao mỗi lần |
+| 55 | Hai Skill trong `.claude/skills/`: `pmp-terms-setup` (môi trường, nạp term, dịch nghĩa, sửa ghi chú) và `pmp-terms-review` (phiên ôn từng term, đánh giá, chờ anh xác nhận rồi commit) | Thiết kế term-practice-design.md mục 5: tách Skill thiết lập khỏi Skill dẫn dắt ôn tập |
 
 ## 10. Dữ liệu cố ý **không** lưu
 
